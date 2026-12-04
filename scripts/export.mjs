@@ -101,12 +101,13 @@ export function makeLexical(ctx) {
 
 function blocksToMd(blocks = [], lex, ctx) {
   const out = []
-  const linkMd = (l) => {
+  const linkMd = (l, fallbackLabel) => {
     if (!l) return ''
-    const href = l.type === 'reference' && l.reference
-      ? ctx.urlForDoc(l.reference.relationTo, typeof l.reference.value === 'object' ? l.reference.value?.id : l.reference.value)
-      : l.url
-    return href ? `[${l.label || href}](${href})` : ''
+    let href = l.url
+    if (l.type === 'reference' && l.reference) href = ctx.urlForDoc(l.reference.relationTo, typeof l.reference.value === 'object' ? l.reference.value?.id : l.reference.value)
+    if (l.type === 'file' && l.file) href = ctx.media.get(typeof l.file === 'object' ? l.file?.id : l.file)?.url
+    const label = l.label || fallbackLabel || href
+    return href ? `[${label}](${href})` : label || ''
   }
   for (const b of blocks || []) {
     if (b.hideBlock) { out.push(`<!-- falinn kubbur: ${b.blockType} -->`); continue }
@@ -123,7 +124,7 @@ function blocksToMd(blocks = [], lex, ctx) {
         break
       case 'CardListBlock':
         if (b.title) out.push(`## ${b.title}`)
-        out.push((b.cards || []).map((c) => `- ${c.title || ''}${linkMd(c.link) ? ' — ' + linkMd(c.link) : ''}${c.text ? ': ' + lex.toText(c.text) : ''}`).join('\n'))
+        out.push((b.cards || []).map((c) => `- ${c.title || ''}${linkMd(c.link, c.title) ? ' — ' + linkMd(c.link, c.title) : ''}${c.text ? ': ' + lex.toText(c.text) : ''}`).join('\n'))
         break
       case 'PageLinkListBlock':
         out.push([b.kicker && `*${b.kicker}*`, b.title && `## ${b.title}`, lex.toMd(b.text)].filter(Boolean).join('\n\n'))

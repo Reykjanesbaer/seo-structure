@@ -1,0 +1,36 @@
+name: Afrit úr Payload
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 6 * * 1'
+  push:
+    branches: [seo-reglur-og-afrit]
+    paths: [scripts/export.mjs, reglur/seo-rules.json, .github/workflows/export.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: payload-export
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/export.mjs
+      - name: Vista breytingar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add backup docs
+          if git diff --cached --quiet; then echo "Engar breytingar"; exit 0; fi
+          git commit -m "Afrit úr Payload $(date -u +%Y-%m-%d)"
+          git push

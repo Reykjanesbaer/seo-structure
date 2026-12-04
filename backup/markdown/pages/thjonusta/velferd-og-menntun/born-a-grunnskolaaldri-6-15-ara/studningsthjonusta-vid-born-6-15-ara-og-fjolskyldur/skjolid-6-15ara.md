@@ -29,7 +29,7 @@ Skjólið er til húsa við **Grænásbraut 910**, í rúmgóðu og fjölnota þ
 Til að sækja um Skjólið þarftu fyrst að bóka viðtal hjá ráðgjafa á velferðarsviði.  
 Í viðtalinu förum við yfir stöðu barnsins og metum hvort Skjólið henti sem úrræði.
 
-- 
+- Bóka á vefnum
 - [senda tölvupóst á reykjanesbaer@reykjanesbaer.is](mailto:reykjanesbaer@reykjanesbaer.is)
 - [hringja í Þjónustuver](tel:+3544216700)
 

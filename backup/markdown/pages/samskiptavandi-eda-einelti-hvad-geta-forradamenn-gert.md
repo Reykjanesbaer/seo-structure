@@ -100,4 +100,4 @@ Gott er að hafa ofangreind atriði í huga einnig fyrir forráðamenn með gera
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (138 KB)](https://reykjanesbaer.payload.is/api/media/file/samskiptavandi-eda-einelti-hvad-geta-forradamenn-gert.pdf)

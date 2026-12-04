@@ -32,4 +32,4 @@ Lóðarhafar skipta kostnaði við girðingar jafnt, sé sambærileg notkun á l
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (51 KB)](https://reykjanesbaer.payload.is/api/media/file/samthykkt-um-thatttoku-baejarsjods-i-gerd-girdinga-1.pdf)

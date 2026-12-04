@@ -354,4 +354,4 @@ B deild — Útgáfudagur: 5. júní 2026.
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (150 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-reykjanesbaejar-um-felagslegt-leiguhusnaedi.pdf)

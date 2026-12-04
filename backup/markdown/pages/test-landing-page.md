@@ -26,4 +26,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse maximus vel
 
 <!-- LatestMeetingsBlock: test block with Urban Planning Committee meetings only -->
 
-- title: text
+- title — [donwload](https://reykjanesbaer.payload.is/api/media/file/reykjanesbaer-merki-rgb.zip): text

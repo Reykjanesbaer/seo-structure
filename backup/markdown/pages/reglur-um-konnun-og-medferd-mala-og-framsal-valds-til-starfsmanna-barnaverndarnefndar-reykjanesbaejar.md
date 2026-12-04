@@ -118,4 +118,4 @@ Könnun skal að jafnaði lokið innan þriggja mánaða frá því að tilkynni
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (128 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-um-konnun-og-medferd-mala-og-framsal-valds-til-starfsmanna-barnaverndarnefndar-reykjanesbaejar.pdf)

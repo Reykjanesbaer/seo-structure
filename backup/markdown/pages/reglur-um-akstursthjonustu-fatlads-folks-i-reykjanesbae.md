@@ -106,4 +106,4 @@ Reglur þessar kveða á um útfærslu á þjónustu sem sveitarfélögum er sky
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (60,4 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-um-akstursthjonustu-fatlads-folks-i-reykjanesbae.pdf)

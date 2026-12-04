@@ -56,4 +56,4 @@ Uppfært 17.01.2024.
 
 ## PDF útgáfa
 
-- 
+- Sækja PDF útgáfu (323 KB)

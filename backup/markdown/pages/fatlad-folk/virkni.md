@@ -24,5 +24,5 @@ Fólk getur á mismunandi tímum þurft endurhæfingu eða stuðning til að kom
 Auk þess eru önnur virkni- og stuðningsúrræði í boði í samstarfi við aðila í samfélaginu, til dæmis:
 
 - [Hjálpræðisherinn í Reykjanesbæ](https://www.herinn.is/is/reykjanesflokkur)
-- 
+- Virkjun mannauðs í Reykjanesbæ
 - [Fjölbreytta virkni og tómstundir á fristundir.is](https://www.fristundir.is/)

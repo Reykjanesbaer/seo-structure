@@ -19,13 +19,13 @@ Fjárhagsáætlun er samþykkt af bæjarstjórn og er mikilvægt stjórntæki í
 
 ## Fjárhagsáætlun Reykjanesbæjar 2026 - 2029
 
-- 
+- [Fjárhagsáætlun Reykjanesbæjar 2026 - 2029](https://reykjanesbaer.payload.is/api/media/file/fjarhagsaaetlun-reykjanesbaejar-2026-2029.pdf)
 
 *PDF útgáfa*
 
 ## Eldri Fjárhagsáætlanir
 
-- 
-- 
-- 
-- 
+- [Fjárhagsáætlun Reykjanesbæjar 2025 - 2028](https://reykjanesbaer.payload.is/api/media/file/fjarhagsaaetlun-reykjanesbaejar-2025-til-og-med-2028.pdf)
+- [Fjárhagsáætlun Reykjanesbæjar 2024 - 2027](https://reykjanesbaer.payload.is/api/media/file/fjarhagsaaetlun-reykjanesbaejar-2024-til-og-med-2027.pdf)
+- [Fjárhagsáætlun Reykjanesbæjar 2023 - 2026](https://reykjanesbaer.payload.is/api/media/file/fjarhagsaaetlun-2023-til-og-med-2026.pdf)
+- [Fjárhagsáætlun Reykjanesbæjar 2022 - 2025](https://reykjanesbaer.payload.is/api/media/file/fjarhagsaaetlun-reykjanesbaejar-2022-til-og-med-2025.pdf)

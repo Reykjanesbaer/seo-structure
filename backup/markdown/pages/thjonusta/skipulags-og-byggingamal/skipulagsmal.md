@@ -24,8 +24,8 @@ Aðalskipulag er stefnumótandi skipulagsáætlun fyrir allt sveitarfélagið. �
 
 - [Á Kortavef Reykjanesbæjar (Skipulag – Aðalskipulag)](https://www.map.is/reykjanesbaer/@326092,391875,z2,0)
 - [Í Skipulagsvefsjá](https://www.skipulagsvefsja.is/)
-- 
-- 
+- Í Stafrænu aðalskipulagi
+- Upplýsingar um stöðu aðalskipulags á landinu öllu má finna á vef Skipulagsstofnunar
 
 ## Skipulagsauglýsingar
 

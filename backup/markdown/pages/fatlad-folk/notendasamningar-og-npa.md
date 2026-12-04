@@ -35,7 +35,7 @@ Notendasamningar geta verið með mismunandi hætti, meðal annars:
 Fyrsta skrefið er að **bóka viðtal hjá ráðgjafa á velferðarsviði.** Í viðtalinu er farið yfir aðstæður, þarfir og hvaða úrræði hentar best.
 
 - [Hringja í Þjónustuver](tel:4216700)
-- 
+- Óska eftir viðtali í gegnum vef Reykjanesbæjar
 
 ## Notendastýrð persónuleg aðstoð (NPA)
 

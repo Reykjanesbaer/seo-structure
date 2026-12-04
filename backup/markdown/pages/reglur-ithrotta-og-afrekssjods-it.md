@@ -84,4 +84,4 @@ Samþykkt á ÍT ráðsfundi 12. september 2023.
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (385 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-ithrotta-og-afrekssjods-it.pdf)

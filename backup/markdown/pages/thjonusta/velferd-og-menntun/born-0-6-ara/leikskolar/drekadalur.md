@@ -27,9 +27,9 @@ Opnunartími 07:45-16:15
 
 Leikskólinn er fyrsta skólastigið í skólakerfinu og er fyrir börn undir skólaskyldualdri.
 
-- 
-- 
-- 
+- [Starfsáætlun ](https://reykjanesbaer.payload.is/api/media/file/starfsaaetlun-leikskolans-drekadals.pdf)
+- Skólanámsskrá (í vinnslu)
+- [Leikskóladagatal 2026 - 2027](https://reykjanesbaer.payload.is/api/media/file/skoladagatal-drekadalur.pdf)
 - [Sækja um leikskóladvöl](https://umsokn.vala.is/)
 
 ## Hugmyndafræði

@@ -65,5 +65,5 @@ Foreldrar eru hvattir til að kynna sér vel hvaða íþróttir og tómstundir e
 
 ## Frístundaakstur
 
-- 
-- 
+- [Helstu spurningar og svör ](https://reykjanesbaer.payload.is/api/media/file/helstu-spurningar-og-svor-um-fristundaakstur-1.pdf)
+- [Leiðbeiningar um skráningu ](https://reykjanesbaer.payload.is/api/media/file/leidbeiningar-fristundaakstur-reykjanesbaejar-skolaarid-2026-2027.pdf)

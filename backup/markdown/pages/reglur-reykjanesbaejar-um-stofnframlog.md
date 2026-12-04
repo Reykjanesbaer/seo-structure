@@ -144,4 +144,4 @@ Kvöðum verður ekki aflýst nema með samþykki sveitarfélagsins.
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (92.6 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-reykjanesbaejar-um-stofnframlog.pdf)

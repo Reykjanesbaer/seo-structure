@@ -35,9 +35,9 @@ Frjáls leikur er leiðarljós í starfi leikskólans. Við lítum á hvert barn
 
 #### FRUMKVÆÐI – VINÁTTA – GLEÐI
 
-- 
-- 
-- 
+- [Starfsáætlun](https://reykjanesbaer.payload.is/api/media/file/starfsaaetlun-2026-2027-vesturberg.pdf)
+- [Skólanámsskrá](https://reykjanesbaer.payload.is/api/media/file/leikskolinn-vesturberg-skolanamskra-2006.pdf)
+- [Leikskóladagatal 2026 - 2027](https://reykjanesbaer.payload.is/api/media/file/leikskoladagatal-vesturberg-2006.pdf)
 - [Sækja um leikskóladvöl](https://umsokn.vala.is/)
 - [Skoða staðsetningu á korti](https://www.google.com/maps/place/Vesturberg/@64.0071766,-22.561098,665m/data=!3m2!1e3!4b1!4m6!3m5!1s0x48d6038f03cef2cb:0xb41afa0c4a9375f9!8m2!3d64.0071766!4d-22.561098!16s%2Fg%2F11jmxlh6gh?hl=en&entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D)
 

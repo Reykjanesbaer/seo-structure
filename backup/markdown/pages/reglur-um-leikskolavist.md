@@ -81,4 +81,4 @@ updatedAt: "2026-10-13T12:54:44.010Z"
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (468 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-um-leikskolavist-1.pdf)

@@ -12,5 +12,5 @@ updatedAt: "2026-04-21T14:36:01.528Z"
 
 Í Reykjanesbæ leynast sagnatröll í náttúrunni, falin í steinum og klettum sem kveikja ímyndunaraflið. Þau tengjast þjóðsögum svæðisins og minna á tengsl fólks við landið. Hér fyrir neðan sérðu yfirlit yfir tröllin og hvar þau er að finna.
 
-- texti
-- texti
+- texti — texti
+- texti — texti

@@ -33,4 +33,4 @@ Heima- og stuðningsþjónusta er fyrir fólk sem býr á eigin heimili og þarf
 Þegar þú hefur skilað inn umsókn munum við meta aðstæður og stuðningsþörf og höfum samband við þig.
 
 - [Sækja um rafrænt á Mínum síðum](https://mittreykjanes.is/web/innskraning/island.is?delegate=true)
-- 
+- [Sækja prentvæna PDF útgáfu (129 kb)](https://reykjanesbaer.payload.is/api/media/file/umsokn-um-studningsthjonustu-prentvaen.pdf)

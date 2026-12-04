@@ -314,4 +314,4 @@ Markmiðið er að styðja notanda til félagslegrar þátttöku, s.s. í félag
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (125 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-reykjanesbaejar-um-studningsthjonustu.pdf)

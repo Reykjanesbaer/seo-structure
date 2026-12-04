@@ -31,7 +31,7 @@ Tilkynning til barnaverndar er ekki kæra, heldur beiðni um aðstoð fyrir barn
 
 Ef þú ert óviss um hvort aðstæður séu tilkynningaskyldar getur þú fengið ráðgjöf í netspjalli [112.is](http://112.is)
 
-- 
+- Senda inn tilkynningu hér á vefnum
 - [Ef málið er brýnt, hringdu í 112](tel:112)
 - [Hringt í Þjónustuver í síma 421 6700 á skrifstofutíma](tel:+3544216700)
 

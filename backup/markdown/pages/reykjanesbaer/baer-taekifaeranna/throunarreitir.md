@@ -10,5 +10,5 @@ updatedAt: "2026-12-03T16:36:33.731Z"
 
 # Þróunarreitir í auglýsingu
 
-- Flugvellir 14 og 18 — [/reykjanesbaer/baer-taekifaeranna/throunarreitir/flugvellir-14-og-18-throun](/reykjanesbaer/baer-taekifaeranna/throunarreitir/flugvellir-14-og-18-throun)
-- Fischersreitur — [/reykjanesbaer/baer-taekifaeranna/throunarreitir/fischersreitur-throun](/reykjanesbaer/baer-taekifaeranna/throunarreitir/fischersreitur-throun)
+- Flugvellir 14 og 18 — [Flugvellir 14 og 18](/reykjanesbaer/baer-taekifaeranna/throunarreitir/flugvellir-14-og-18-throun)
+- Fischersreitur — [Fischersreitur](/reykjanesbaer/baer-taekifaeranna/throunarreitir/fischersreitur-throun)

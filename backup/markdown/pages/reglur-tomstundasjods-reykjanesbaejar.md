@@ -50,4 +50,4 @@ Samþykkt á ÍT fundi 14. október 2006.
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (161 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-tomstundasjods-reykjanesbaejar.pdf)

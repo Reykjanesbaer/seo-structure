@@ -43,10 +43,10 @@ Við höfum það að leiðarljósi að í hverju barni búi styrkleikar og hæf
 
 #### LEIKUR – LÝÐRÆÐI – SAMSKIPTI
 
-- 
-- 
-- 
-- 
+- [Starfsáætlun](https://reykjanesbaer.payload.is/api/media/file/hjallatun-starfsaaetlun-1.pdf)
+- [Skólanámsskrá](https://reykjanesbaer.payload.is/api/media/file/hjallatun-skolanamsskra.pdf)
+- [Leikskóladagatal 2025 - 2026](https://reykjanesbaer.payload.is/api/media/file/leikskoladagatal-hjallatun.pdf)
+- Leikskóladagatal 2026 - 2027 
 - [Sækja um leikskóladvöl](https://umsokn.vala.is/)
 
 ![](https://reykjanesbaer.payload.is/api/media/file/heilsueflandi-leikskoli.png)

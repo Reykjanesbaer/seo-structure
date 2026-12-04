@@ -56,7 +56,7 @@ Skilyrði fyrir leikskóladvöl er að lögheimili barnsins og föst búseta sé
 - [Umsókn um lækkun leikskólagjalda](https://umsokn.vala.is/)
 - [Umsókn um leikskóladvöl utan lögheimilissveitarfélags](http://www.mittreykjanes.is/web/login.html)
 - [Aðalnámskrá leikskóla](https://www.stjornarradid.is/media/menntamalaraduneyti-media/media/forsidumyndir/lokadrog-leiksk_vefur.pdf)
-- 
+- [Læsisstefna Reykjanesbæjar](https://reykjanesbaer.payload.is/api/media/file/laesisstefna-reykjanesbaejar.pdf)
 - [Reglur um leikskólavist](/reglur-um-leikskolavist)
 
 <!-- NewsListBlock: Fréttir af leikskólum -->

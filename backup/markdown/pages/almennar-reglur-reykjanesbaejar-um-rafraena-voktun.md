@@ -72,4 +72,4 @@ Samþykkt í bæjarráði Reykjanesbæjar 18. desember 2025.
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (561 KB)](https://reykjanesbaer.payload.is/api/media/file/almennar-reglur-reykjanesbaejar-um-rafraena-voktun.pdf)

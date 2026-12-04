@@ -37,7 +37,7 @@ Ef aðilar eru ósáttir við meðferð einstakra mála er hægt að leggja fram
 
 ## Tengd skjöl
 
-- 
-- 
-- 
-- 
+- [Reglur um könnun og meðferð mála og framsal valds](https://reykjanesbaer.payload.is/api/media/file/reglur-um-konnun-og-medferd-mala-og-framsal-valds.pdf)
+- [Reglur um veitingu fjárstyrks til greiðslu lögmannsaðstoðar](https://reykjanesbaer.payload.is/api/media/file/reglur-um-veitingu-fjarstyrks-til-greidslu-logmannsadstodar.pdf)
+- [Reglur um barnavernd](https://reykjanesbaer.payload.is/api/media/file/reglur-um-barnavernd.pdf)
+- [Verklag: Grunur um vanrækslu, ofbeldi eða áhættuhegðun barna.](https://reykjanesbaer.payload.is/api/media/file/verklag-grunur-um-vanraekslu-ofbeldi-eda-ahaettuhegdun-barna.pdf)

@@ -32,4 +32,4 @@ Eftirfarandi eiga sæti í Sh: Fullrúi Fræðslusviðs - Fulltrúi Velferðarsv
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (237 KB)](https://reykjanesbaer.payload.is/api/media/file/markmid-samtaka-hopsins.pdf)

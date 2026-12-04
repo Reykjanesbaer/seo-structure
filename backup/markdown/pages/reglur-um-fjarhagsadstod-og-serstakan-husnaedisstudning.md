@@ -118,4 +118,4 @@ Fjárhagsaðstoð sem er veitt á grundvelli rangra eða villandi upplýsinga af
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (232 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-um-fjarhagsadstod.pdf)

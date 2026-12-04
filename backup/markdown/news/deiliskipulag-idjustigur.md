@@ -22,5 +22,5 @@ Umsagnir og athugasemdir skulu berast í [Skipulagsgátt, málsnúmer 808/2026](
 Reykjanesbær, 15. apríl 2026  
 Skipulagsfulltrúi
 
-- 
+- [Deiliskipulag (3.4 MB PDF)](https://reykjanesbaer.payload.is/api/media/file/deiliskipulag-idjustigur.pdf)
 - [Skipulagsgátt](https://skipulagsgatt.is/issues/2026/808/process)

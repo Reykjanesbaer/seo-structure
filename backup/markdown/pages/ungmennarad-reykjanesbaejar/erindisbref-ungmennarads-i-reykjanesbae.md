@@ -83,4 +83,4 @@ Staðfest á fundi bæjarstjórnar Reykjanesbæjar 1. nóvember 2011.
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (402 KB)](https://reykjanesbaer.payload.is/api/media/file/erindisbref-ungmennarads-i-reykjanesbae.pdf)

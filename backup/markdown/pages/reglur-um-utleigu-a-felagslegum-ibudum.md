@@ -128,4 +128,4 @@ Leigusamningurinn er síðan endurnýjaður ótímabundið hafi umgengni leiguta
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (13 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-um-utleigu-a-felagslegum-ibudum.pdf)

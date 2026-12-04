@@ -20,11 +20,11 @@ Komdu og njóttu aðventunnar með okkur!
 
 ## Ævintýri og upplifanir
 
-- Kíkja á sölubásana
-- Skella sér á skauta á Aðventusvellinu
-- Heimsækja jólasveinana og grýlu
-- Hlusta á lifandi jólatónlist
-- Skoða jólaljósin
-- Grilla sykurpúða og fá sér heitt kakó
-- Taka þátt í jólaratleik
-- Bregða sér í bæjarrölt
+- Kíkja á sölubásana — Kíkja á sölubásana
+- Skella sér á skauta á Aðventusvellinu — Skella sér á skauta á Aðventusvellinu
+- Heimsækja jólasveinana og grýlu — Heimsækja jólasveinana og grýlu
+- Hlusta á lifandi jólatónlist — Hlusta á lifandi jólatónlist
+- Skoða jólaljósin — Skoða jólaljósin
+- Grilla sykurpúða og fá sér heitt kakó — Grilla sykurpúða og fá sér heitt kakó
+- Taka þátt í jólaratleik — Taka þátt í jólaratleik
+- Bregða sér í bæjarrölt — Bregða sér í bæjarrölt

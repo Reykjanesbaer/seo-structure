@@ -70,4 +70,4 @@ Reglur þessar skulu kynntar aðilum máls ef málefni þeirra sæta meðferð B
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (37.9 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-um-veitingu-fjarstyrks-til-greidslu-logmannsadstodar.pdf)

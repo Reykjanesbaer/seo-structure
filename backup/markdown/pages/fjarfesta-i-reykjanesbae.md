@@ -12,6 +12,6 @@ updatedAt: "2026-06-29T16:03:40.618Z"
 
 Byggðu upp í bæ tækifæranna.
 
-- Lausar atvinnulóðir
-- Byggingalóðir
-- Ferlið
+- Lausar atvinnulóðir — Lausar atvinnulóðir
+- Byggingalóðir — Byggingalóðir
+- Ferlið — Ferlið

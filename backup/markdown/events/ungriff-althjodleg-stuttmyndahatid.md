@@ -27,5 +27,5 @@ Allar sýningar eru um **30-40 mínútur** að lengd með stuttum örpásum á m
 
 **Staðsetning:** Félagsbíó, Bókasafn Reykjanesbæjar
 
-- Eitthvað 1: Meira Bleble ble
-- eitthvað 2: Bleble ble
+- Eitthvað 1 — Eitthvað 1: Meira Bleble ble
+- eitthvað 2 — eitthvað 2: Bleble ble

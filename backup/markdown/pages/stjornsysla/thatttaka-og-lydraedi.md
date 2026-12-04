@@ -14,8 +14,8 @@ Hér finnur þú upplýsingar um hvernig íbúar geta tekið þátt í lýðræ�
 
 *Hvernig hef ég samband?*
 
-- 
-- 
+- Ábendingagátt
+- Netspjall
 - [Senda formlegt erindi](https://incidents.ccq.cloud/simple-form/is/pNW8XLZkwZknh2YXN/4wT7MRDZDsQEjJYid)
 
 *Þjónustugátt*

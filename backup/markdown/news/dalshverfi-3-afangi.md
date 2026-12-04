@@ -41,10 +41,10 @@ A+B+C= 77.509.000kr​
 
 Veittur verður 10% afsláttur í formi endurgreiðslu gatnagerðargjalda ef hús er fokhelt innan 9 mánaða frá úthlutun lóðar.
 
-- 
+- [Kynning](https://reykjanesbaer.payload.is/api/media/file/dalshverfi-afangi-iii-kynning-a-skipulags-og-uthlutunarskilmalum.pdf)
 - [Skipulagsuppdráttur](https://skipulagsaaetlanir.skipulagsstofnun.is/skipulagvefur/DisplayDoc.aspx?itemid=27637420690295487331)
-- 
-- 
+- [Greinagerð](https://reykjanesbaer.payload.is/api/media/file/dalshverfi-iii-greinargerd-og-skilmalar.pdf)
+- [Blágrænar lausnir - Dalshverfi III](https://reykjanesbaer.payload.is/api/media/file/dalshverfi-iii-blagraenar-ofanvatnslausni.pdf)
 - [Blágrænar lausnir: Skipulagsstofnun og Alta Kortasjá](https://www.alta.is/verkefni-1/blagraenar-ofanvatnslausnir)
 - [Gjaldskrá byggingarfulltrúa](/thjonusta/skipulags-og-byggingamal/gjaldskra-skipulags-og-byggingarmal)
 - [Kortasjá](https://www.map.is/reykjanesbaer/)

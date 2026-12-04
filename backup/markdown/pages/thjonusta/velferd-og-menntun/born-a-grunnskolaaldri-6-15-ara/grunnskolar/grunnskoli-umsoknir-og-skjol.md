@@ -25,5 +25,5 @@ updatedAt: "2026-10-01T10:03:30.854Z"
 
 ## Skjöl tengd grunnskólastarfi
 
-- 
-- 
+- [Læsistefna Reykjanesbæjar](https://reykjanesbaer.payload.is/api/media/file/laesisstefna-reykjanesbaejar.pdf)
+- [Samskiptavandi eða einelti - Hvað geta forráðamenn gert?](https://reykjanesbaer.payload.is/api/media/file/samskiptavandi-eda-einelti-hvad-geta-forradamenn-gert.pdf)

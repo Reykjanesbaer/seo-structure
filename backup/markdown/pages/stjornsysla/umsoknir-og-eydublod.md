@@ -17,7 +17,7 @@ updatedAt: "2026-10-05T10:17:27.272Z"
 - [Umsókn í Forvarnarsjóð Reykjanesbæjar (Rafræn umsókn)](https://mittreykjanes.is/web/form/LNWA9Q)
 - [Umsókn í Tómstundasjóð Reykjanesbæjar (Rafræn umsókn)](https://mittreykjanes.is/web/form/JV34S0)
 - [Umsókn í Íþrótta- og afrekssjóð Reykjanesbæjar (Rafræn umsókn)](https://mittreykjanes.is/web/form/JV34S0)
-- 
+- [Umsókn um frístundastyrk fyrir eldri borgara (Prentvæn umsókn)](https://reykjanesbaer.payload.is/api/media/file/umsokn-um-fristundastyrk-fyrir-eldri-borgara.pdf)
 
 ## Menning
 
@@ -62,7 +62,7 @@ updatedAt: "2026-10-05T10:17:27.272Z"
 
 ## Fylgigögn vegna umsóknar um byggingarleyfi
 
-- [Byggingar- og niðurrifsúrgangur](https://www.reykjanesbaer.is/static/files/pdf_umsoknir/umhverfissvid/byggingar-og-nidurrifsurgangur.pdf)
+- [Byggingar- og niðurrifsúrgangur](https://reykjanesbaer.payload.is/api/media/file/byggingar-og-nidurrifsurgangur.pdf)
 
 *Fylgigögn*
 
@@ -81,7 +81,7 @@ updatedAt: "2026-10-05T10:17:27.272Z"
 
 ## VELFERÐARSVIÐ
 
-- 
+- [Umsókn um heima- og stuðningsþjónustu](https://reykjanesbaer.payload.is/api/media/file/umsokn-um-heima-og-studningsthjonustu.pdf)
 - [Beiðni til áfrýjunarnefndar velferðarráðs](https://mittreykjanes.is/web/form/QHVBOQ)
 - [Umsókn um akstursþjónustu fatlaðs fólks](https://mittreykjanes.is/web/form/XSXBXF)
 - [Umsókn um búsetuþjónustu](https://mittreykjanes.is/web/form/IMCLAR)
@@ -97,4 +97,4 @@ updatedAt: "2026-10-05T10:17:27.272Z"
 - [Umsókn um sérstakan húsnæðisstuðning](https://mittreykjanes.is/web/form/018VU5)
 - [Umsókn um sérstakan húsnæðisstuðning fyrir námsmenn 15-17 ára](https://mittreykjanes.is/web/form/EZRUD8)
 - [Umsókn um útfararstyrk](https://mittreykjanes.is/web/form/GCEDVF)
-- 
+- [Umsókn um fjárhagsaðstoð(fyrir umsækjendur án rafrænna skilríkja) ](https://reykjanesbaer.payload.is/api/media/file/umsokn-um-fjarhagsadstod.pdf)

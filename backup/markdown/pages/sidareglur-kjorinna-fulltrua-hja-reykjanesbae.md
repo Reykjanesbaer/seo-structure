@@ -110,4 +110,4 @@ Staðfest af bæjarstjórn Reykjanesbæjar 7. október 2014.
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (1,050 KB)](https://reykjanesbaer.payload.is/api/media/file/sidareglur-kjorinna-fulltrua-hja-reykjanesbae.pdf)

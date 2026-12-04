@@ -1,6 +1,6 @@
 # Afrit af efni úr Payload CMS
 
-Síðast uppfært: 2026-12-04T12:10:43.444Z
+Síðast uppfært: 2026-12-04T12:11:42.805Z
 
 Heimild: https://reykjanesbaer.payload.is/api (opið API, aðeins birt efni, locale=is, depth=0). Óbirt drög eru ekki með.
 

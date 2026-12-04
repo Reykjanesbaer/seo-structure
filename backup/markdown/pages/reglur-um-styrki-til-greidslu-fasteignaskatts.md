@@ -66,4 +66,4 @@ Bæjarstjórn Reykjanesbæjar endurskoðar reglur þessar í desember ár hvert 
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (42 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-um-styrki-til-greidslu-fasteignaskatts.pdf)

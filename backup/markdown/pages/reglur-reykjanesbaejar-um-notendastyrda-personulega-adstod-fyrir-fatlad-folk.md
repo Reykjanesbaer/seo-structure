@@ -336,4 +336,4 @@ Reglur voru samþykktar í velferðarráði 13. nóvember 2019 og í bæjarstjó
 
 *PDF útgáfa*
 
-- 
+- [Sækja PDF útgáfu (148 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-reykjanesbaejar-um-notendastyrda-personulega-adstod-fyrir-fatlad-folk.pdf)

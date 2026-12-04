@@ -111,4 +111,4 @@ Lóðarleigusamningur er gerður í samræmi við gildandi reglur um gerð lóð
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (287 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-um-lodaveitingar-i-reykjanesbae.pdf)

@@ -20,4 +20,4 @@ Nánari upplýsingar veitir íþrótta- og tómstundafulltrúi
 
 ## PDF útgáfa
 
-- 
+- Sækja PDF útgáfu (55.3 KB)

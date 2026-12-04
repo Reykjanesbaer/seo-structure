@@ -30,7 +30,7 @@ Lorem ipsum dolor sit amet consectetur. Gravida habitasse integer tristique ut. 
 
 Praesent ullamcorper nec placerat enim. odio leo. venenatis tortor. varius in viverra viverra Lorem id tincidunt non luctus luctus felis, elementum
 
-- 
+- Ungbarnasund
 - [Leikfimi](/)
 - [Fótboltanámskeið](/)
 - [Sumarnámskeið](/)

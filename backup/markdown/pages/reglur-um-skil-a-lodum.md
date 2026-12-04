@@ -55,4 +55,4 @@ sviðsstjóri Umhverfissviðs
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (237 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-um-skil-a-lodum.pdf)

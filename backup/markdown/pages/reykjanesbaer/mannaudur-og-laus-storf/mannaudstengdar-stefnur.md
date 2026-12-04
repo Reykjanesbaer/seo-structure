@@ -16,10 +16,10 @@ Reykjanesbær leggur áherslu á faglegt og gott starfsumhverfi þar sem jafnré
 
 Hér má finna helstu mannauðstengdar stefnur Reykjanesbæjar
 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
+- [Mannauðsstefna](https://reykjanesbaer.payload.is/api/media/file/mannaudsstefna-reykjanesbaejar.pdf)
+- [Jafnlaunastefna](https://reykjanesbaer.payload.is/api/media/file/jafnlaunastefna.pdf)
+- [Jafnréttisáætlun Reykjanesbæjar 2024–2027](https://reykjanesbaer.payload.is/api/media/file/jafnrettisaaetlun-reykjanesbaejar-2024-2027.pdf)
+- [Mannréttindastefna](https://reykjanesbaer.payload.is/api/media/file/mannrettindastefna.pdf)
+- [Lýðheilsustefna](https://reykjanesbaer.payload.is/api/media/file/lydheilsustefna.pdf)
+- [Persónuverndarstefna](https://reykjanesbaer.payload.is/api/media/file/personuverndarstefna.pdf)
+- [Stefna og viðbragðsáætlun gegn einelti, áreitni og ofbeldi](https://reykjanesbaer.payload.is/api/media/file/stefna-og-vidbragdsaaetlun-gegn-einelti-areitni-og-ofbeldi-1.pdf)

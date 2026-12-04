@@ -18,12 +18,12 @@ Hér finnur þú merki Reykjanesbæjar og myndir sem fjölmiðlum öðrum er frj
 
 Merkið er aðgengilegt í mismunandi útgáfum og skráarsniðum fyrir bæði vef og prentun.
 
-- Merki Reykjanesbæjar fyrir vefmiðla (RGB)
-- Merki Reykjanesbæjar fyrir prentun (CMYK)
-- Saga merkis Reykjanesbæjar – Súlan — [/merki-reykjanesbaejar-sulan](/merki-reykjanesbaejar-sulan)
-- Reglur um notkun merkis
+- Merki Reykjanesbæjar fyrir vefmiðla (RGB) — [sækja (Zip)](https://reykjanesbaer.payload.is/api/media/file/reykjanesbaer-merki-rgb.zip)
+- Merki Reykjanesbæjar fyrir prentun (CMYK) — [sækja (Zip)](https://reykjanesbaer.payload.is/api/media/file/merki-reykjanesbaejar-cmyk.zip)
+- Saga merkis Reykjanesbæjar – Súlan — [Saga merkis Reykjanesbæjar – Súlan](/merki-reykjanesbaejar-sulan)
+- Reglur um notkun merkis — [Hönnunarstaðall](https://reykjanesbaer.payload.is/api/media/file/honnunarstadall-reykjanesbaejar-1.pdf)
 
 ## Ljósmyndir til notkunar
 
-- Reykjanesbær 1: 
-- Bæjarstjóri: 
+- Reykjanesbær 1 — [sækja](https://reykjanesbaer.payload.is/api/media/file/rnb-sumar.jpg): 
+- Bæjarstjóri — [sækja](https://reykjanesbaer.payload.is/api/media/file/baejarstjori-reykjanesbaejar.jpg): 

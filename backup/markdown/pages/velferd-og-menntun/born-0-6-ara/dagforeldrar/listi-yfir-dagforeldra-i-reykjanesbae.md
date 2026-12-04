@@ -41,6 +41,6 @@ updatedAt: "2026-10-28T14:24:07.657Z"
 
 ## Leyfi til daggæslu í heimahúsum
 
-- 
+- [Gögn sem þarf að skila með umsókn um daggæslu í heimahúsum](https://reykjanesbaer.payload.is/api/media/file/gogn-sem-tharf-ad-skila-med-umsokn-um-daggaeslu-i-heimahusum.pdf)
 - [Reglugerð um daggæslu barna í heimahúsum](https://www.reglugerd.is/reglugerdir/allar/nr/907-2005)
 - [Umsókn um leyfi til daggæslu barna í heimahúsum](https://island.is/s/gev/daggaesla)

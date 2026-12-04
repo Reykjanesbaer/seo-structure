@@ -20,7 +20,7 @@ Hér finnur þú upplýsingar um þjónustu og samstarf sem miðar að því að
 
 ## cards
 
-- zip test
+- zip test — [Download](https://reykjanesbaer.payload.is/api/media/file/reykjanesbaer-merki-rgb.zip)
 
 ### Hvað er samþætt þjónusta í þágu farsældar barna?
 
@@ -40,8 +40,8 @@ Mikil áhersla er lögð á að auka lóðaframboð. Nú eru 36 atvinnuhúsaló�
 
 ![](https://reykjanesbaer.payload.is/api/media/file/staersti-dagur-ljosanaetur-framundan.jpg)
 
-- asdf: asdf
-- Reykjanesbær logo: Logo fyrir prentmiðla
+- asdf — [Hlaða niður](https://reykjanesbaer.payload.is/api/media/file/rnb20102014.jpg): asdf
+- Reykjanesbær logo — [Hlaða niður](https://reykjanesbaer.payload.is/api/media/file/nes-logo-minna.png): Logo fyrir prentmiðla
 - 
 
 ## Eyðublöð

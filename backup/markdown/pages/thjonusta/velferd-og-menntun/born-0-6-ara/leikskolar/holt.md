@@ -41,10 +41,10 @@ Nánari upplýsingar má finna í starfsáætlun leikskólans og skólanámskrá
 
 #### **Gleði **–** Virðing **–** Sköpun **–** Þekkingarleit**
 
-- 
-- 
-- 
-- 
+- [Starfsáætlun](https://reykjanesbaer.payload.is/api/media/file/starfsaaetlun-holt-2026-2027.pdf)
+- [Skólanámsskrá](https://reykjanesbaer.payload.is/api/media/file/skolanamsskra-leikskolinn-holt.pdf)
+- [Leikskóladagatal 2025 - 2026](https://reykjanesbaer.payload.is/api/media/file/leikskoladagatal-holt-2026-2027.pdf)
+- [Leikskóladagatal 2026 - 2027 ](https://reykjanesbaer.payload.is/api/media/file/leikskoladagatal-2026-2027-leikskolinn-holt-1.pdf)
 - [Sækja um leikskóladvöl](https://umsokn.vala.is/)
 - [Skoða staðsetningu á korti](https://www.google.com/maps/place/Holt/@63.9763045,-22.5136064,665m/data=!3m2!1e3!4b1!4m6!3m5!1s0x48d6025b0f9188db:0x9ff366be886646db!8m2!3d63.9763045!4d-22.5136064!16s%2Fg%2F1tdgzwrf?hl=en&entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D)
 

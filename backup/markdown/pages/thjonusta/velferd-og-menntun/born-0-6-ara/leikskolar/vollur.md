@@ -34,10 +34,10 @@ Leikskólinn Völlur er fjölmenningarlegur leikskóli fyrir börn á aldrinum 1
 
 Með þessum gildum að leiðarljósi vinnur leikskólinn að því að efla sjálfstraust, félagsfærni, seiglu og virka þátttöku barna í samfélaginu. Í nánu samstarfi við fjölskyldur er stuðlað að farsæld, öryggi og alhliða þroska allra barna.
 
-- 
-- 
-- 
-- 
+- [Starfsáætlun](https://reykjanesbaer.payload.is/api/media/file/starfsaaetlun-vollur-2026-2027.pdf)
+- [Skólanámskrá](https://reykjanesbaer.payload.is/api/media/file/skolanamskra-vollur-2006-2007.pdf)
+- [Leikskóladagatal 2026 - 2027](https://reykjanesbaer.payload.is/api/media/file/leikskoladagatal-vollur-2026-2027.pdf)
+- [Málstefna](https://reykjanesbaer.payload.is/api/media/file/malstefna-leikskolans-vallar-2026-2027.pdf)
 - [Sækja um leikskóladvöl](https://umsokn.vala.is/)
 - [Skoða staðsetningu á korti](https://maps.app.goo.gl/XgZ4U9ndpP6d6ajM7)
 

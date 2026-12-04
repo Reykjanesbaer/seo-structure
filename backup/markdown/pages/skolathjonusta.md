@@ -65,7 +65,7 @@ Nemendaverndarráð er samráðsvettvangur innan grunnskólans þar sem fulltrú
 - ákveðið hvernig stuðningi og eftirfylgd skuli háttað,
 - metið hvort þörf sé á aðkomu annarra þjónustuaðila.
 
-- 
-- 
-- 
-- 
+- [Starfsáætlun skrifstofu menntasviðs 2026](https://reykjanesbaer.payload.is/api/media/file/starfsaaetlun-skrifstofu-menntasvids-2026.pdf)
+- Reglugerð um skólaþjónustu sveitarfélaga (vantar skjal)
+- [ Hagnýt ráð til að viðhalda reglu og rútínu (PDF)](https://reykjanesbaer.payload.is/api/media/file/ad-takast-a-vid-ovissutima-hagnyt-rad-til-ad-vidhalda-reglu-og-rutinu.pdf)
+- [Hagnýt ráð fyrir foreldra barna og ungmenna sem sýna óöryggi (PDF)](https://reykjanesbaer.payload.is/api/media/file/ad-takast-a-vid-ovissutima-hagnyt-rad-fyrir-foreldra-barna-og-ungmenna-sem-syna-ooryggi.pdf)

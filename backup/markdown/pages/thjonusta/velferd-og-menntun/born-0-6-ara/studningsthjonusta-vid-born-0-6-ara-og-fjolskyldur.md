@@ -22,7 +22,7 @@ Stuðningsþörf er metin í samtali við ráðgjafa og tekur mið af aðstæðu
 
 Hægt er að bóka viðtal með því að:
 
-- 
+- Bóka á vefnum
 - [Senda tölvupóst](mailto:reykjanesbaer@reykjanesbaer.is)
 - [Hringja í þjónustuver](tel:+3544216700)
 

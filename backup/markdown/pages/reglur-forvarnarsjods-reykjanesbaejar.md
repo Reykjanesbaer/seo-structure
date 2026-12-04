@@ -49,4 +49,4 @@ Samþykkt á fundi Íþrótta- og tómstundaráðs þann 1. desember 2015.
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (147 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-forvarnarsjods-reykjanesbaejar.pdf)

@@ -34,7 +34,7 @@ Greiðendur sem eiga rétt á [tekjutengdum afslætti](#media:6abe89300bed54e87b
 
 Stofn til útreiknings á tekjutengdum afslætti er tekju- og útsvarsstofn auk fjármagnstekna samkvæmt skattframtali vegna tekna nýliðins árs.
 
-- 
+- [Upplýsingar um afslátt, viðmiðunartekjur og reglur](https://reykjanesbaer.payload.is/api/media/file/afslattur-til-tekjulagra-elli-og-ororkulifeyristhega-af-fasteignaskatti-a-arinu-2026.pdf)
 
 ### Gjöld
 

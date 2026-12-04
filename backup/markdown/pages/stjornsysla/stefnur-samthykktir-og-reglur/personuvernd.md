@@ -14,9 +14,9 @@ Persónuverndarfulltrúi Reykjanesbæjar hefur umsjón með eftirfylgni við per
 
 *Skjöl*
 
-- 
-- 
-- 
+- [Persónuverndarstefna Reykjanesbæjar](https://reykjanesbaer.payload.is/api/media/file/personuverndarstefna-reykjanesbaejar.pdf)
+- [Almennar reglur Reykjanesbæjar vegna notkunar á augnskanna til aðgangsstýringar](https://reykjanesbaer.payload.is/api/media/file/almennar-reglur-reykjanesbaejar-um-rafraena-voktun-1.pdf)
+- [Almennar reglur Reykjanesbæjar vegna notkunar á augnskanna til aðgangsstýringar](https://reykjanesbaer.payload.is/api/media/file/almennar-reglur-reykjanesbaejar-vegna-notkunar-a-augnskanna-til-adgangsstyringar.pdf)
 - [Lög nr. 90/2018 um persónuvernd og vinnslu persónuupplýsinga](https://www.althingi.is/lagas/nuna/2018090.html)
 
 Hægt er að hafa samband við persónuverndarfulltrúa sveitarfélagsins með því að senda honum tölvupóst á netfangið [Personuvernd@Reykjanesbaer.is](mailto:Personuvernd@Reykjanesbaer.is) eða senda erindi á:

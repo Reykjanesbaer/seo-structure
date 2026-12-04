@@ -12,4 +12,4 @@ updatedAt: "2026-10-02T13:54:34.842Z"
 
 <!-- MeetingCollectionBlock -->
 
-- Eldri Fundargerðir: Meðan verið er að færa Fundargerðir yfir á nýjan vef er hægt að skoða þær á eldri vefnum.
+- Eldri Fundargerðir — Eldri Fundargerðir: Meðan verið er að færa Fundargerðir yfir á nýjan vef er hægt að skoða þær á eldri vefnum.

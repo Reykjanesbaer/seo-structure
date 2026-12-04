@@ -28,4 +28,4 @@ updatedAt: "2026-11-16T10:25:38.295Z"
 
 **7.     Stefna og viðbragðsáætlun Reykjanesbæjar gegn einelti, kynferðislegri áreitni, kynbundinni áreitni og ofbeldi, EKKO – fyrri umræða (2026100258)**
 
-- 
+- [Fundargögn (PDF 4MB)](https://reykjanesbaer.payload.is/api/media/file/729-fundur-baejarstjornar.pdf)

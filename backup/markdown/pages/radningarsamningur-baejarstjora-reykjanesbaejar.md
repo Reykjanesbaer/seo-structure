@@ -64,4 +64,4 @@ bæjarstjóri Reykjanesbæjar
 
 ## Ráðningarsamningur bæjarstjóra Reykjanesbæjar
 
-- 
+- [Sækja PDF útgáfu (262 KB)](https://reykjanesbaer.payload.is/api/media/file/radningarsamningur-baejarstjora-reykjanesbaejar.pdf)

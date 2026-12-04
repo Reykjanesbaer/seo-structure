@@ -47,7 +47,7 @@ Dagdvöl kostar 1.675 kr. á dag. Auk þess er greitt tómstundargjald sem er 1.
 Með umsókninni þurfa að fylgja upplýsingar frá lækni eða öðrum fagaðila um þörf fyrir dagdvöl.
 
 - [Mínar síður](https://mittreykjanes.is/web/innskraning/island.is?delegate=true)
-- 
+- [Sækja PDF útgáfu  (50.5 KB)](https://reykjanesbaer.payload.is/api/media/file/umsokn-um-dagdvol.pdf)
 
 Símanúmerið í þjónustumiðstöðinni á Nesvöllum er [420 3400](tel:+3544203400). 
 

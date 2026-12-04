@@ -45,10 +45,10 @@ Matseðlar byggja á næringarstefnu heilsuleikskólanna og opinberum ráðleggi
 
 #### HREYFING – NÆRING – LISTSKÖPUN – LEIKUR
 
-- 
-- 
-- 
-- 
+- [Starfsáætlun](https://reykjanesbaer.payload.is/api/media/file/starfsaaetlun-leikskolinn-heidarsel.pdf)
+- [Skólanámsskrá](https://reykjanesbaer.payload.is/api/media/file/skolanamsskra-heidarsel.pdf)
+- [Leikskóladagatal 2025 - 2026](https://reykjanesbaer.payload.is/api/media/file/heidarsel-leikskoladagatal-2025-2026.pdf)
+- [Leikskóladagatal 2026 - 2027 ](https://reykjanesbaer.payload.is/api/media/file/heidarsel-leikskoladagatal-2026-2027.pdf)
 - [Sækja um leikskóladvöl](https://umsokn.vala.is/)
 - [Skoða staðsetningu á korti](https://www.google.com/maps/place/Hjallatun+Preschool/@63.9933072,-22.5536067,665m/data=!3m2!1e3!4b1!4m6!3m5!1s0x48d6021646e8084f:0x95218bd6d57e9b4b!8m2!3d63.9933072!4d-22.5536067!16s%2Fg%2F1tdy41gp?hl=en&entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D)
 

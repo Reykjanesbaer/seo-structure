@@ -38,16 +38,16 @@ Fyrirtæki, félagasamtök, og aðrir aðilar í Reykjanesbæ taka þátt í Hei
 
 ## Tillögur að virkni í heilsuviku
 
-- Göngutúr um bæinn
-- Heilsuganga í kringum Seltjörn
-- Fjölskylduferð í Sólbrekkuskóg
-- Heimsókn til Skessunnar
-- Frisbígolf með vinunum
-- Körfubolti með félögunum
-- Út á róló
-- Fara í sund
-- Út að hjóla
-- Heimsækja söfn
+- Göngutúr um bæinn — Göngutúr um bæinn
+- Heilsuganga í kringum Seltjörn — Heilsuganga í kringum Seltjörn
+- Fjölskylduferð í Sólbrekkuskóg — Fjölskylduferð í Sólbrekkuskóg
+- Heimsókn til Skessunnar — Heimsókn til Skessunnar
+- Frisbígolf með vinunum — Frisbígolf með vinunum
+- Körfubolti með félögunum — Körfubolti með félögunum
+- Út á róló — Út á róló
+- Fara í sund — Fara í sund
+- Út að hjóla — Út að hjóla
+- Heimsækja söfn — Heimsækja söfn
 
 *Skráning*
 

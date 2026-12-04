@@ -40,4 +40,4 @@ Staðfest í bæjarstjórn 20. ágúst 2024.
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (212 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-um-umhverfisvidurkenningar-reykjanesbaejar.pdf)

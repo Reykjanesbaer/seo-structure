@@ -24,7 +24,7 @@ Markmið Barnvæns sveitarfélags er að tryggja að réttindi barna séu höfð
 Hér fyrir neðan eru tenglar á efni um Barnasáttmála Sameinuðu þjóðanna, innleiðingarferlið og aðgerðaáætlun Reykjanesbæjar.
 
 - [Barnasáttmáli Sameinuðu þjóðanna](https://barnvaensveitarfelog.is/barnasattmalinn/barnasattmalin)
-- 
+- [Aðgerðaáætlun Reykjanesbæjar 2023-2025](https://reykjanesbaer.payload.is/api/media/file/adgerdaaaetlun-reykjanesbaejar-barnasattmala-sameinudu-thjodanna.pdf)
 - [Barnvæn sveitarfélög – UNICEF](http://barnvaensveitarfelog.is)
 - [Child Friendly Cities Initiative](https://www.childfriendlycities.org/)
 - [Ungmennaráð Reykjanesbæjar](/stjornsysla/fundargerdir-og-stjornskipulag/nefndir-og-rad/ungmennarad)

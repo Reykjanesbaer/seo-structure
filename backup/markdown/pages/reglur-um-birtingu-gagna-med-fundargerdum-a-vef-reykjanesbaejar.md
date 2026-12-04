@@ -47,4 +47,4 @@ Reglur þessar eru settar með vísan til upplýsingalaga nr. 140/2012, stjórns
 
 Reglur voru samþykktar í bæjarráði 26. apríl 2019 og í bæjarstjórn 7. maí 2019.
 
-- 
+- [Sækja PDF útgáfu (242 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-um-birtingu-gagna-med-fundargerdum-a-vef-reykjanesbaejar.pdf)

@@ -27,4 +27,4 @@ updatedAt: "2026-10-30T15:03:08.485Z"
 
 **6.****Fjárhagsáætlun 2027-2030 – fyrirspurn (2026070036)**
 
-- 
+- [Fundargögn (PDF 4.48MB)](https://reykjanesbaer.payload.is/api/media/file/728-fundur-baejarstjornar-fundargognpdf.pdf)

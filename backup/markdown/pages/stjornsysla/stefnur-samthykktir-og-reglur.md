@@ -20,7 +20,7 @@ updatedAt: "2026-10-16T16:48:05.913Z"
 
 Í stefnu Reykjanesbæjar sem ber heitið „Í krafti fjölbreytileikans“ hafa verið settar niður sex stefnuáherslur og þrjú gildi sem eiga að varða leiðina í átt að metnaðarfullri framtíðarsýn.
 
-- 
+- [Stefna Reykjanesbæjar 2020-2030](https://reykjanesbaer.payload.is/api/media/file/stefna-reykjanesbaejar-2020-2030.pdf)
 
 - [Video in english](https://youtu.be/24BE5fVbHJ8)
 - [Wideo po polsku](https://youtu.be/0HFVlTbJQCo)
@@ -89,6 +89,6 @@ updatedAt: "2026-10-16T16:48:05.913Z"
 
 ## Tenglar
 
-- 
-- 
-- 
+- Heilbrigðiseftirlit Suðurnesja
+- Lögreglan á Suðurnesjum
+- Umhverfisstofnun

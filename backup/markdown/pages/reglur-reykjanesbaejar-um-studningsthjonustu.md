@@ -208,4 +208,4 @@ Líkamleg, andleg og félagsleg líðan og/eða færni er með þeim hætti að 
 
 ## PDF útgáfa
 
-- 
+- [Sækja PDF útgáfu (295 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-reykjanesbaejar-um-studningsthjonustu.pdf)

@@ -450,16 +450,16 @@ Við samninga um 6 mánaða greiðsludreifingu á korti bætist 5% umsýslugjald
 
 ## Eldri gjaldskrár
 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
-- 
+- [Gjaldskrá 2025](https://reykjanesbaer.payload.is/api/media/file/gjalskra-2025.pdf)
+- [Gjaldskrá 2024](https://reykjanesbaer.payload.is/api/media/file/gjaldskra-2024.pdf)
+- [Gjaldskrá 2023](https://reykjanesbaer.payload.is/api/media/file/gjaldskra-2023.pdf)
+- [Gjaldskrá 2022](https://reykjanesbaer.payload.is/api/media/file/gjaldskra-2022.pdf)
+- [Gjaldskrá 2021](https://reykjanesbaer.payload.is/api/media/file/gjaldskra-2021.pdf)
+- [Gjaldskrá 2020](https://reykjanesbaer.payload.is/api/media/file/gjaldskra-2020.pdf)
+- [Gjaldskrá 2019](https://reykjanesbaer.payload.is/api/media/file/gjaldskra-2019.pdf)
+- [Gjaldskrá 2018](https://reykjanesbaer.payload.is/api/media/file/gjaldskra-2018.pdf)
+- [Gjaldskrá 2017](https://reykjanesbaer.payload.is/api/media/file/gjaldskra-2017.pdf)
+- [Gjaldskrá 2016](https://reykjanesbaer.payload.is/api/media/file/gjaldskra-2016.pdf)
+- [Gjaldskrá 2015](https://reykjanesbaer.payload.is/api/media/file/gjaldskra-2015.pdf)
+- [Gjaldskrá 2014](https://reykjanesbaer.payload.is/api/media/file/gjaldskra-2014.pdf)
+- [Gjaldskrá 2013](https://reykjanesbaer.payload.is/api/media/file/gjaldskra-2013.pdf)

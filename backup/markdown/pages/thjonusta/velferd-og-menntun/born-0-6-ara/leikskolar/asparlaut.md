@@ -35,9 +35,9 @@ Við leggjum áherslu á alhliða þroska barna með leiknum að leiðarljósi. 
 
 #### **HREYFING –NÆRING – VIRÐING – SKAPANDI STARF**
 
-- 
-- 
-- 
+- [Starfsáætlun](https://reykjanesbaer.payload.is/api/media/file/starfsaaetlun-leikskolans-asparlaut-2026-2027.pdf)
+- [Skólanámsskrá](https://reykjanesbaer.payload.is/api/media/file/asparlaut-skolanamsskra.pdf)
+- [Leikskóladagatal](https://reykjanesbaer.payload.is/api/media/file/leikskoladagatal-asparlautar-2026-2027.pdf)
 - [Sækja um leikskóladvöl](https://umsokn.vala.is/)
 
 ![](https://reykjanesbaer.payload.is/api/media/file/heilsueflandi-leikskoli.png)

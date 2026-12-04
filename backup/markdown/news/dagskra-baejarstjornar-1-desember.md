@@ -32,4 +32,4 @@ updatedAt: "2026-12-01T09:12:43.526Z"
 
 **8.     Fjárhagsáætlun Reykjanesbæjar 2027-2030 – fyrri umræða (2026070036)**
 
-- 
+- [Fundargögn](https://reykjanesbaer.payload.is/api/media/file/fundargogn-730-fundar-baejarstjornar.pdf)

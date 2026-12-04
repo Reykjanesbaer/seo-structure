@@ -35,9 +35,9 @@ Sjálfsprottnum leik er gefinn góður tími, bæði inni og úti. Lögð er áh
 
 <!-- falinn kubbur: TextBlock -->
 
-- 
-- 
-- 
+- [Starfsáætlun](https://reykjanesbaer.payload.is/api/media/file/starfsaaetlun-tjarnarsel-2026-2027.pdf)
+- [Skólanámsskrá](https://reykjanesbaer.payload.is/api/media/file/skolanamsskra-tjarnarsel.pdf)
+- [Leikskóladagatal 2026 - 2027](https://reykjanesbaer.payload.is/api/media/file/leikskoladagatal-tjarnarsel-2026-2027.pdf)
 - [Sækja um leikskóladvöl](https://umsokn.vala.is/)
 - [Sjá staðsetningu á korti](https://www.google.com/maps/place/Tjarnarsel/@64.0019544,-22.5594048,665m/data=!3m2!1e3!4b1!4m6!3m5!1s0x48d60218a8fa554f:0x9777913ac0e73e8b!8m2!3d64.0019544!4d-22.5594048!16s%2Fg%2F1tf5ptv9?hl=en&entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D)
 

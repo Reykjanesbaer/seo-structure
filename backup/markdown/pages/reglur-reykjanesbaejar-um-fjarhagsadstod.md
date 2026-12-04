@@ -823,4 +823,4 @@ Velferðarsvið getur, ef þörf krefur, aflað frekari upplýsinga um tekjur og
 
 Neiti umsækjandi að veita upplýsingar um fjárhag sinn eða maka/sambúðarmaka stöðvast afgreiðsla umsóknar.
 
-- 
+- [Sækja PDF útgáfu (285 KB)](https://reykjanesbaer.payload.is/api/media/file/reglur-reykjanesbaejar-um-fjarhagsadstod.pdf)

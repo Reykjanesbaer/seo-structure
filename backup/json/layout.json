@@ -1,0 +1,1659 @@
+[
+  {
+    "createdAt": "2026-07-17T17:11:20.418Z",
+    "updatedAt": "2026-12-03T16:47:59.296Z",
+    "tenant": "69c408ff576900494461aa30",
+    "header": {
+      "servicePortalLink": {
+        "type": "custom",
+        "url": "https://mittreykjanes.is/web/innskraning/island.is?delegate=true",
+        "label": "Mínar síður"
+      },
+      "navigation": [
+        {
+          "title": "Þjónusta",
+          "theme": "pink",
+          "subMenu": {
+            "links": [
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69c5256ed669c28a275965cb"
+                  },
+                  "label": "Velferð og menntun"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Skólar, leikskólar og dagforeldrar. Velferðarþjónusta og stuðningur fyrir börn og fólk á öllum aldri",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "69ccfeb6ae4cbd16617f2163"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69c5257ad669c28a27596613"
+                  },
+                  "label": "Skipulags- og byggingamál"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Skipulag og byggingarmál, byggingarleyfi og upplýsingar um lausar lóðir",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "6a047ef67b8eb79436fa6d3b"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69c526e3d669c28a27596674"
+                  },
+                  "label": "Umhverfi og samgöngur"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Sorphirða, samgöngur, snjómokstur og umhverfismál í daglegu lífi",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "6a047f207b8eb79436fa6d3c"
+              }
+            ],
+            "featuredItems": [
+              {
+                "link": {
+                  "type": "reference",
+                  "url": "",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "6a048207f54dc88e52e6bdcc"
+                  },
+                  "label": "Opnunartímar"
+                },
+                "theme": "pink",
+                "image": "6a171307f920e74ff26a1bd8",
+                "id": "69ccfecbae4cbd16617f2164"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69df8345f0eee8e848fb98ba"
+                  },
+                  "label": "Barnavernd"
+                },
+                "theme": "pink",
+                "image": "6a0c4cb4682b366936a4b420",
+                "id": "6a048190fc77d82b4edf74ff"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69c527b7d669c28a275968c4"
+                  },
+                  "label": "Strætó"
+                },
+                "theme": "pink",
+                "image": "6a04977af54dc88e52e6d076",
+                "id": "6a0481a5fc77d82b4edf7500"
+              }
+            ]
+          },
+          "id": "69ccfb69ae4cbd16617f215c"
+        },
+        {
+          "title": "Stjórnsýsla",
+          "theme": "blue",
+          "subMenu": {
+            "links": [
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69c5272ad669c28a275966c5"
+                  },
+                  "label": "Fundargerðir og stjórnskipulag"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Fundargerðir nefnda og ráða ásamt upplýsingum um stjórnskipulag ",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "6a0484ecfc77d82b4edf7501"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69c5255ad669c28a27596583"
+                  },
+                  "label": "Fjármál"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Gjöld og gjaldskrár, fjárhagsáætlanir, ársreikningar og opið bókhald",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "69ccfe7cae4cbd16617f2160"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "6a0ae6e1682b366936a4755e"
+                  },
+                  "label": "Stefnur, samþykktir og reglur"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Stefnur, samþykktir og reglur sem styðja við starf og þjónustu",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "69f9c2058468b05647162baf"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "6aad422756ccc54413b397fa"
+                  },
+                  "label": "Umsóknir og eyðublöð"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Umsóknir, eyðublöð og rafræn skil fyrir ýmsa þjónustu",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "6a048503fc77d82b4edf7502"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "6a0ae626682b366936a474a2"
+                  },
+                  "label": "Þátttaka og lýðræði"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Upplýsingar um kosningar, þátttöku og lýðræðislegt ferli",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "6a048513fc77d82b4edf7503"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69fb31e313e334f5d709f737"
+                  },
+                  "label": "Gagnatorg"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Tölulegar upplýsingar um rekstur Reykjanesbæjar, eins og íbúafjölda, atvinnuleysi og aðsóknartölur",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "id": "6a049c29fc77d82b4edf750c"
+              }
+            ],
+            "featuredItems": [
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69c52743d669c28a2759674c"
+                  },
+                  "label": "Fundargerðir"
+                },
+                "theme": "beige",
+                "image": "6a171187f920e74ff26a19dc",
+                "id": "69ccfe93ae4cbd16617f2161"
+              },
+              {
+                "link": {
+                  "type": "custom",
+                  "url": "https://reykjanesbaer.peppol.is/login",
+                  "reference": null,
+                  "label": "Reikningagátt"
+                },
+                "theme": "beige",
+                "image": "6a17115bf920e74ff26a195f",
+                "id": "6a048569fc77d82b4edf7504"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69de0e322d591b755f1ef3c5"
+                  },
+                  "label": "Skjalamóttaka"
+                },
+                "theme": "beige",
+                "image": "6a1711bef920e74ff26a1a21",
+                "id": "6a048571fc77d82b4edf7505"
+              }
+            ]
+          },
+          "id": "69ccfb76ae4cbd16617f215d"
+        },
+        {
+          "title": "Mannlíf",
+          "theme": "green",
+          "subMenu": {
+            "links": [
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69e79bb5153e4e14c1e26e56"
+                  },
+                  "label": "Íþróttir og tómstundir"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Upplýsingar um íþrótta- og tómstundastarf í Reykjanesbæ",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "6a047e5f7b8eb79436fa6d39"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69e7889a153e4e14c1e23415"
+                  },
+                  "label": "Útivist og áhugaverðir staðir"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Upplýsingar um gönguleiðir, útivist og áhugaverða staði",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "69f9c26a8468b05647162bb0"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69e7919e153e4e14c1e253c0"
+                  },
+                  "label": "Menning og listir"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Upplýsingar um menningu, listir, söfn og menningarviðburði",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "id": "6a16e83d8b533f72648433e6"
+              }
+            ],
+            "featuredItems": [
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69e7951f153e4e14c1e25c3c"
+                  },
+                  "label": "Sundlaugar"
+                },
+                "theme": "blue",
+                "image": "6a171116f920e74ff26a18c6",
+                "id": "6a0485c3fc77d82b4edf7506"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69e623dab460dbcb0979d81e"
+                  },
+                  "label": "Frístundastyrkur"
+                },
+                "theme": "blue",
+                "image": "6a1710e1f920e74ff26a1831",
+                "id": "6a048607fc77d82b4edf7507"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69c524d1d669c28a27596496"
+                  },
+                  "label": "Viðburðir"
+                },
+                "image": "6a1713abf920e74ff26a1c7d",
+                "id": "6a16fa5a4a0d9abeb90e1a28"
+              }
+            ]
+          },
+          "id": "69ccfb7eae4cbd16617f215e"
+        },
+        {
+          "title": "Reykjanesbær",
+          "theme": "grey",
+          "subMenu": {
+            "links": [
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69e2244eb460dbcb09798064"
+                  }
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Laus störf, starfsumhverfi og mannauðsmál",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "69f9c2f78468b05647162bb8"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69e230abb460dbcb0979986d"
+                  }
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Stutt yfirlit yfir sögu og þróun Reykjanesbæjar",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "69f9c29c8468b05647162bb3"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69e21c3eb460dbcb09797de8"
+                  },
+                  "label": "Markaðsefni og myndir"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Merki Reykjanesbæjar, myndir og upplýsingar um tengiliði",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "69f9c2b68468b05647162bb6"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69e22e72b460dbcb0979941f"
+                  },
+                  "label": "Barnvænt sveitarfélag"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Upplýsingar um barnvænt starf og réttindi barna í Reykjanesbæ",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "69f9c3338468b05647162bbb"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69de0beb2d591b755f1ef1a6"
+                  },
+                  "label": "Reykjaneshöfn"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Upplýsingar og tenging á þjónustusíðu hafnarinnar",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "icon": null,
+                "id": "69f9c2ab8468b05647162bb5"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "6af2fdc589ab3e6593637762"
+                  },
+                  "label": "Bær tækifæranna"
+                },
+                "text": {
+                  "root": {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "detail": 0,
+                            "format": 0,
+                            "mode": "normal",
+                            "style": "",
+                            "text": "Í kraftmiklu og ört vaxandi samfélagi eru tækifærin til uppbyggingar fjölmörg",
+                            "type": "text",
+                            "version": 1
+                          }
+                        ],
+                        "direction": null,
+                        "format": "",
+                        "indent": 0,
+                        "type": "paragraph",
+                        "version": 1,
+                        "textFormat": 0,
+                        "textStyle": ""
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "root",
+                    "version": 1
+                  }
+                },
+                "id": "6b119ce32d2c6c3c7025efd9"
+              }
+            ],
+            "featuredItems": [
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69e2244eb460dbcb09798064"
+                  },
+                  "label": "Laus störf"
+                },
+                "image": "6a43b868ccd8bc12b4d869ca",
+                "id": "6a049b74fc77d82b4edf750b"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "url": "https://www.map.is/reykjanesbaer/ ",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69e22ffeb460dbcb09799603"
+                  },
+                  "label": "Kortavefur"
+                },
+                "image": "6a43b831ccd8bc12b4d86993",
+                "id": "6a049b53fc77d82b4edf750a"
+              },
+              {
+                "link": {
+                  "type": "reference",
+                  "reference": {
+                    "relationTo": "pages",
+                    "value": "69e22c30b460dbcb097990f7"
+                  },
+                  "label": "Nýir íbúar"
+                },
+                "theme": "grey",
+                "image": "6a3e8ee31e3b000c454d2bf7",
+                "id": "69f9c3178468b05647162bba"
+              }
+            ]
+          },
+          "id": "69ccfb83ae4cbd16617f215f"
+        }
+      ],
+      "contact": {
+        "contactItems": [
+          {
+            "link": {
+              "type": "custom",
+              "url": "https://incidents.ccq.cloud/simple-form/is/pNW8XLZkwZknh2YXN/Yu6KhuyHoesEvks86",
+              "label": "Ábendingagátt"
+            },
+            "text": "Ertu með ábendingu?",
+            "icon": "eye",
+            "id": "6a28036a4ecb255d4021500e"
+          },
+          {
+            "link": {
+              "type": "reference",
+              "url": "/",
+              "reference": {
+                "relationTo": "pages",
+                "value": "69df8345f0eee8e848fb98ba"
+              },
+              "label": "Barnavernd"
+            },
+            "text": "Ef málið þolir ekki bið skaltu hafa samband símleiðis við 112",
+            "icon": "house-heart",
+            "id": "6a2803884ecb255d4021500f"
+          }
+        ]
+      }
+    },
+    "alerts": {
+      "headerAlerts": []
+    },
+    "quickSearch": {
+      "quickLinks": [
+        {
+          "link": {
+            "type": "reference",
+            "reference": {
+              "relationTo": "pages",
+              "value": "69cd317303c10a99d73709ee"
+            },
+            "label": "Laus störf"
+          },
+          "id": "6a3d24061130ebdfd8fdfce5"
+        },
+        {
+          "link": {
+            "type": "reference",
+            "reference": {
+              "relationTo": "pages",
+              "value": "69c52743d669c28a2759674c"
+            },
+            "label": "Fundargerðir"
+          },
+          "id": "6a3d242c1130ebdfd8fdfce6"
+        },
+        {
+          "link": {
+            "type": "reference",
+            "reference": {
+              "relationTo": "pages",
+              "value": "69e7951f153e4e14c1e25c3c"
+            },
+            "label": "Sundlaugar"
+          },
+          "id": "6a3d24371130ebdfd8fdfce7"
+        },
+        {
+          "link": {
+            "type": "reference",
+            "reference": {
+              "relationTo": "pages",
+              "value": "69c527b7d669c28a275968c4"
+            },
+            "label": "Strætó"
+          },
+          "id": "6a3d24411130ebdfd8fdfce8"
+        },
+        {
+          "link": {
+            "type": "reference",
+            "reference": {
+              "relationTo": "pages",
+              "value": "6a01e60813e334f5d70a6eea"
+            },
+            "label": "Fjárhagsaðstoð"
+          },
+          "id": "6a3d24d2ef25c72c1f7d6125"
+        },
+        {
+          "link": {
+            "type": "reference",
+            "url": "https://incidents.ccq.cloud/simple-form/is/pNW8XLZkwZknh2YXN/Yu6KhuyHoesEvks86",
+            "reference": {
+              "relationTo": "pages",
+              "value": "6ad1fcbba562c33a8e14baa1"
+            },
+            "label": "Ábendingagátt"
+          },
+          "id": "6ad1faac2cc3b362b32add6d"
+        },
+        {
+          "link": {
+            "type": "reference",
+            "reference": {
+              "relationTo": "pages",
+              "value": "69df8345f0eee8e848fb98ba"
+            },
+            "label": "Barnavernd"
+          },
+          "id": "6a3d24551130ebdfd8fdfce9"
+        }
+      ]
+    },
+    "footer": {
+      "kicker": "Gildin okkar",
+      "title": "Reykjanesbær veitir fjölbreytta þjónustu í öflugu samfélagi með jákvæðni að leiðarljósi",
+      "contactInfo": {
+        "root": {
+          "children": [
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Ráðhús Reykjanesbæjar",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "heading",
+              "version": 1,
+              "tag": "h2"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Grænásbraut 910",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "link",
+                  "version": 3,
+                  "fields": {
+                    "url": "https://www.google.com/maps/place/Gr%C3%A6n%C3%A1sbraut+910",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "id": "6a02e246510c648b76480a52"
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": " / 262 Reykjanesbær",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "reykjanesbaer@reykjanesbaer.is",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "link",
+                  "version": 3,
+                  "fields": {
+                    "url": "mailto:reykjanesbaer@reykjanesbaer.is",
+                    "newTab": true,
+                    "linkType": "custom"
+                  },
+                  "id": "69ccf9c702f1e4dfad7aca5d"
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "421 6700",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "link",
+                  "version": 3,
+                  "fields": {
+                    "url": "tel:4216700",
+                    "linkType": "custom"
+                  },
+                  "id": "69f371b3f193c260e7c17f1f"
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Kt: 470794-2169",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Opnunartími",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "heading",
+              "version": 1,
+              "tag": "h2"
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "09:00-15:00 alla virka daga",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            }
+          ],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "root",
+          "version": 1
+        }
+      },
+      "links": [
+        {
+          "title": "Flýtileiðir",
+          "sublinks": [
+            {
+              "link": {
+                "type": "reference",
+                "reference": {
+                  "relationTo": "pages",
+                  "value": "69c52743d669c28a2759674c"
+                }
+              },
+              "id": "6abd0e66c1d30d611e9ed60f"
+            },
+            {
+              "link": {
+                "type": "reference",
+                "reference": {
+                  "relationTo": "pages",
+                  "value": "69cd317303c10a99d73709ee"
+                }
+              },
+              "id": "6abd0e72c1d30d611e9ed610"
+            },
+            {
+              "link": {
+                "type": "reference",
+                "reference": {
+                  "relationTo": "pages",
+                  "value": "6aad422756ccc54413b397fa"
+                }
+              },
+              "id": "69ccfb5dae4cbd16617f215a"
+            },
+            {
+              "link": {
+                "type": "reference",
+                "reference": {
+                  "relationTo": "pages",
+                  "value": "69de04e62d591b755f1ee880"
+                },
+                "label": "Reikningagátt"
+              },
+              "id": "6ad1ee9e78ed3b4cdb521fa3"
+            }
+          ],
+          "id": "69ccfb23ae4cbd16617f2155"
+        },
+        {
+          "title": "Þjónusta",
+          "sublinks": [
+            {
+              "link": {
+                "type": "reference",
+                "reference": {
+                  "relationTo": "pages",
+                  "value": "69c527b7d669c28a275968c4"
+                }
+              },
+              "id": "69ccfb61ae4cbd16617f215b"
+            },
+            {
+              "link": {
+                "type": "reference",
+                "reference": {
+                  "relationTo": "pages",
+                  "value": "6a048207f54dc88e52e6bdcc"
+                }
+              },
+              "id": "6abd0ec6c1d30d611e9ed611"
+            },
+            {
+              "link": {
+                "type": "reference",
+                "reference": {
+                  "relationTo": "pages",
+                  "value": "69e7951f153e4e14c1e25c3c"
+                }
+              },
+              "id": "6abd0ed0c1d30d611e9ed612"
+            }
+          ],
+          "id": "69ccfb26ae4cbd16617f2156"
+        }
+      ],
+      "socialLinks": [
+        {
+          "link": {
+            "type": "custom",
+            "url": "https://www.facebook.com/reykjanesbaer.is",
+            "label": "Facebook"
+          },
+          "icon": "facebook",
+          "id": "69ccfb2dae4cbd16617f2157"
+        },
+        {
+          "link": {
+            "type": "custom",
+            "url": "https://www.instagram.com/reykjanesbaer/",
+            "label": "Instagram"
+          },
+          "icon": "instagram",
+          "id": "69ccfb3fae4cbd16617f2158"
+        },
+        {
+          "link": {
+            "type": "custom",
+            "url": "https://www.youtube.com/channel/UCh0dQtSeX8ovgEAaAU9I1zQ",
+            "label": "YouTube"
+          },
+          "icon": "youtube",
+          "id": "69ccfb52ae4cbd16617f2159"
+        }
+      ]
+    },
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "id": "6a5a6238e3d6efafbadf8ffd"
+  },
+  {
+    "createdAt": "2026-11-09T15:43:51.116Z",
+    "updatedAt": "2026-12-03T13:45:52.993Z",
+    "tenant": "6af1e82989ab3e6593629876",
+    "header": {
+      "servicePortalLink": {
+        "type": "reference"
+      },
+      "navigation": [
+        {
+          "title": "Þjónusta",
+          "subMenu": {
+            "links": [
+              {
+                "link": {
+                  "type": "custom",
+                  "url": "https://sofn.reykjanesbaer.is/bokasafn/thjonusta/born",
+                  "label": "Börn"
+                },
+                "id": "6af1ea1b1ca189fd2b7c8a58"
+              }
+            ],
+            "featuredItems": []
+          },
+          "id": "6af1ea021ca189fd2b7c8a57"
+        }
+      ],
+      "contact": {
+        "contactItems": []
+      }
+    },
+    "alerts": {
+      "headerAlerts": []
+    },
+    "quickSearch": {
+      "quickLinks": []
+    },
+    "footer": {
+      "title": "Bókasafn Reykjanesbæjar - framúrskarandi þjónustsa",
+      "contactInfo": {
+        "root": {
+          "children": [
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Aðalsafn - Hjallavegi 2  - sími: 421 6770",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Stapasafn - Dalsbraut 11 - sími: 420 1660",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "bokasafn@reykjanesbaer.is",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "",
+                  "indent": 0,
+                  "type": "link",
+                  "version": 3,
+                  "fields": {
+                    "linkType": "custom",
+                    "newTab": false,
+                    "url": "mailto:bokasafn@reykjanesbaer.is"
+                  },
+                  "id": "6af1eabffa3b0551e0be6391"
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            },
+            {
+              "children": [
+                {
+                  "type": "linebreak",
+                  "version": 1
+                },
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "Opnunartímar ",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "format": "start",
+              "indent": 0,
+              "type": "heading",
+              "version": 1,
+              "tag": "h3"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 1,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Aðalsafn ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "type": "linebreak",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 2,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Virka daga:  9.00 - 18.00 / laugardaga og sunnudaga: 10.00 - 17.00",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "start",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 1
+                },
+                {
+                  "children": [
+                    {
+                      "detail": 0,
+                      "format": 1,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Stapasafn",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 0,
+                      "mode": "normal",
+                      "style": "",
+                      "text": " ",
+                      "type": "text",
+                      "version": 1
+                    },
+                    {
+                      "type": "linebreak",
+                      "version": 1
+                    },
+                    {
+                      "detail": 0,
+                      "format": 2,
+                      "mode": "normal",
+                      "style": "",
+                      "text": "Virka daga:  8.00 - 18.00 / laugardaga: 10.00 - 14.00",
+                      "type": "text",
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "format": "start",
+                  "indent": 0,
+                  "type": "listitem",
+                  "version": 1,
+                  "value": 2
+                }
+              ],
+              "direction": null,
+              "format": "",
+              "indent": 0,
+              "type": "list",
+              "version": 1,
+              "textFormat": 1,
+              "listType": "bullet",
+              "start": 1,
+              "tag": "ul"
+            }
+          ],
+          "direction": null,
+          "format": "",
+          "indent": 0,
+          "type": "root",
+          "version": 1
+        }
+      },
+      "links": [],
+      "socialLinks": []
+    },
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "6af1ea3789ab3e6593629cd3"
+  }
+]

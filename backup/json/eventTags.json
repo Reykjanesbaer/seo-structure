@@ -1,0 +1,128 @@
+[
+  {
+    "createdAt": "2026-04-08T13:09:26.280Z",
+    "updatedAt": "2026-04-08T13:09:26.280Z",
+    "name": "Tónleikar",
+    "slug": "tonleikar",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69d65386a3b8c3d9fb9523ae"
+  },
+  {
+    "createdAt": "2026-04-08T13:47:21.725Z",
+    "updatedAt": "2026-04-08T13:47:21.725Z",
+    "name": "Fjölskylduviðburður",
+    "slug": "fjolskylduvidburdur",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69d65c69c3b37993a59e347d"
+  },
+  {
+    "createdAt": "2026-04-08T13:47:34.055Z",
+    "updatedAt": "2026-04-08T13:47:34.055Z",
+    "name": "Tónlist",
+    "slug": "tonlist",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69d65c76c3b37993a59e349d"
+  },
+  {
+    "createdAt": "2026-04-08T13:47:40.329Z",
+    "updatedAt": "2026-04-08T13:47:40.330Z",
+    "name": "Myndlist",
+    "slug": "myndlist",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69d65c7cc3b37993a59e34bd"
+  },
+  {
+    "createdAt": "2026-04-08T13:47:46.481Z",
+    "updatedAt": "2026-04-08T13:47:46.481Z",
+    "name": "Leiklist",
+    "slug": "leiklist",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69d65c82c3b37993a59e34dd"
+  },
+  {
+    "createdAt": "2026-04-08T13:47:52.319Z",
+    "updatedAt": "2026-04-08T13:47:52.319Z",
+    "name": "Heilsa",
+    "slug": "heilsa",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69d65c88c3b37993a59e34fd"
+  },
+  {
+    "createdAt": "2026-04-08T13:47:58.113Z",
+    "updatedAt": "2026-04-08T13:47:58.113Z",
+    "name": "Íþróttir",
+    "slug": "ithrottir",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69d65c8ec3b37993a59e351d"
+  },
+  {
+    "createdAt": "2026-09-21T13:43:56.412Z",
+    "updatedAt": "2026-09-21T13:43:56.412Z",
+    "name": "Fyrirlestrar og málþing",
+    "slug": "fyrirlestrar-og-malthing",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "id": "6ab1349c56ccc54413b3eb50"
+  },
+  {
+    "createdAt": "2026-09-21T14:55:54.533Z",
+    "updatedAt": "2026-09-21T14:55:54.533Z",
+    "name": "Skemmtun",
+    "slug": "skemmtun",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "id": "6ab1457adaeb6a929341af89"
+  },
+  {
+    "createdAt": "2026-09-21T15:00:19.776Z",
+    "updatedAt": "2026-09-21T15:00:19.776Z",
+    "name": "Samfélag og menning",
+    "slug": "samfelag-og-menning",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "id": "6ab14683daeb6a929341b1df"
+  },
+  {
+    "createdAt": "2026-09-21T15:00:35.040Z",
+    "updatedAt": "2026-09-21T15:00:35.040Z",
+    "name": "Fyrir eldri borgara",
+    "slug": "fyrir-eldri-borgara",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "id": "6ab14693daeb6a929341b20b"
+  },
+  {
+    "createdAt": "2026-09-22T13:36:56.916Z",
+    "updatedAt": "2026-09-22T13:36:56.916Z",
+    "name": "Fyrir börnin",
+    "slug": "fyrir-bornin",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "draft",
+    "id": "6ab2847852217ef0a97f6c28"
+  },
+  {
+    "createdAt": "2026-09-29T16:59:55.335Z",
+    "updatedAt": "2026-09-29T16:59:55.335Z",
+    "name": "Heilsuvika",
+    "slug": "heilsuvika",
+    "updatedBy": "69d7c79d5054e8dd13554f6f",
+    "_status": "published",
+    "id": "6abbee8b911626df513a6826"
+  },
+  {
+    "createdAt": "2026-11-11T10:38:39.402Z",
+    "updatedAt": "2026-11-11T10:38:44.732Z",
+    "name": "Aðventugarðurinn",
+    "slug": "adventugardurinn",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "_status": "published",
+    "id": "6af445af89ab3e6593646e71"
+  }
+]

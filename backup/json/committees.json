@@ -1,0 +1,230 @@
+[
+  {
+    "createdAt": "2026-09-11T13:30:51.725Z",
+    "updatedAt": "2026-09-11T13:30:51.725Z",
+    "title": "Bæjarstjórn Reykjanesbæjar",
+    "slug": "baejarstjorn-reykjanesbaejar",
+    "meetings": {
+      "docs": [
+        "6b0fdabdb6111ac7c9e0d8ed",
+        "6afeb5c92fb99e8aac7729a3",
+        "6aeb0eb11d18d3ede4be1417",
+        "6ad8bd6d298427819fa62ddb",
+        "6acf5dafbd88ce91a8ca21b5",
+        "6ac767573aeae6fa5a497a6b",
+        "6aa4028b9e60ab042ccf981f",
+        "6ac7a0d5fbf273783e6c243f",
+        "6ac7a172fbf273783e6c2540",
+        "6ac7a590fbf273783e6c27d5"
+      ],
+      "hasNextPage": true
+    },
+    "id": "6aa4028b9e60ab042ccf981c"
+  },
+  {
+    "createdAt": "2026-09-11T13:31:41.005Z",
+    "updatedAt": "2026-09-11T13:31:41.005Z",
+    "title": "Menntaráð",
+    "slug": "menntarad",
+    "meetings": {
+      "docs": [
+        "6af7257e89ab3e659366862e",
+        "6ac8f4813a97563d66b8d0cc",
+        "6aa402bd9e60ab042ccf9850",
+        "6ad61f46a562c33a8e15d5ad",
+        "6ad6200ea562c33a8e15d62c",
+        "6afb1fc489ab3e65936993ea",
+        "6afb20f089ab3e6593699634",
+        "6afb217289ab3e6593699743",
+        "6afb226e89ab3e6593699833",
+        "6afb232089ab3e6593699a07"
+      ],
+      "hasNextPage": true
+    },
+    "id": "6aa402bd9e60ab042ccf984d"
+  },
+  {
+    "createdAt": "2026-09-24T08:46:38.380Z",
+    "updatedAt": "2026-09-24T08:46:38.380Z",
+    "title": "Íþrótta-, tómstunda- og menningarráð",
+    "slug": "ithrotta-tomstunda-og-menningarrad",
+    "meetings": {
+      "docs": [
+        "6b098666b6111ac7c9dcbaa9",
+        "6adf30a108acf28b4c37d59e",
+        "6ab4e36e5b1265128aa1c1d8",
+        "6ad62645a562c33a8e15d84f",
+        "6ad626d3a562c33a8e15d953",
+        "6ad62883a562c33a8e15dadc",
+        "6ad6294ea562c33a8e15db38",
+        "6ad62b00a562c33a8e15dcaa",
+        "6ad62bb1a562c33a8e15dd74",
+        "6ad62c45a562c33a8e15ddd9"
+      ],
+      "hasNextPage": true
+    },
+    "id": "6ab4e36e5b1265128aa1c1d5"
+  },
+  {
+    "createdAt": "2026-09-24T15:14:30.615Z",
+    "updatedAt": "2026-09-24T15:14:30.615Z",
+    "title": "Afgreiðslufundir byggingarfulltrúa",
+    "slug": "afgreidslufundir-byggingarfulltrua",
+    "meetings": {
+      "docs": [
+        "6af4705889ab3e65936492c6",
+        "6ae0b6171d18d3ede4b754a9",
+        "6ad79944298427819fa51b86",
+        "6ac7a668fbf273783e6c2864",
+        "6ab53e564dd55428f0129842",
+        "6ad2159ea562c33a8e14da30",
+        "6ad2173aa562c33a8e14db2d",
+        "6ad21802a562c33a8e14dbb5",
+        "6ad218fba562c33a8e14dc69",
+        "6ad219f7a562c33a8e14dd3e"
+      ],
+      "hasNextPage": true
+    },
+    "id": "6ab53e564dd55428f012983f"
+  },
+  {
+    "createdAt": "2026-09-30T15:46:58.616Z",
+    "updatedAt": "2026-09-30T15:46:58.616Z",
+    "title": "Leikskólaráð",
+    "slug": "leikskolarad",
+    "meetings": {
+      "docs": [
+        "6b099c53b6111ac7c9dcd100",
+        "6ae1c9ca1d18d3ede4b7e75c",
+        "6abd2ef29626c586c4cc9486",
+        "6ad62351a562c33a8e15d6e5",
+        "6ad623d0a562c33a8e15d72c"
+      ],
+      "hasNextPage": false
+    },
+    "id": "6abd2ef29626c586c4cc9482"
+  },
+  {
+    "createdAt": "2026-09-30T15:50:58.065Z",
+    "updatedAt": "2026-09-30T15:50:58.065Z",
+    "title": "Bæjarráð Reykjanesbæjar",
+    "slug": "baejarrad-reykjanesbaejar",
+    "meetings": {
+      "docs": [
+        "6b11518e165af3cd0e8d1b68",
+        "6b0944fcb6111ac7c9dc2c73",
+        "6b000375035e6791d5053341",
+        "6af5cff489ab3e659365a815",
+        "6aec66951d18d3ede4bef3de",
+        "6ae33a9d1d18d3ede4b8e4dc",
+        "6ada2a8c08acf28b4c34d02a",
+        "6ad0e6e8a562c33a8e146e04",
+        "6ac78b0bad2729b5082d1b7f",
+        "6abf80610bed54e87b359fad"
+      ],
+      "hasNextPage": true
+    },
+    "id": "6abd2fe29626c586c4cc96e9"
+  },
+  {
+    "createdAt": "2026-09-30T15:59:22.741Z",
+    "updatedAt": "2026-09-30T15:59:22.741Z",
+    "title": "Skipulagsráð",
+    "slug": "skipulagsrad",
+    "meetings": {
+      "docs": [
+        "6b04071342c311adb6ce10f1",
+        "6aedbcb59038651d7ec7499c",
+        "6adb789508acf28b4c35aca2",
+        "6ac385e80bed54e87b373300",
+        "6abfad490bed54e87b360728",
+        "6abd31da9626c586c4cc9929",
+        "6acf7611bd88ce91a8ca2e2f",
+        "6acf7774bd88ce91a8ca2f79",
+        "6acf7b89bd88ce91a8ca31d3",
+        "6acf7f17bd88ce91a8ca331a"
+      ],
+      "hasNextPage": true
+    },
+    "id": "6abd31da9626c586c4cc9925"
+  },
+  {
+    "createdAt": "2026-09-30T16:01:34.567Z",
+    "updatedAt": "2026-09-30T16:01:34.567Z",
+    "title": "Atvinnu- og hafnarráð",
+    "slug": "atvinnu-og-hafnarrad",
+    "meetings": {
+      "docs": [
+        "6af71a7089ab3e6593667dcb",
+        "6ad1efc3a562c33a8e14af1e",
+        "6abd325e9626c586c4cc9a35",
+        "6acf964abd88ce91a8ca410b",
+        "6acf9702bd88ce91a8ca41e5",
+        "6ad1fea3a562c33a8e14beb2",
+        "6ad201b6a562c33a8e14c0fb",
+        "6ad202dda562c33a8e14c2a0",
+        "6ad2061aa562c33a8e14c7fb",
+        "6ad206e6a562c33a8e14c936"
+      ],
+      "hasNextPage": true
+    },
+    "id": "6abd325e9626c586c4cc9a31"
+  },
+  {
+    "createdAt": "2026-09-30T16:05:24.733Z",
+    "updatedAt": "2026-09-30T16:05:24.733Z",
+    "title": "Umhverfis- og framkvæmdaráð",
+    "slug": "umhverfis-og-framkvaemdarad",
+    "meetings": {
+      "docs": [
+        "6b07f40cb6111ac7c9db1f26",
+        "6ad2331ea562c33a8e14ede0",
+        "6ac524df7e2538852e262fba",
+        "6abd33449626c586c4cc9cd7",
+        "6acf91e5bd88ce91a8ca3b17",
+        "6acf9120bd88ce91a8ca3a58"
+      ],
+      "hasNextPage": false
+    },
+    "id": "6abd33449626c586c4cc9cd3"
+  },
+  {
+    "createdAt": "2026-09-30T16:06:48.447Z",
+    "updatedAt": "2026-09-30T16:06:48.447Z",
+    "title": "Velferðarráð",
+    "slug": "velferdarrad",
+    "meetings": {
+      "docs": [
+        "6af737fa89ab3e6593668f8c",
+        "6ad21f0ca562c33a8e14e0c2",
+        "6abd33989626c586c4cc9d63",
+        "6ad23bc3a562c33a8e14fc00",
+        "6ad23c5fa562c33a8e14fcb2",
+        "6ae341b61d18d3ede4b8f5ea",
+        "6ae343eb1d18d3ede4b8f918",
+        "6ae344b51d18d3ede4b8fb51",
+        "6ae345791d18d3ede4b8fcf8",
+        "6ae3466a1d18d3ede4b8fe6f"
+      ],
+      "hasNextPage": true
+    },
+    "id": "6abd33989626c586c4cc9d5f"
+  },
+  {
+    "createdAt": "2026-10-16T14:37:39.154Z",
+    "updatedAt": "2026-10-16T14:37:39.154Z",
+    "title": "Öldungaráð Reykjanesbæjar",
+    "slug": "oldungarad-reykjanesbaejar",
+    "meetings": {
+      "docs": [
+        "6ad236b3a562c33a8e14f0e2",
+        "6ad237f8a562c33a8e14f200",
+        "6ad238f3a562c33a8e14f2ae",
+        "6ae33d191d18d3ede4b8eeed",
+        "6ae33da31d18d3ede4b8f063"
+      ],
+      "hasNextPage": false
+    },
+    "id": "6ad236b3a562c33a8e14f0dc"
+  }
+]

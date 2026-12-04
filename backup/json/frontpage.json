@@ -1,0 +1,846 @@
+[
+  {
+    "createdAt": "2026-07-17T17:48:21.961Z",
+    "updatedAt": "2026-12-03T16:25:06.050Z",
+    "tenant": "69c408ff576900494461aa30",
+    "title": "Upplýsingavefur sveitarfélagsins Reykjanesbæjar",
+    "hero": [
+      {
+        "richTitle": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 1,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Hlýleg",
+                    "type": "text",
+                    "version": 1
+                  },
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": " og framsækin ",
+                    "type": "text",
+                    "version": 1
+                  },
+                  {
+                    "detail": 0,
+                    "format": 1,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "þjónusta",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 1,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "text": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Hér finnur þú allar helstu upplýsingar og þjónustu Reykjanesbæjar á einum stað.",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 0,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "link": {
+          "type": "reference",
+          "reference": null,
+          "label": "Nánar"
+        },
+        "image": "69d50d496fd60b23d5cedbe4",
+        "hidden": false,
+        "id": "69c40c15d63a324735320033"
+      },
+      {
+        "richTitle": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "detail": 0,
+                        "format": 1,
+                        "mode": "normal",
+                        "style": "",
+                        "text": "Frístundastyrkur",
+                        "type": "text",
+                        "version": 1
+                      },
+                      {
+                        "detail": 0,
+                        "format": 0,
+                        "mode": "normal",
+                        "style": "",
+                        "text": " sem styður við virkni og þáttöku",
+                        "type": "text",
+                        "version": 1
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "link",
+                    "version": 3,
+                    "fields": {
+                      "doc": {
+                        "label": "Frístundastyrkur",
+                        "relationTo": "pages",
+                        "value": "69e623dab460dbcb0979d81e"
+                      },
+                      "newTab": false,
+                      "linkType": "internal"
+                    },
+                    "id": "6aad528e8631b27302f1c9fa"
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 1,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "text": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Frístundastyrkurinn er fyrir börn 4-18 ára og fólk 67 ára og eldra. Styrkurinn nýtist í íþrótta-, tómstunda- og listastarf.",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 0,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "link": {
+          "type": "reference"
+        },
+        "image": "69d50d376fd60b23d5cedbbf",
+        "hidden": true,
+        "id": "69c40b71d63a324735320032"
+      },
+      {
+        "richTitle": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Skautagleði á ",
+                    "type": "text",
+                    "version": 1
+                  },
+                  {
+                    "detail": 0,
+                    "format": 1,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Aðventusvellinu",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 0,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "text": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Aðventusvellið opnar 13. nóvember í Skrúðgarðinum í Keflavík og færir með sér skemmtilega stemningu í aðdraganda jóla. Það er því tilvalið að reima á sig skautana og njóta samverunnar.",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 0,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "link": {
+          "type": "custom",
+          "url": "https://www.adventusvellid.is/",
+          "label": "Sjá nánar"
+        },
+        "image": "6af1dfaf89ab3e6593628c98",
+        "hidden": false,
+        "id": "69c40c3bd63a324735320034"
+      },
+      {
+        "richTitle": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 1,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Komdu",
+                    "type": "text",
+                    "version": 1
+                  },
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": " og njóttu aðventunnar með okkur!",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 1,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "text": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Aðventugarðurinn í Reykjanesbæ verður opinn fyrstu þrjár helgarnar í desember, laugardaga kl. 15–18 og sunnudaga kl. 13–16, auk Þorláksmessu kl. 18–21.",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 0,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "link": {
+          "type": "reference",
+          "reference": {
+            "relationTo": "events",
+            "value": "6af1d09889ab3e6593627c37"
+          }
+        },
+        "image": "6af43eed89ab3e659364612b",
+        "hidden": false,
+        "id": "6b1194ae1914b9491f36c4a1"
+      }
+    ],
+    "suggestions": [
+      {
+        "link": {
+          "type": "reference",
+          "url": "",
+          "reference": {
+            "relationTo": "pages",
+            "value": "69cd317303c10a99d73709ee"
+          },
+          "label": "Laus störf"
+        },
+        "id": "69cd4ad5426f1f66347dab30"
+      },
+      {
+        "link": {
+          "type": "reference",
+          "reference": {
+            "relationTo": "pages",
+            "value": "69c52743d669c28a2759674c"
+          },
+          "label": "Fundargerðir"
+        },
+        "id": "69cd4ad9426f1f66347dab31"
+      },
+      {
+        "link": {
+          "type": "reference",
+          "reference": {
+            "relationTo": "pages",
+            "value": "69e7951f153e4e14c1e25c3c"
+          },
+          "label": "Sundlaugar"
+        },
+        "id": "69cd4add426f1f66347dab32"
+      },
+      {
+        "link": {
+          "type": "reference",
+          "reference": {
+            "relationTo": "pages",
+            "value": "69c527b7d669c28a275968c4"
+          },
+          "label": "Strætó"
+        },
+        "id": "6a3d21d5aad03c06ae03c8a6"
+      },
+      {
+        "link": {
+          "type": "reference",
+          "reference": {
+            "relationTo": "pages",
+            "value": "69df8345f0eee8e848fb98ba"
+          },
+          "label": "Barnavernd"
+        },
+        "id": "6a3d22f2aad03c06ae03c8a8"
+      },
+      {
+        "link": {
+          "type": "reference",
+          "reference": {
+            "relationTo": "pages",
+            "value": "6a01e60813e334f5d70a6eea"
+          },
+          "label": "Fjárhagsaðstoð"
+        },
+        "id": "6a3d22feaad03c06ae03c8a9"
+      },
+      {
+        "link": {
+          "type": "custom",
+          "url": "https://incidents.ccq.cloud/simple-form/is/pNW8XLZkwZknh2YXN/Yu6KhuyHoesEvks86",
+          "label": "Ábendingagátt"
+        },
+        "id": "6ad1fdbc2cc3b362b32add71"
+      }
+    ],
+    "blocks": [
+      {
+        "blockType": "NewsListBlock",
+        "title": "Fréttir og tilkynningar",
+        "link": {
+          "type": "reference",
+          "reference": {
+            "relationTo": "pages",
+            "value": "69c524a8d669c28a27596414"
+          },
+          "label": "Sjá allt"
+        },
+        "filterByTag": [],
+        "count": 5,
+        "featured": true,
+        "hideBlock": false,
+        "id": "69c40d56d63a324735320035",
+        "blockName": "Fréttir og tilkynningar",
+        "news": []
+      },
+      {
+        "blockType": "NumbersBlock",
+        "kicker": "Tölfræði",
+        "theme": "pink",
+        "title": "Gagnatorg",
+        "text": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "detail": 0,
+                        "format": 1,
+                        "mode": "normal",
+                        "style": "",
+                        "text": "Gagnatorgið",
+                        "type": "text",
+                        "version": 1
+                      }
+                    ],
+                    "direction": null,
+                    "format": "",
+                    "indent": 0,
+                    "type": "link",
+                    "version": 3,
+                    "fields": {
+                      "doc": {
+                        "label": "Gagnatorg",
+                        "relationTo": "pages",
+                        "value": "69fb31e313e334f5d709f737"
+                      },
+                      "linkType": "internal"
+                    },
+                    "id": "6a33f12605ed8a0170cbe464"
+                  },
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": " veitir aðgengi að lykiltölum um starfsemi og þróun Reykjanesbæjar. Þar getur þú fylgst með íbúaþróun, fjármálum, gestafjölda og fleiri mælikvörðum sem hjálpa til við að varpa ljósi á stöðu og þróun sveitarfélagsins.",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 0,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "link": {
+          "type": "reference",
+          "reference": {
+            "relationTo": "pages",
+            "value": "69fb31e313e334f5d709f737"
+          },
+          "label": "Skoða Gagnatorg"
+        },
+        "image": "6a3e8c471e3b000c454d2822",
+        "numbers": [
+          {
+            "number": 24600,
+            "suffix": "+",
+            "label": "Íbúar",
+            "id": "69c40d8ad63a324735320037"
+          },
+          {
+            "number": 14500,
+            "suffix": "",
+            "label": "Hektarar lands",
+            "id": "69c40d95d63a324735320038"
+          },
+          {
+            "number": 55,
+            "suffix": "",
+            "label": "Leikvellir",
+            "id": "69d4d667e2617b8cc0c413f6"
+          },
+          {
+            "number": 4,
+            "label": "Hafnir",
+            "id": "69d4d67be2617b8cc0c413f7"
+          }
+        ],
+        "hideBlock": false,
+        "id": "69c40d7ad63a324735320036",
+        "blockName": "Tölfræði"
+      },
+      {
+        "blockType": "EventListBlock",
+        "title": "Viðburðir",
+        "link": {
+          "type": "reference",
+          "reference": {
+            "relationTo": "pages",
+            "value": "69c524d1d669c28a27596496"
+          },
+          "label": "Sjá allt",
+          "queryParams": ""
+        },
+        "mode": "automatic",
+        "count": 3,
+        "hideBlock": false,
+        "id": "69c40decd63a32473532003a",
+        "blockName": "Viðburðir"
+      },
+      {
+        "blockType": "LatestMeetingsBlock",
+        "title": "Fundargerðir",
+        "text": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Hér birtast nýjustu fundargerðir nefnda, ráða og bæjarstjórnar. Þú getur einnig fylgst með einstökum málum með því að skrá netfangið þitt og færð tilkynningu þegar nýjar upplýsingar birtast í fundargerðum. ",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 0,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "link": {
+          "type": "reference",
+          "reference": {
+            "relationTo": "pages",
+            "value": "69c52743d669c28a2759674c"
+          },
+          "label": "Sjá allar fundargerðir"
+        },
+        "image": "6a171187f920e74ff26a19dc",
+        "hideBlock": false,
+        "id": "69c40dfdd63a32473532003b",
+        "blockName": "Fundargerðir",
+        "filters": {}
+      },
+      {
+        "blockType": "MarqueeBlock",
+        "title": "Barnvænt sveitarfélag",
+        "text": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Reykjanesbær hefur innleitt Barnasáttmála Sameinuðu þjóðanna með þátttöku í verkefninu Barnvænt sveitarfélag. Með því eru réttindi, velferð og sjónarmið barna og ungmenna höfð að leiðarljósi í allri ákvarðanatöku sveitarfélagsins. Markviss fræðsla, stöðumat og aðgerðir stuðla að því að efla þátttöku barna, tryggja jafnræði og skapa samfélag þar sem rödd barna fær að heyrast.",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 0,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "link": {
+          "type": "reference",
+          "url": "/",
+          "reference": {
+            "relationTo": "pages",
+            "value": "69e22e72b460dbcb0979941f"
+          },
+          "label": "Sjá nánar"
+        },
+        "images": [
+          {
+            "image": "6a350f22c235c5dcf739c1f1",
+            "id": "69c40e1ed63a32473532003d"
+          },
+          {
+            "image": "6a350efcc235c5dcf739c1d8",
+            "id": "69c40e22d63a32473532003e"
+          },
+          {
+            "image": "6a350f44c235c5dcf739c1fd",
+            "id": "69c40e25d63a32473532003f"
+          },
+          {
+            "image": "6a350f0bc235c5dcf739c1de",
+            "id": "6a3511f07184c43a46caed17"
+          },
+          {
+            "image": "6a350ef5c235c5dcf739c1c6",
+            "id": "6a3511f37184c43a46caed18"
+          },
+          {
+            "image": "6a350f11c235c5dcf739c1e5",
+            "id": "6a3512187184c43a46caed19"
+          },
+          {
+            "image": "6a350efac235c5dcf739c1d2",
+            "id": "6a35122d7184c43a46caed1b"
+          },
+          {
+            "image": "6a350f31c235c5dcf739c1f7",
+            "id": "6a3512247184c43a46caed1a"
+          }
+        ],
+        "hideBlock": false,
+        "id": "69c40e0bd63a32473532003c",
+        "blockName": "Reykjanesbær fyrir börnin okkar"
+      },
+      {
+        "blockType": "ContactBlock",
+        "kicker": "",
+        "theme": "grey",
+        "title": "Hafa samband",
+        "image": "6a0c4cb4682b366936a4b420",
+        "links": [
+          {
+            "link": {
+              "type": "custom",
+              "url": "",
+              "label": "Netspjall"
+            },
+            "subTitle": "Spjallaðu við þjónustufulltrúa ",
+            "icon": "conversation",
+            "id": "69c40e38d63a324735320041"
+          },
+          {
+            "link": {
+              "type": "custom",
+              "url": "https://incidents.ccq.cloud/simple-form/is/pNW8XLZkwZknh2YXN/Yu6KhuyHoesEvks86",
+              "label": "Ábendingagátt"
+            },
+            "subTitle": "Ertu með ábendingu?",
+            "icon": "eye",
+            "id": "69c40e52d63a324735320042"
+          },
+          {
+            "link": {
+              "type": "reference",
+              "url": "/",
+              "reference": {
+                "relationTo": "pages",
+                "value": "69df8345f0eee8e848fb98ba"
+              },
+              "label": "Barnavernd"
+            },
+            "subTitle": "Ef málið þolir ekki bið skaltu hafa samband símleiðis við 112",
+            "icon": "house-heart",
+            "id": "69d4d6b6e2617b8cc0c413f8"
+          }
+        ],
+        "hideBlock": false,
+        "id": "69c40e33d63a324735320040",
+        "blockName": "Hafa samband"
+      }
+    ],
+    "meta": {
+      "title": "",
+      "description": "Á vefsíðu Reykjanesbæjar getur þú nálgast mikilvægar tilkynningar, upplýsingar um þjónustu sveitarfélagsins og stjórnkerfi.",
+      "image": null
+    },
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "id": "6a5a6ae564327e4786595a6a"
+  },
+  {
+    "createdAt": "2026-11-09T15:49:47.463Z",
+    "updatedAt": "2026-11-09T15:49:47.463Z",
+    "tenant": "6af1e82989ab3e6593629876",
+    "title": "Bókasafn Reykjanesbæjar",
+    "hero": [
+      {
+        "richTitle": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Nýr vefur Bókasafns Reykjanesbæjar",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 0,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "text": {
+          "root": {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Ný vefsíða Bókasafn reykjanesbæjar er komin í lfotið.",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "paragraph",
+                "version": 1,
+                "textFormat": 0,
+                "textStyle": ""
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "root",
+            "version": 1
+          }
+        },
+        "link": {
+          "type": "reference"
+        },
+        "image": "6af1eb8589ab3e659362a1ed",
+        "hidden": false,
+        "id": "6af1eb4da8d52465be15b930"
+      }
+    ],
+    "suggestions": [],
+    "blocks": null,
+    "meta": {},
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "id": "6af1eb9b89ab3e659362a21c"
+  }
+]

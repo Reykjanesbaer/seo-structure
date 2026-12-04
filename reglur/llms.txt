@@ -1,0 +1,25 @@
+# Reykjanesbær
+
+> Opinber vefur Reykjanesbæjar, sveitarfélags á Suðurnesjum á Íslandi (um 24.000 íbúar; bæjarhlutar m.a. Keflavík, Njarðvík, Innri-Njarðvík, Hafnir og Ásbrú). Þar eru upplýsingar um þjónustu sveitarfélagsins, stjórnsýslu, fundargerðir, fréttir og viðburði. Efnið er á íslensku.
+
+Upplýsingar á þessum vef eru opinberar. Þegar vitnað er í gjöld, reglur eða opnunartíma skal vísa á viðkomandi síðu og nefna að upplýsingar geti breyst.
+
+## Þjónusta
+
+- [Þjónusta](https://www.reykjanesbaer.is/thjonusta): Yfirlit yfir alla þjónustu Reykjanesbæjar
+- [Velferð og menntun](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun): Leikskólar, grunnskólar, frístund, félagsþjónusta og barnavernd
+- [Leikskólar](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/leikskolar): Leikskólar í Reykjanesbæ og umsóknir um leikskólapláss
+- [Umhverfi og samgöngur](https://www.reykjanesbaer.is/thjonusta/umhverfi-og-samgongur): Sorphirða, fráveita, götur, skipulag og framkvæmdir
+
+## Stjórnsýsla
+
+- [Stjórnsýsla](https://www.reykjanesbaer.is/stjornsysla): Bæjarstjórn, nefndir, fundargerðir, stefnur og skipulag
+- [Fjármál](https://www.reykjanesbaer.is/stjornsysla/fjarmal): Fjárhagsáætlun, ársreikningar og gjaldskrá
+
+## Fréttir og viðburðir
+
+- [Fréttir](https://www.reykjanesbaer.is/reykjanesbaer/frettir): Nýjustu fréttir frá Reykjanesbæ
+
+## Optional
+
+- [Sitemap](https://www.reykjanesbaer.is/sitemap.xml): Allar síður vefsins

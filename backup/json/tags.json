@@ -1,0 +1,92 @@
+[
+  {
+    "createdAt": "2026-03-26T12:37:16.727Z",
+    "updatedAt": "2026-03-26T12:37:16.727Z",
+    "name": "Fréttir",
+    "slug": "frettir",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69c5287cd669c28a27596978"
+  },
+  {
+    "createdAt": "2026-03-26T12:37:42.849Z",
+    "updatedAt": "2026-03-26T12:37:42.849Z",
+    "name": "Tilkynningar",
+    "slug": "tilkynningar",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69c52896d669c28a275969af"
+  },
+  {
+    "createdAt": "2026-03-26T12:37:52.217Z",
+    "updatedAt": "2026-03-26T12:37:52.217Z",
+    "name": "Auglýsingar",
+    "slug": "auglysingar",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69c528a0d669c28a275969da"
+  },
+  {
+    "createdAt": "2026-03-26T12:37:59.988Z",
+    "updatedAt": "2026-03-26T12:37:59.988Z",
+    "name": "Leikskólar",
+    "slug": "leikskolar",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69c528a7d669c28a27596a00"
+  },
+  {
+    "createdAt": "2026-03-26T12:38:10.668Z",
+    "updatedAt": "2026-03-26T12:38:10.668Z",
+    "name": "Grunnskólar",
+    "slug": "grunnskolar",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69c528b2d669c28a27596a29"
+  },
+  {
+    "createdAt": "2026-03-26T12:38:33.986Z",
+    "updatedAt": "2026-03-26T12:38:33.986Z",
+    "name": "Umhverfisvaktin",
+    "slug": "umhverfisvaktin",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69c528c9d669c28a27596a4b"
+  },
+  {
+    "createdAt": "2026-04-01T14:19:01.981Z",
+    "updatedAt": "2026-04-01T14:19:01.981Z",
+    "name": "Fólkið okkar",
+    "slug": "folkid-okkar",
+    "updatedBy": "6939886fb21ee153f5415763",
+    "_status": "published",
+    "id": "69cd295503c10a99d7370666"
+  },
+  {
+    "createdAt": "2026-07-02T13:39:39.156Z",
+    "updatedAt": "2026-07-02T13:39:39.156Z",
+    "name": "Útboð",
+    "slug": "utbod",
+    "updatedBy": "69d7c79d5054e8dd13554f6f",
+    "_status": "published",
+    "id": "6a466a1bb1712afa67290206"
+  },
+  {
+    "createdAt": "2026-10-09T13:12:26.403Z",
+    "updatedAt": "2026-10-09T13:12:26.403Z",
+    "name": "Skipulagsauglýsingar",
+    "slug": "skipulagsauglysingar",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "id": "6ac8e83a3a97563d66b8b1c1"
+  },
+  {
+    "createdAt": "2026-10-09T15:07:50.130Z",
+    "updatedAt": "2026-10-09T15:07:50.130Z",
+    "name": "Dagskrá bæjarstjórnar",
+    "slug": "dagskra-baejarstjornar",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "id": "6ac903463a97563d66b8f7fe"
+  }
+]

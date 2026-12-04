@@ -1,0 +1,257 @@
+[
+  {
+    "createdAt": "2026-04-07T10:46:58.196Z",
+    "updatedAt": "2026-09-30T10:53:10.573Z",
+    "name": "Listasafn Reykjanesbæjar",
+    "address": "Duusgata 2, 230 Keflavík",
+    "slug": "listasafn-reykjanesbaejar",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/6RoTnEqQtuYeDzQf7",
+      "label": "Listasafn Reykjanesbæjar"
+    },
+    "id": "69d4e0a26fd60b23d5cecfea"
+  },
+  {
+    "createdAt": "2026-04-07T13:30:52.398Z",
+    "updatedAt": "2026-09-30T10:52:39.087Z",
+    "name": "Duus safnahús",
+    "address": "Duus safnahús, Duusgata 2-8",
+    "slug": "duus-safnahus",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/S2iTqTKj5no4hYoW6",
+      "label": "Duus safnahús"
+    },
+    "id": "69d5070c6fd60b23d5ced5f8"
+  },
+  {
+    "createdAt": "2026-04-07T13:50:11.852Z",
+    "updatedAt": "2026-09-30T10:50:48.262Z",
+    "name": "Hljómahöll",
+    "address": "Reykjanesbær, Hjallavegur 2, 260 Njarðvík",
+    "slug": "hljomaholl",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/YbKuf5x6ka2kTDpQ9",
+      "label": "Hljómahöll"
+    },
+    "id": "69d50b936fd60b23d5ced9a3"
+  },
+  {
+    "createdAt": "2026-04-08T14:28:49.758Z",
+    "updatedAt": "2026-09-30T10:50:17.238Z",
+    "name": "Keflavíkurkirkja",
+    "slug": "keflavikurkirkja",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "address": "Kirkjuvegur 21, 230 Keflavík",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/3Un8JD5hX64uXZ5n8",
+      "label": "Keflavíkurkirkja"
+    },
+    "id": "69d66621c3b37993a59e394e"
+  },
+  {
+    "createdAt": "2026-04-08T14:29:18.889Z",
+    "updatedAt": "2026-09-30T10:54:01.924Z",
+    "name": "Bókasafn Reykjanesbæjar (Aðalbókasafn)",
+    "slug": "bokasafn-reykjanesbaejar",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/Wxnf4kJJqiaw6gW87",
+      "label": "Bókasafn Reykjanesbæjar"
+    },
+    "address": "Hljómahöll, Hjallavegur 2, 260 Reykjanesbær",
+    "id": "69d6663ec3b37993a59e397c"
+  },
+  {
+    "createdAt": "2026-09-30T10:34:44.844Z",
+    "updatedAt": "2026-09-30T10:51:26.036Z",
+    "name": "Blue Höllin",
+    "address": "Sunnubraut 34, 230 Keflavík",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/pUZ62R7eu6pnNaSQ8",
+      "label": "Sunnubraut 34, 230 Keflavík"
+    },
+    "slug": "blue-hollin",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "_status": "published",
+    "id": "6abce5c48c56ad60caa782d9"
+  },
+  {
+    "createdAt": "2026-09-30T10:51:30.611Z",
+    "updatedAt": "2026-09-30T10:51:30.612Z",
+    "name": "Reykjaneshöllin",
+    "address": "Sunnubraut, Borgarbraut 56 við, 260 Njarðvík",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/QzGi9Eug9a37R1Fx5",
+      "label": "Sunnubraut, Borgarbraut 56 við, 260 Njarðvík"
+    },
+    "slug": "reykjaneshollin",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "_status": "published",
+    "id": "6abce9b28c56ad60caa79267"
+  },
+  {
+    "createdAt": "2026-09-30T10:54:52.783Z",
+    "updatedAt": "2026-09-30T10:54:52.783Z",
+    "name": "Bókasafn Reykjanesbæjar (Stapasafn)",
+    "address": "Dalsbraut 11, 260 Njarðvík",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/uG8WjAjSfC7zmAVt5",
+      "label": "Bókasafn Reykjanesbæjar"
+    },
+    "slug": "bokasafn-reykjanesbaejar-stapasafn",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "_status": "published",
+    "id": "6abcea7c8c56ad60caa795d5"
+  },
+  {
+    "createdAt": "2026-09-30T11:08:56.668Z",
+    "updatedAt": "2026-09-30T11:08:56.668Z",
+    "name": "Hólmur Heilsa",
+    "address": "Leiran",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/sFJ21uXA4UqkxunF8",
+      "label": "Leiran"
+    },
+    "slug": "leiran",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "_status": "published",
+    "id": "6abcedc88c56ad60caa79976"
+  },
+  {
+    "createdAt": "2026-09-30T11:38:35.741Z",
+    "updatedAt": "2026-09-30T11:38:35.742Z",
+    "name": "Bardagahöll Reykjanesbæjar",
+    "address": "Smiðjuvellir 5, 230 Keflavík",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/6wy52fQTMqP3rKgH7",
+      "label": "Smiðjuvellir 5, 230 Keflavík"
+    },
+    "slug": "bardagaholl-reykjanesbaejar",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "_status": "published",
+    "id": "6abcf4bb8c56ad60caa7b0b7"
+  },
+  {
+    "createdAt": "2026-09-30T11:58:49.215Z",
+    "updatedAt": "2026-09-30T11:58:49.215Z",
+    "name": "Sporthúsið",
+    "address": "Reykjanesbær, Iceland, Flugvallarbraut 701, 262 Ásbrú",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/5a2jpAPurZC5Lg1n7",
+      "label": "Reykjanesbær, Iceland, Flugvallarbraut 701, 262 Ásbrú"
+    },
+    "slug": "sporthusid",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "_status": "published",
+    "id": "6abcf9798c56ad60caa7be10"
+  },
+  {
+    "createdAt": "2026-09-30T12:08:46.842Z",
+    "updatedAt": "2026-09-30T12:08:46.842Z",
+    "name": "OM setrið",
+    "address": "Hafnarbraut 6 260, 260 Njarðvík",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/JrBRrqCpTfXKRLC56",
+      "label": "Hafnarbraut 6 260, 260 Njarðvík"
+    },
+    "slug": "omsetrid",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "_status": "published",
+    "id": "6abcfbce8c56ad60caa7c236"
+  },
+  {
+    "createdAt": "2026-09-30T13:09:11.378Z",
+    "updatedAt": "2026-09-30T13:11:13.481Z",
+    "name": "Fimleikaakademían",
+    "address": "Borgarbraut, 260 Njarðvík",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/QcJNHT3u44orNz749",
+      "label": "Borgarbraut, 260 Njarðvík"
+    },
+    "slug": "fimleikadeild",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "_status": "published",
+    "id": "6abd09f78c56ad60caa7daf5"
+  },
+  {
+    "createdAt": "2026-09-30T13:29:45.961Z",
+    "updatedAt": "2026-09-30T13:29:45.962Z",
+    "name": "Stapalaug",
+    "address": "Dalsbraut 11, 260 Njarðvík",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/zat3GqXhwhsMYZck9",
+      "label": "Dalsbraut 11, 260 Njarðvík"
+    },
+    "slug": "stapalaug",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "_status": "published",
+    "id": "6abd0ec98e3874493d037d68"
+  },
+  {
+    "createdAt": "2026-09-30T13:31:40.543Z",
+    "updatedAt": "2026-09-30T13:31:40.543Z",
+    "name": "Vatnaveröld",
+    "address": "Sunnubraut 31, 230 Keflavík",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/iNEeD2CY1btsLrku6",
+      "label": "Sunnubraut 31, 230 Keflavík"
+    },
+    "slug": "vatnaverold",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "_status": "published",
+    "id": "6abd0f3c8e3874493d037f23"
+  },
+  {
+    "createdAt": "2026-10-01T13:07:07.675Z",
+    "updatedAt": "2026-10-01T13:07:07.675Z",
+    "name": "Heiðarskóli",
+    "address": "Heiðarhvammur, 230 Keflavík",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/H3MuLwTzdS7wDr6z7",
+      "label": "Heiðarhvammur, 230 Keflavík"
+    },
+    "slug": "heidarskoli",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "_status": "published",
+    "id": "6abe5afb0bed54e87b34fb44"
+  },
+  {
+    "createdAt": "2026-11-16T12:44:15.642Z",
+    "updatedAt": "2026-11-16T12:46:35.790Z",
+    "name": "Skrúðgarðurinn í Keflavík",
+    "address": "Suðurgata 10, 230 Keflavík",
+    "link": {
+      "type": "custom",
+      "url": "https://maps.app.goo.gl/3MbjASV5VSr9RDcHA",
+      "label": "Skrúðgarðurinn"
+    },
+    "slug": "skrudgardurinn",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "_status": "published",
+    "id": "6afafa9f89ab3e659369694d"
+  }
+]

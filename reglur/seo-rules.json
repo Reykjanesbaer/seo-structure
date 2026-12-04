@@ -1,0 +1,77 @@
+{
+  "$comment": "Vélræn útgáfa af reglur/seo-reglur.md. Notað af scripts/export.mjs (úttekt) og af LLM sem skrifa SEO-reiti. Breytið hér og í .md samtímis.",
+  "version": "1.0.0",
+  "updated": "2026-12-04",
+  "site": {
+    "name": "Reykjanesbær",
+    "mainUrl": "https://www.reykjanesbaer.is",
+    "cms": "https://reykjanesbaer.payload.is",
+    "language": "is",
+    "titleSuffix": " - Reykjanesbær",
+    "titleSuffixNote": "Vefurinn bætir sjálfkrafa ' - Reykjanesbær' aftan við <title>. Ekki skrifa það í meta.title. og:title fær meta.title án viðbótar."
+  },
+  "limits": {
+    "titleMin": 15,
+    "titleTargetMax": 45,
+    "titleTotalMax": 60,
+    "descriptionMin": 70,
+    "descriptionTargetMin": 120,
+    "descriptionTargetMax": 155,
+    "descriptionMax": 160,
+    "ogImageMinWidth": 1200,
+    "ogImageRecommended": "1200x630 (1.91:1), JPG eða WebP",
+    "ogImageMaxBytes": 1000000,
+    "ogImageTargetBytes": 300000
+  },
+  "fields": {
+    "meta.title": {
+      "required": true,
+      "pattern": "<Aðalheiti síðu> | <skýring/ávinningur>  eða bara <Aðalheiti síðu> ef það er nógu lýsandi",
+      "rules": [
+        "Einstakur á öllum vefnum.",
+        "Byrjar á því sem fólk leitar að (aðalleitarorð fremst).",
+        "Ekki enda á 'Reykjanesbær' / 'í Reykjanesbæ' nema það sé hluti af heiti; vefurinn bætir ' - Reykjanesbær' við.",
+        "Engin upphrópunarmerki, hástafaöskur, emoji eða leitarorðafylling.",
+        "Lóðrétt strik ' | ' er eini aðskilnaðurinn; ekki blanda saman ' - ', ' | ' og ':'.",
+        "Ekkert bil fremst eða aftast."
+      ]
+    },
+    "meta.description": {
+      "required": true,
+      "rules": [
+        "Ein til tvær heilar setningar, 120–155 stafir.",
+        "Segir nákvæmlega hvað er á síðunni og fyrir hvern (t.d. aldur, hverfi, þjónustu).",
+        "Inniheldur aðalleitarorð og staðarheiti (Reykjanesbær) náttúrulega einu sinni.",
+        "Endar á hvatningu þegar við á: 'Kynntu þér…', 'Sæktu um…', 'Skoðaðu…' – en ekki á öllum síðum eins.",
+        "Má ekki vera afrit af lýsingu annarrar síðu.",
+        "Engin línubil, ekkert bil aftast, engar tilvitnanir í gæsalappir nema nauðsyn."
+      ]
+    },
+    "meta.image": {
+      "required": "mælt með á öllum síðum sem eru í leiðakerfi; skylda á milliforsíðum (landing) og vinsælum þjónustusíðum",
+      "rules": [
+        "Raunveruleg mynd af staðnum/þjónustunni, ekki merki.",
+        "1200×630 px, JPG/WebP, undir 300 KB (hámark 1 MB). Vefurinn notar upprunalegu skrána í og:image.",
+        "Myndin þarf alt-texta í Media safninu."
+      ]
+    },
+    "noindex": {
+      "rules": [
+        "Nota aðeins fyrir síður sem eiga ekki að finnast í leit: prufusíður, innri síður, tvítekið efni, úreltar síður sem ekki er hægt að eyða.",
+        "Aldrei á þjónustusíður, stofnanasíður eða yfirlitssíður."
+      ]
+    },
+    "slug": {
+      "rules": [
+        "Lágstafir, íslenskir stafir umritaðir (á→a, ð→d, þ→th, æ→ae, ö→o), bandstrik á milli orða.",
+        "Breyting á slug/titli/foreldri færir slóðina strax (líka í drögum) – aðeins með samþykki og 301 tilvísun."
+      ]
+    }
+  },
+  "workflow": {
+    "saveAs": "draft",
+    "publishOnlyWhenAsked": true,
+    "neverChangeWithoutApproval": ["slug", "title", "parentField", "noindex"],
+    "cmsRoleNeeded": "Global tenant-admin eða hærra til að breyta meta reitum."
+  }
+}

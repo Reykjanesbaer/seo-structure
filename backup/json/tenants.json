@@ -1,0 +1,25 @@
+[
+  {
+    "createdAt": "2026-03-25T16:10:39.768Z",
+    "updatedAt": "2026-12-03T13:30:33.918Z",
+    "siteSearchRank": 0,
+    "isMainSite": true,
+    "name": "Reykjanesbær",
+    "defaultEventsCategory": "69c524d1d669c28a27596496",
+    "defaultNewsCategory": "69c524a8d669c28a27596414",
+    "siteUrl": "https://www.reykjanesbaer.is",
+    "id": "69c408ff576900494461aa30"
+  },
+  {
+    "createdAt": "2026-11-09T15:35:05.992Z",
+    "updatedAt": "2026-12-03T13:39:30.787Z",
+    "name": "Bókasafn Reykjanesbæjar",
+    "siteSearchRank": 2,
+    "isMainSite": false,
+    "defaultNewsCategory": null,
+    "defaultEventsCategory": null,
+    "siteUrl": "https://reykjanesbaer-bokasafn.vercel.app",
+    "logo": "6b11710eb573d4708a187e4d",
+    "id": "6af1e82989ab3e6593629876"
+  }
+]

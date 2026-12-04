@@ -125,6 +125,7 @@ function blocksToMd(blocks = [], lex, ctx) {
       case 'CardListBlock':
         if (b.title) out.push(`## ${b.title}`)
         out.push((b.cards || []).map((c) => `- ${c.title || ''}${linkMd(c.link, c.title) ? ' — ' + linkMd(c.link, c.title) : ''}${c.text ? ': ' + lex.toText(c.text) : ''}`).join('\n'))
+        if (linkMd(b.link)) out.push(linkMd(b.link))
         break
       case 'PageLinkListBlock':
         out.push([b.kicker && `*${b.kicker}*`, b.title && `## ${b.title}`, lex.toMd(b.text)].filter(Boolean).join('\n\n'))
@@ -206,13 +207,20 @@ async function main() {
   const media = new Map(data.media.map((m) => [m.id, m]))
   const urlById = new Map(data.urls.map((u) => [u.id, u]))
   const urlByOwner = new Map(data.urls.filter((u) => u.owner).map((u) => [`${u.owner.relationTo}:${u.owner.value}`, u.url]))
+  const urlDocByOwner = new Map(data.urls.filter((u) => u.owner).map((u) => [`${u.owner.relationTo}:${u.owner.value}`, u]))
   const docUrl = (collection, doc) => {
     const viaId = typeof doc.url === 'string' ? urlById.get(doc.url)?.url : doc.url?.url
     return viaId || urlByOwner.get(`${collection}:${doc.id}`) || doc.breadcrumbs?.at(-1)?.url || null
   }
   const ctx = {
     media,
-    urlForDoc: (rel, id) => urlByOwner.get(`${rel}:${id}`) || null,
+    urlForDoc: (rel, id) => {
+      if (rel === 'media') return media.get(id)?.url || null
+      const u = urlDocByOwner.get(`${rel}:${id}`)
+      if (!u) return null
+      const site = siteUrl(u.tenant)
+      return site ? site + u.url : u.url
+    },
   }
   const lex = makeLexical(ctx)
   const siteUrl = (tenantId) => (tenants.get(tenantId)?.siteUrl || tenants.get(tenantId)?.domain || '').replace(/\/$/, '')

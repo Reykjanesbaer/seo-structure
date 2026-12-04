@@ -4,7 +4,7 @@ Titill og lýsing skrifuð samkvæmt [reglur/seo-reglur.md](../reglur/seo-reglur
 
 ## Staða
 
-Birt í Payload CMS 4. desember 2026 að beiðni Arons: 199 síður fóru beint í loftið. Ein síða, [Íþrótta-, tómstunda- og menningarráð](https://reykjanesbaer.payload.is/admin/collections/pages/6a3d5ee31e3b000c454ca94e), var aðeins vistuð sem drög því á henni eru óbirt drög frá öðrum. Þau fara í loftið þegar síðan er birt næst.
+Birt í Payload CMS 4. desember 2026 að beiðni Arons: 198 síður fóru beint í loftið. Golf-síðan var birt fyrst en SEO-reitirnir svo fjarlægðir, því síðan er tóm (ábending frá Codex í #3). Ein síða, [Íþrótta-, tómstunda- og menningarráð](https://reykjanesbaer.payload.is/admin/collections/pages/6a3d5ee31e3b000c454ca94e), var aðeins vistuð sem drög því á henni eru óbirt drög frá öðrum. Þau fara í loftið þegar síðan er birt næst.
 
 Ekki tekið með (fá ekki SEO-reiti að svo stöddu):
 
@@ -16,6 +16,7 @@ Ekki tekið með (fá ekki SEO-reiti að svo stöddu):
 
 | Síða | Ástæða |
 |---|---|
+| [Golf](https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksvaedi/golf) | Síðan er tóm (aðeins fyrirsögn). Lýsing myndi lofa efni sem er ekki til. Skrifa þegar efni er komið. |
 | [Test](https://www.reykjanesbaer.is/test) | Prufusíða. Ætti að fá `noindex` eða vera afbirt. |
 | [Test - landing page](https://www.reykjanesbaer.is/test-landing-page) | Prufusíða. Ætti að fá `noindex` eða vera afbirt. |
 | [Íþróttir og tómstundir 0-6 ára](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/ithrottir-og-tomstundir) | Efnið er „Lorem ipsum“ fyllitexti. Þarf raunverulegt efni eða `noindex`. |
@@ -78,7 +79,6 @@ Ekki tekið með (fá ekki SEO-reiti að svo stöddu):
 | [Boltavellir](https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksvaedi/boltavellir) · [CMS](https://reykjanesbaer.payload.is/admin/collections/pages/69e78beb153e4e14c1e23e14) | Boltavellir \| Opnir öllum (25/40) | Boltavellir víða um Reykjanesbæ eru opnir til frjálsrar notkunar fyrir knattspyrnu, körfubolta og aðra hreyfingu. Tilvaldir fyrir leik og samveru. (146) |
 | [Fjallahjólabrautir](https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksvaedi/fjallahjolabrautir) · [CMS](https://reykjanesbaer.payload.is/admin/collections/pages/69e78da1153e4e14c1e24511) | Fjallahjólabraut á Ásbrú (24/39) | Fjallahjólabrautin á Ásbrú reynir á styrk, jafnvægi og tæknilega færni. Hún er opin til frjálsrar notkunar og hentar bæði byrjendum og vönum. (141) |
 | [Frísbígolf](https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksvaedi/frisbigolf) · [CMS](https://reykjanesbaer.payload.is/admin/collections/pages/69e78e21153e4e14c1e246d2) | Frísbígolf \| Þrír folfvellir (28/43) | Í Reykjanesbæ eru þrír ókeypis frísbígolfvellir, m.a. 11 brauta völlur við Aðalgötu og 18 brauta völlur í Njarðvíkurskógi. Kynntu þér vellina. (142) |
-| [Golf](https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksvaedi/golf) · [CMS](https://reykjanesbaer.payload.is/admin/collections/pages/69e78df8153e4e14c1e24604) | Golf \| Golfvellir og aðstaða (28/43) | Upplýsingar um golf og golfaðstöðu í Reykjanesbæ og nágrenni. Kynntu þér hvar hægt er að spila golf og æfa sveifluna í bænum og á Suðurnesjum. (142) |
 | [Hjólabrettavellir](https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksvaedi/hjolabrettavellir) · [CMS](https://reykjanesbaer.payload.is/admin/collections/pages/69e78d83153e4e14c1e2445f) | Hjólabrettavellir (17/32) | Hjólabrettavellir í Reykjanesbæ fyrir bretti, hlaupahjól og BMX-hjól. Opnir til frjálsrar notkunar fyrir byrjendur og lengra komna iðkendur. (140) |
 | [Leikvellir](https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksvaedi/leikvellir) · [CMS](https://reykjanesbaer.payload.is/admin/collections/pages/69e78cfe153e4e14c1e241e7) | Leikvellir \| Leiktæki í hverfunum (33/48) | Leikvellir eru víðs vegar um Reykjanesbæ með fjölbreyttum leiktækjum fyrir börn á ólíkum aldri. Staðsetningu leikvalla má sjá á kortavef bæjarins. (146) |
 | [Seltjörn](https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/seltjorn) · [CMS](https://reykjanesbaer.payload.is/admin/collections/pages/69e78969153e4e14c1e236e2) | Seltjörn \| Útivistarsvæði (25/40) | Seltjörn er stöðuvatn í jarðsprungu í Reykjanesbæ og vinsælt útivistarsvæði með skjólgóðum gönguleiðum. Kynntu þér svæðið og góða umgengni. (139) |

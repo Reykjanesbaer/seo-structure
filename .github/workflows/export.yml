@@ -4,9 +4,6 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '0 6 * * 1'
-  push:
-    branches: [seo-reglur-og-afrit]
-    paths: [scripts/export.mjs, reglur/seo-rules.json, .github/workflows/export.yml]
 
 permissions:
   contents: write

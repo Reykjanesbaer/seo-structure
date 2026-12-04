@@ -2,7 +2,7 @@
 
 Þetta eru allar 22 síðurnar sem höfðu `meta.title` eða `meta.description` 4. desember 2026. Tillögurnar fylgja [reglur/seo-reglur.md](../reglur/seo-reglur.md). Lengd titils er sýnd með og án „ - Reykjanesbær“ sem vefurinn bætir við (markmið ≤ 60 alls). Lýsing: markmið 120–155 stafir.
 
-Tillögurnar eru vistaðar sem **drög** í CMS. Lifandi vefur breytist ekki fyrr en drögin eru birt. „Óbreytt“ þýðir að núverandi gildi stenst reglurnar.
+Tillögurnar eru vistaðar sem **drög** í CMS (21 síða; Erindisbréf SAMTAKA-hópsins óbreytt). Lifandi vefur breytist ekki fyrr en drögin eru birt. „Óbreytt“ þýðir að núverandi gildi stenst reglurnar.
 
 ## Leikskólinn Völlur
 

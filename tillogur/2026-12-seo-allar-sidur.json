@@ -1,802 +1,798 @@
 {
- "6ad1fcbba562c33a8e14baa1": {
-  "title": "Ábendingagátt | Sendu ábendingu",
-  "description": "Sendu Reykjanesbæ ábendingu um það sem þarf að lagfæra í umhverfi eða þjónustu bæjarins. Öllum ábendingum, stórum sem smáum, er tekið fagnandi."
- },
- "6a0b0306682b366936a49100": {
-  "title": "Reglur um rafræna vöktun",
-  "description": "Reglur Reykjanesbæjar um rafræna vöktun með myndavélum í og við stofnanir bæjarins: umfang, tilgangur, meðferð upplýsinga og réttindi fólks."
- },
- "6a16cad4f920e74ff269dc92": {
-  "title": "Atvinnu- og hafnarsvið",
-  "description": "Atvinnu- og hafnarsvið Reykjanesbæjar eflir atvinnulíf og nýsköpun í bænum og sér um rekstur og þróun hafna Reykjanesbæjar. Kynntu þér verkefni sviðsins."
- },
- "6ac9036a3a97563d66b8f850": {
-  "title": "Dagskrá bæjarstjórnar",
-  "description": "Dagskrá funda bæjarstjórnar Reykjanesbæjar. Hér sérðu hvaða mál verða tekin fyrir á næstu fundum bæjarstjórnar og hvenær fundirnir eru haldnir."
- },
- "6a3959b7c235c5dcf73a1cb1": {
-  "title": "Fánahyllar | Heiðursviðurkenning",
-  "description": "Listi yfir fánahylla Reykjanesbæjar ár hvert frá upphafi. Hér má sjá hverjir hafa hlotið þennan heiður og á hvaða ári, allt til ársins 2026."
- },
- "69f9c79413e334f5d70990cb": {
-  "title": "Akstursþjónusta fatlaðs fólks",
-  "description": "Akstursþjónusta í Reykjanesbæ fyrir fatlað fólk sem getur ekki nýtt strætó, til ferða í vinnu, skóla og sérhæfða þjónustu. Kynntu þér hvernig sótt er um."
- },
- "69f9e6b413e334f5d709af23": {
-  "title": "Heima- og stuðningsþjónusta | Fatlað fólk",
-  "description": "Heima- og stuðningsþjónusta Reykjanesbæjar fyrir fólk sem býr heima og þarf aðstoð í daglegu lífi vegna fötlunar, veikinda eða skertrar getu."
- },
- "69f9e56113e334f5d709adf1": {
-  "title": "Húsnæði fyrir fatlað fólk",
-  "description": "Upplýsingar um búsetu og húsnæði fyrir fatlað fólk í Reykjanesbæ. Fáðu ráðgjöf og aðstoð við umsókn hjá velferðarsviði eða í Þjónustuveri í síma 421 6700."
- },
- "6a01b13713e334f5d70a5d93": {
-  "title": "Notendasamningar og NPA",
-  "description": "Fatlað fólk sem þarf meiri og sérhæfðari aðstoð getur gert notendasamning eða fengið notendastýrða persónulega aðstoð (NPA) hjá Reykjanesbæ."
- },
- "69f9d1ce13e334f5d7099c4f": {
-  "title": "Virkni og endurhæfing",
-  "description": "Úrræði í Reykjanesbæ fyrir fólk sem þarf endurhæfingu eða stuðning til að komast í virkni, nám eða vinnu, t.d. Björgin og Hæfingarstöðin."
- },
- "69f9e38f13e334f5d709aac0": {
-  "title": "Björgin | Geðræktarmiðstöð Suðurnesja",
-  "description": "Björgin er endurhæfing og athvarf fyrir fólk með geðheilsuvanda á Suðurnesjum. Öll eru velkomin og ekki þarf tilvísun til að sækja þjónustuna."
- },
- "69f9d51213e334f5d709a37b": {
-  "title": "Hæfingarstöðin | Dagþjónusta",
-  "description": "Hæfingarstöðin er dagþjónusta fyrir fatlað fólk á Suðurnesjum þar sem þátttakendur efla hæfni sína til starfa og auka þátttöku í daglegu lífi."
- },
- "6a4294a9ccd8bc12b4d81d16": {
-  "title": "Fjárfesta í Reykjanesbæ | Lausar lóðir",
-  "description": "Byggðu upp í Reykjanesbæ. Hér finnur þú lausar atvinnulóðir og byggingalóðir og upplýsingar um ferlið frá umsókn til framkvæmda."
- },
- "6a16c38ff920e74ff269d1ec": {
-  "title": "Fjármála- og stjórnsýslusvið",
-  "description": "Fjármála- og stjórnsýslusvið Reykjanesbæjar sér um fjármálastjórn, stjórnsýslu og rafræna þjónustu og veitir ráðgjöf þvert á starfsemi bæjarins."
- },
- "69e623dab460dbcb0979d81e": {
-  "title": "Frístundastyrkur | Styrkur fyrir börn",
-  "description": "Frístundastyrkur Reykjanesbæjar, áður hvatagreiðslur, er árlegur styrkur til foreldra vegna þátttöku barna í skipulögðu íþrótta- og tómstundastarfi."
- },
- "69c524ded669c28a275964dc": {
-  "title": "Leit á vef Reykjanesbæjar",
-  "description": "Leitaðu að síðum, fréttum, viðburðum, fundargerðum og skjölum á vef Reykjanesbæjar. Notaðu síur til að þrengja leitina að því sem þú þarft."
- },
- "69e79bb5153e4e14c1e26e56": {
-  "title": "Íþróttir og tómstundir",
-  "description": "Fjölbreytt íþrótta- og tómstundastarf í Reykjanesbæ fyrir alla aldurshópa: íþróttafélög, íþróttamannvirki, félagsmiðstöðvar og skapandi starf."
- },
- "69fb197313e334f5d709d31e": {
-  "title": "Heilsueflandi samfélag",
-  "description": "Reykjanesbær tekur þátt í Heilsueflandi samfélagi Embættis landlæknis og vinnur með stofnunum, félögum og íbúum að heilbrigðum lífsháttum."
- },
- "69fb1ac813e334f5d709d69f": {
-  "title": "Íþróttafélög | Íþróttastarf fyrir alla",
-  "description": "Yfirlit yfir íþróttafélög í Reykjanesbæ, m.a. Keflavík og Njarðvík, sem bjóða fjölbreytt íþróttastarf fyrir börn, ungmenni og fullorðna."
- },
- "69e79968153e4e14c1e269a0": {
-  "title": "Íþróttamannvirki | Íþróttahús og vellir",
-  "description": "Upplýsingar um íþróttamannvirki Reykjanesbæjar, íþróttahús, sundlaugar og velli, sem nýtast íþróttafélögum, skólum og almenningi."
- },
- "69fb1bd713e334f5d709d869": {
-  "title": "Tómstundastarf | Félagslíf og skapandi starf",
-  "description": "Tómstundastarf í Reykjanesbæ fer fram í félagsmiðstöðvum, opnu starfi og verkefnum sem styðja við félagslíf, sköpun og vellíðan."
- },
- "6ab3d706823526a8dfc898c6": {
-  "title": "Félagsmiðstöðvar | Fjörheimar",
-  "description": "Fjórar félagsmiðstöðvar starfa undir nafni Fjörheima í Reykjanesbæ og eru opnar alla virka daga fyrir grunnskólanemendur á aldrinum 6–16 ára."
- },
- "69fb213213e334f5d709deaa": {
-  "title": "Frístundir í Reykjanesbæ | frístundir.is",
-  "description": "Á frístundir.is finnur þú allt frístundastarf í Reykjanesbæ og getur síað framboðið eftir aldri og staðsetningu til að finna það sem hentar."
- },
- "69fb1d5113e334f5d709d9aa": {
-  "title": "Tómstundamiðstöð Reykjanesbæjar",
-  "description": "Tómstundamiðstöð Reykjanesbæjar rekur félagsmiðstöðvarnar Fjörheima, Vinnuskólann og fleiri verkefni fyrir börn og ungmenni í bænum."
- },
- "69fb259d13e334f5d709e895": {
-  "title": "Hlýjan | Ráðgjöf fyrir 13–18 ára",
-  "description": "Hlýjan býður gjaldfrjálsa, einstaklingsmiðaða ráðgjöf fyrir ungmenni á aldrinum 13–18 ára í Reykjanesbæ. Ráðgjafi hlustar og veitir stuðning."
- },
- "69fb239313e334f5d709e3bd": {
-  "title": "Listasmiðja Reykjaness",
-  "description": "Listasmiðja Reykjaness er skapandi sumarstarf fyrir ungmenni sem hófst árið 2021 sem samstarfsverkefni Fjörheima og Vinnuskóla Reykjanesbæjar."
- },
- "69e62b4eb460dbcb0979debd": {
-  "title": "Vinnuskóli | Sumarstarf fyrir ungmenni",
-  "description": "Vinnuskóli Reykjanesbæjar er sumarstarf fyrir ungmenni sem felst í fegrun umhverfisins og veitir ungmennum fyrstu reynslu á vinnumarkaði."
- },
- "69fb20b413e334f5d709dd14": {
-  "title": "Virkjun mannauðs | Félagsstarf 18 ára+",
-  "description": "Virkjun mannauðs er tómstunda- og félagsmiðstöð í Reykjanesbæ fyrir 18 ára og eldri með fjölbreytta afþreyingu og félagsstarf fyrir alla."
- },
- "69e7919e153e4e14c1e253c0": {
-  "title": "Menning og listir | Söfn og viðburðir",
-  "description": "Menningarlíf í Reykjanesbæ: söfn, menningarhús, viðburðir, menningarfélög og styrkir til listafólks. Kynntu þér það sem er í boði allt árið."
- },
- "6ac6168b7e2538852e26632c": {
-  "title": "Aðventugarðurinn | Jólastemning",
-  "description": "Aðventugarðurinn í Reykjanesbæ er opinn þrjár helgar í desember og á Þorláksmessu. Þar geta íbúar og gestir notið jólastemningar saman."
- },
- "69e79345153e4e14c1e25739": {
-  "title": "Menningarfélög í Reykjanesbæ",
-  "description": "Yfirlit yfir menningarfélög í Reykjanesbæ sem standa fyrir viðburðum, sýningum og námskeiðum og auðga mannlíf bæjarins með fjölbreyttu starfi."
- },
- "69e791e7153e4e14c1e2547a": {
-  "title": "Menningarstyrkir | Menningarsjóður",
-  "description": "Reykjanesbær veitir árlega styrki úr Menningarsjóði til menningarverkefna og listsköpunar. Kynntu þér hverjir geta sótt um og hvernig."
- },
- "6abb84f67dcfa825250abd9a": {
-  "title": "Handhafar Súlunnar",
-  "description": "Listi yfir handhafa Súlunnar, menningarverðlauna Reykjanesbæjar, ásamt rökstuðningi fyrir framlagi hvers og eins til menningarlífs bæjarins."
- },
- "6abb85927dcfa825250ac0f4": {
-  "title": "Listamaður Reykjanesbæjar",
-  "description": "Listi yfir þá sem hlotið hafa nafnbótina Listamaður Reykjanesbæjar, heiðursviðurkenningu bæjarins til listafólks fyrir framlag til menningar."
- },
- "69d76fd7861fe32bd98616b3": {
-  "title": "Söfn og menningarhús",
-  "description": "Söfn og menningarhús Reykjanesbæjar: Duus Safnahús, Hljómahöll, bókasöfn, Byggðasafn, Listasafn og Rokksafn Íslands. Sýningar og viðburði allt árið."
- },
- "69e7670b587a462a0a208eda": {
-  "title": "Bókasöfn Reykjanesbæjar",
-  "description": "Bókasafn Reykjanesbæjar rekur tvö söfn, aðalsafnið í Hljómahöll og Stapasafn í Innri-Njarðvík. Kynntu þér þjónustu, viðburði og opnunartíma."
- },
- "69e76e3a6082fb734ffd00ce": {
-  "title": "Byggðasafn Reykjanesbæjar",
-  "description": "Byggðasafn Reykjanesbæjar varðveitir og miðlar sögu og menningararfi svæðisins með munum, ljósmyndum og skjölum. Kynntu þér sýningar safnsins."
- },
- "69d7726a861fe32bd9861766": {
-  "title": "Duus Safnahús | Menning í gamla bænum",
-  "description": "Duus Safnahús við Duusgötu í Keflavík eru menningar- og listamiðstöð Reykjanesbæjar með sýningarsali Byggðasafns og Listasafns Reykjanesbæjar."
- },
- "69e781d9153e4e14c1e22f20": {
-  "title": "Hljómahöll | Tónlistar- og menningarhús",
-  "description": "Hljómahöll er tónlistar-, menningar- og ráðstefnuhús í Reykjanesbæ og hefur frá 2014 verið vettvangur tónleika, viðburða og menningar á Suðurnesjum."
- },
- "69e772816082fb734ffd10fe": {
-  "title": "Listasafn Reykjanesbæjar",
-  "description": "Listasafn Reykjanesbæjar í Duus Safnahúsum í Keflavík safnar, varðveitir og sýnir myndlist og hefur frá 2003 eflt myndlistarlíf í bænum."
- },
- "69e767b4587a462a0a209006": {
-  "title": "Rokksafn Íslands",
-  "description": "Rokksafn Íslands í Hljómahöll varðveitir og miðlar sögu íslenskrar popp- og rokktónlistar. Safnið er tímabundið lokað vegna nýrrar sýningar."
- },
- "69e77c16153e4e14c1e2282d": {
-  "title": "Skessan í hellinum",
-  "description": "Skessan í hellinum hefur frá 2008 tekið á móti börnum og fjölskyldum í helli sínum við smábátahöfnina í Gróf. Þangað má færa henni snuddur."
- },
- "69e797ad153e4e14c1e2657d": {
-  "title": "Sundlaug Njarðvíkur | Opnunartími",
-  "description": "Sundlaug Njarðvíkur í íþróttamiðstöðinni í Njarðvík er með 12,5 metra innilaug, heita potta og gufubað. Sjáðu aðstöðu og opnunartíma eftir árstíðum."
- },
- "69e79578153e4e14c1e25d95": {
-  "title": "Vatnaveröld | Sundmiðstöð Reykjanesbæjar",
-  "description": "Vatnaveröld við Sunnubraut er sundmiðstöð með 50 m innilaug, 25 m útilaug, heitum pottum og yfirbyggðum vatnsleikjagarði. Sjáðu opnunartíma."
- },
- "69e7889a153e4e14c1e23415": {
-  "title": "Útivist og áhugaverðir staðir",
-  "description": "Útivist í Reykjanesbæ: leiksvæði, göngu- og hjólaleiðir, fuglaskoðun, náttúruperlur og listaverk í almenningsrými fyrir alla aldurshópa."
- },
- "69e78f20153e4e14c1e24b57": {
-  "title": "Fuglaskoðun á Fitjum",
-  "description": "Á Fitjum í Ytri-Njarðvík eru tvö fuglaskoðunarhús þar sem hægt er að fylgjast með fjölbreyttu fuglalífi. Kynntu þér staðsetningu og aðstöðu."
- },
- "69e78f9a153e4e14c1e24d40": {
-  "title": "Göngu- og hjólaleiðir",
-  "description": "Helstu göngu- og hjólaleiðir í og við Reykjanesbæ meðfram strönd, um náttúru og sögulega staði. Kynntu þér leiðir fyrir alla aldurshópa."
- },
- "69e78e4a153e4e14c1e247a0": {
-  "title": "Hundagerði Reykjanesbæjar",
-  "description": "Hundagerði Reykjanesbæjar er afmarkað svæði við Njarðvíkurskóg þar sem eigendur geta sleppt hundum lausum undir eftirliti. Kynntu þér reglurnar."
- },
- "69e78c5d153e4e14c1e23ed4": {
-  "title": "Leiksvæði | Leikvellir og boltavellir",
-  "description": "Leiksvæði í Reykjanesbæ fyrir börn og ungmenni: leikvellir, ærslabelgir, boltavellir, hjólabrettavellir, frísbígolf og fjallahjólabrautir."
- },
- "69e78d37153e4e14c1e2434a": {
-  "title": "Ærslabelgir | Hoppsvæði fyrir börn",
-  "description": "Ærslabelgir í Reykjanesbæ eru við Tómstundamiðstöðina á Hafnargötu 88 og við Skógarbraut á Ásbrú. Vinsæl hoppsvæði fyrir börn, sérstaklega á sumrin."
- },
- "69e78beb153e4e14c1e23e14": {
-  "title": "Boltavellir | Opnir öllum",
-  "description": "Boltavellir víða um Reykjanesbæ eru opnir til frjálsrar notkunar fyrir knattspyrnu, körfubolta og aðra hreyfingu. Tilvaldir fyrir leik og samveru."
- },
- "69e78da1153e4e14c1e24511": {
-  "title": "Fjallahjólabraut á Ásbrú",
-  "description": "Fjallahjólabrautin á Ásbrú reynir á styrk, jafnvægi og tæknilega færni. Hún er opin til frjálsrar notkunar og hentar bæði byrjendum og vönum."
- },
- "69e78e21153e4e14c1e246d2": {
-  "title": "Frísbígolf | Þrír folfvellir",
-  "description": "Í Reykjanesbæ eru þrír ókeypis frísbígolfvellir, m.a. 11 brauta völlur við Aðalgötu og 18 brauta völlur í Njarðvíkurskógi. Kynntu þér vellina."
- },
- "69e78df8153e4e14c1e24604": {
-  "title": "Golf | Golfvellir og aðstaða",
-  "description": "Upplýsingar um golf og golfaðstöðu í Reykjanesbæ og nágrenni. Kynntu þér hvar hægt er að spila golf og æfa sveifluna í bænum og á Suðurnesjum."
- },
- "69e78d83153e4e14c1e2445f": {
-  "title": "Hjólabrettavellir",
-  "description": "Hjólabrettavellir í Reykjanesbæ fyrir bretti, hlaupahjól og BMX-hjól. Opnir til frjálsrar notkunar fyrir byrjendur og lengra komna iðkendur."
- },
- "69e78cfe153e4e14c1e241e7": {
-  "title": "Leikvellir | Leiktæki í hverfunum",
-  "description": "Leikvellir eru víðs vegar um Reykjanesbæ með fjölbreyttum leiktækjum fyrir börn á ólíkum aldri. Staðsetningu leikvalla má sjá á kortavef bæjarins."
- },
- "69e78969153e4e14c1e236e2": {
-  "title": "Seltjörn | Útivistarsvæði",
-  "description": "Seltjörn er stöðuvatn í jarðsprungu í Reykjanesbæ og vinsælt útivistarsvæði með skjólgóðum gönguleiðum. Kynntu þér svæðið og góða umgengni."
- },
- "69c524d1d669c28a27596496": {
-  "title": "Viðburðir | Hvað er á döfinni",
-  "description": "Yfirlit yfir alla viðburði á vegum Reykjanesbæjar á einum stað: tónleikar, hátíðir, sýningar og viðburðir fyrir fjölskyldur. Sjáðu hvað er á döfinni."
- },
- "69e21c3eb460dbcb09797de8": {
-  "title": "Fyrir fjölmiðla | Merki og myndir",
-  "description": "Merki Reykjanesbæjar og myndir sem fjölmiðlum er frjálst að nota í umfjöllun um bæinn, ásamt upplýsingum um tengilið sveitarfélagsins."
- },
- "6a16c7e9f920e74ff269d65a": {
-  "title": "Menningar- og þjónustusvið",
-  "description": "Menningar- og þjónustusvið Reykjanesbæjar sér um menningarstofnanir, stafræna þróun, upplýsingamiðlun og þjónustu við íbúa og starfsfólk bæjarins."
- },
- "6a03158a13e334f5d70af953": {
-  "title": "Menntastefna 2021–2030",
-  "description": "Menntastefna Reykjanesbæjar 2021–2030, Með opnum hug og gleði í hjarta, er leiðarvísir fyrir alla sem starfa með börnum og ungmennum í bænum."
- },
- "6a16d457f920e74ff269e7c9": {
-  "title": "Merki Reykjanesbæjar | Súlan",
-  "description": "Merki Reykjanesbæjar byggir á tillögunni Súla frá 1996 og sækir innblástur í súlubyggðina í Eldey. Hér finnur þú merkið og notkunarreglur þess."
- },
- "6ab0fc2b56ccc54413b3c984": {
-  "title": "Saga merkis Reykjanesbæjar",
-  "description": "Saga merkis Reykjanesbæjar, Súlunnar, sem Guðjón Davíð Jónsson hannaði og var valið í samkeppni árið 1996. Merkið vísar til súlunnar í Eldey."
- },
- "6a048207f54dc88e52e6bdcc": {
-  "title": "Opnunartímar | Þjónustuver og sundlaugar",
-  "description": "Opnunartímar Þjónustuvers Reykjanesbæjar, sundlauga, safna og annarra stofnana bæjarins á einum stað. Þjónustuverið er opið virka daga kl. 9–15."
- },
- "6ab3ad8ffcc59f207c0c53f6": {
-  "title": "Ráðningarsamningur bæjarstjóra",
-  "description": "Ráðningarsamningur bæjarstjóra Reykjanesbæjar fyrir kjörtímabilið 2026–2030 með ákvæðum um laun, starfskjör og verksvið bæjarstjóra."
- },
- "6a0af718682b366936a48c65": {
-  "title": "Reglugerð um Menningarsjóð",
-  "description": "Reglugerð um Menningarsjóð Reykjanesbæjar: markmið sjóðsins, hverjir geta sótt um styrki til menningarstarfs og hvernig úthlutun fer fram."
- },
- "6a0af1df682b366936a47fc5": {
-  "title": "Reglur Forvarnarsjóðs",
-  "description": "Reglur Forvarnarsjóðs Reykjanesbæjar sem styrkir forvarnastarf og forvarnarverkefni í bænum. Kynntu þér markmið sjóðsins og úthlutun styrkja."
- },
- "6a0af23d682b366936a4817d": {
-  "title": "Reglur Íþrótta- og afrekssjóðs ÍT",
-  "description": "Reglur Íþrótta- og afrekssjóðs Reykjanesbæjar um styrki til íþróttafólks sem valið hefur verið í landslið, m.a. vegna ferða og keppni erlendis."
- },
- "6a27f80aecc49dd740e31ac6": {
-  "title": "Reglur um félagslegt leiguhúsnæði",
-  "description": "Reglur Reykjanesbæjar um félagslegt leiguhúsnæði: hverjir eiga rétt, hvernig sótt er um, fylgiskjöl, mat á umsóknum og úthlutun íbúða."
- },
- "6a01e97313e334f5d70a777e": {
-  "title": "Reglur um fjárhagsaðstoð",
-  "description": "Reglur Reykjanesbæjar um fjárhagsaðstoð til einstaklinga og fjölskyldna sem geta ekki séð sér farborða, samkvæmt lögum um félagsþjónustu."
- },
- "6a01b1ca13e334f5d70a5e8c": {
-  "title": "Reglur um NPA | Fatlað fólk",
-  "description": "Reglur Reykjanesbæjar um notendastýrða persónulega aðstoð (NPA) fyrir fatlað fólk, byggðar á lögum nr. 38/2018 og samningi SÞ um réttindi fatlaðs fólks."
- },
- "6a0af407682b366936a4860a": {
-  "title": "Reglur um stofnframlög",
-  "description": "Reglur Reykjanesbæjar um stofnframlög til almennra íbúða samkvæmt lögum nr. 52/2016, til að auka húsnæðisöryggi tekju- og eignalágra."
- },
- "69f9edad13e334f5d709b501": {
-  "title": "Reglur um stuðningsþjónustu",
-  "description": "Reglur Reykjanesbæjar um stuðningsþjónustu við fólk sem þarf aðstoð við heimilishald og daglegt líf vegna aldurs, veikinda eða fötlunar."
- },
- "6a0af30e682b366936a4831e": {
-  "title": "Reglur Tómstundasjóðs",
-  "description": "Reglur Tómstundasjóðs Reykjanesbæjar sem styrkir virk tómstundafélög og bandalög þeirra til að halda uppi öflugu félags- og tómstundastarfi."
- },
- "69f9ce9713e334f5d7099892": {
-  "title": "Reglur um akstursþjónustu fatlaðs fólks",
-  "description": "Reglur um akstursþjónustu fatlaðs fólks í Reykjanesbæ, sem gerir fólki kleift að sækja vinnu, nám, tómstundir og þjónustu. Réttur og umsókn."
- },
- "6a0af536682b366936a48867": {
-  "title": "Reglur um birtingu gagna með fundargerðum",
-  "description": "Reglur Reykjanesbæjar um hvaða gögn eru birt með fundargerðum á vefnum og hvaða gögn eru undanþegin birtingu samkvæmt upplýsingalögum."
- },
- "6a0b0780682b366936a4972f": {
-  "title": "Fjárhagsaðstoð og húsnæðisstuðningur",
-  "description": "Reglur Reykjanesbæjar um fjárhagsaðstoð og sérstakan húsnæðisstuðning sem styðja einstaklinga og fjölskyldur til fjárhagslegs og félagslegs öryggis."
- },
- "6a01a7c513e334f5d70a4807": {
-  "title": "Frístundastyrkur fyrir 67 ára og eldri",
-  "description": "Reglur um frístundastyrk fyrir íbúa Reykjanesbæjar 67 ára og eldri sem hvetur til þátttöku í heilsueflandi íþrótta- og tómstundastarfi."
- },
- "6a0b056a682b366936a496b7": {
-  "title": "Reglur um hvatagreiðslur",
-  "description": "Reglur um hvatagreiðslur Reykjanesbæjar fyrir börn 4–18 ára til niðurgreiðslu á skipulögðu íþrótta-, tómstunda- og listgreinastarfi."
- },
- "6a0af5a0682b366936a48901": {
-  "title": "Reglur um meðferð barnaverndarmála",
-  "description": "Reglur um könnun og meðferð barnaverndarmála í Reykjanesbæ og framsal valds til starfsmanna barnaverndar samkvæmt barnaverndarlögum nr. 80/2002."
- },
- "6a0af67e682b366936a48b0a": {
-  "title": "Reglur um leikskólavist",
-  "description": "Reglur um leikskólavist í Reykjanesbæ: hverjir geta sótt um, hvernig er sótt um, forgangur að leikskólaplássi og dvalartími barna."
- },
- "6a0aefcf682b366936a47cc5": {
-  "title": "Reglur um lóðaveitingar",
-  "description": "Reglur um úthlutun byggingarlóða í Reykjanesbæ: hverjir geta sótt um, hvernig lóðum er úthlutað og skilyrði lóðarleigusamninga."
- },
- "6a0af7ca682b366936a48e06": {
-  "title": "Reglur um skil á lóðum",
-  "description": "Reglur Reykjanesbæjar um skil á lóðum: endurgreiðsla gatnagerðargjalda og staðfestingargjalda og hvaða gjöld eru ekki endurgreidd."
- },
- "6a0af832682b366936a48f12": {
-  "title": "Styrkir til greiðslu fasteignaskatts",
-  "description": "Reglur Reykjanesbæjar um styrki til greiðslu fasteignaskatts fyrir æskulýðs- og mannúðarsamtök sem ekki eru rekin í ágóðaskyni. Skilyrði og umsókn."
- },
- "6a0af765682b366936a48ce2": {
-  "title": "Reglur um umhverfisviðurkenningar",
-  "description": "Reglur um umhverfisviðurkenningar Reykjanesbæjar sem veittar eru einstaklingum og fyrirtækjum fyrir fallega garða og vel hirtar lóðir."
- },
- "69fddf2c13e334f5d70a2dbb": {
-  "title": "Reglur um útleigu á félagslegum íbúðum",
-  "description": "Reglur Reykjanesbæjar um útleigu á félagslegum íbúðum í eigu bæjarsjóðs, fyrir aldraða og yngri: úthlutun, úthlutunarhópur og leiguskilmálar."
- },
- "6a0b0401682b366936a492c1": {
-  "title": "Fjárstyrkur til lögmannsaðstoðar",
-  "description": "Reglur um fjárstyrk til foreldra og barna 15 ára og eldri til greiðslu lögmannsaðstoðar í barnaverndarmálum samkvæmt 47. gr. barnaverndarlaga."
- },
- "6b0ead03b6111ac7c9e003bb": {
-  "title": "Þróunarreitir í auglýsingu",
-  "description": "Reykjanesbær auglýsir þróunarreiti til uppbyggingar, m.a. Flugvelli 14 og 18 og Fischersreit. Kynntu þér reitina og tækifærin í bænum."
- },
- "69de07822d591b755f1eeacc": {
-  "title": "Opið bókhald | Tekjur og gjöld",
-  "description": "Í opnu bókhaldi Reykjanesbæjar getur þú skoðað gögn beint úr bókhaldi sveitarfélagsins og séð yfirlit yfir tekjur og gjöld bæjarins."
- },
- "69de04e62d591b755f1ee880": {
-  "title": "Reikningagátt | Rafrænir reikningar",
-  "description": "Reykjanesbær tekur eingöngu á móti rafrænum reikningum gegnum skeytamiðlun eða reikningagátt. Hér finnur þú upplýsingar fyrir birgja."
- },
- "69e765fe587a462a0a208d1d": {
-  "title": "Útboð | Framkvæmdir og innkaup",
-  "description": "Útboð á vegum Reykjanesbæjar vegna framkvæmda, þjónustu og innkaupa. Innkaupastjóri annast útboðsferlið í samræmi við lög um opinber innkaup."
- },
- "69c524a8d669c28a27596414": {
-  "title": "Fréttir og tilkynningar",
-  "description": "Nýjustu fréttir og tilkynningar frá Reykjanesbæ um þjónustu, framkvæmdir, viðburði og málefni bæjarins. Fylgstu með því sem er að gerast."
- },
- "69e22ffeb460dbcb09799603": {
-  "title": "Kortavefur | Landupplýsingar",
-  "description": "Á kortavef Reykjanesbæjar getur þú skoðað landupplýsingar, teikningar af mannvirkjum og sótt um graftrarleyfi með því að merkja staðinn á kortið."
- },
- "69e2244eb460dbcb09798064": {
-  "title": "Mannauður og laus störf",
-  "description": "Störf og mannauðsmál hjá Reykjanesbæ: laus störf, fríðindi starfsfólks, fræðsla og símenntun, mannauðstengdar stefnur og ráðningarferli."
- },
- "69e22541b460dbcb0979838d": {
-  "title": "Fræðsla og símenntun starfsfólks",
-  "description": "Reykjanesbær leggur áherslu á fræðslu og starfsþróun. Í fræðslukerfinu Fróða finnur starfsfólk nýliðafræðslu og fjölbreytt fræðsluefni."
- },
- "69e224dfb460dbcb0979824f": {
-  "title": "Fríðindi starfsfólks",
-  "description": "Fríðindi starfsfólks Reykjanesbæjar, m.a. bókasafnskort og gjaldfrjáls aðgangur að sundlaugum, menningarhúsum og strætó innan sveitarfélagsins."
- },
- "69e22633b460dbcb0979848c": {
-  "title": "Mannauðstengdar stefnur",
-  "description": "Mannauðsstefna, jafnlaunastefna, jafnréttisáætlun og aðrar mannauðstengdar stefnur Reykjanesbæjar sem tryggja gott og öruggt starfsumhverfi."
- },
- "6ab3ab5efcc59f207c0c5042": {
-  "title": "Bæjarstjóri | Vilhjálmur Árnason",
-  "description": "Vilhjálmur Árnason tók við sem bæjarstjóri Reykjanesbæjar 2. júní 2026. Kynntu þér bakgrunn hans, reynslu og hlutverk bæjarstjóra."
- },
- "69e22c30b460dbcb097990f7": {
-  "title": "Nýir íbúar | Velkomin",
-  "description": "Ert þú nýr íbúi í Reykjanesbæ? Hér finnur þú gagnlegar upplýsingar um þjónustu, samfélag og afþreyingu, m.a. í gegnum Velkomin til Suðurnesja."
- },
- "69de0beb2d591b755f1ef1a6": {
-  "title": "Reykjaneshöfn | Hafnir Reykjanesbæjar",
-  "description": "Reykjaneshöfn rekur hafnir Reykjanesbæjar: smábátahöfnina í Gróf, Helguvíkurhöfn, Keflavíkurhöfn og Njarðvíkurhöfn. Kynntu þér þjónustu hafnanna."
- },
- "69de350b2d591b755f1f150b": {
-  "title": "Starfsfólk | Hafðu samband",
-  "description": "Leitaðu að starfsfólki Reykjanesbæjar eftir nafni, sviði eða starfsheiti og finndu netfang og símanúmer þess sem þú þarft að ná sambandi við."
- },
- "69e230abb460dbcb0979986d": {
-  "title": "Saga Reykjanesbæjar",
-  "description": "Reykjanesbær varð til 11. júní 1994 við sameiningu Keflavíkur, Njarðvíkur og Hafna. Kynntu þér sögu bæjarins, bæjarstjórnir og afmælisefni."
- },
- "6ab0f62056ccc54413b3c6c3": {
-  "title": "Röskun á skólastarfi | Óveður",
-  "description": "Viðbrögð við röskun á starfi leikskóla, grunnskóla og frístundaheimila í Reykjanesbæ vegna óveðurs, náttúruhamfara eða annarra ófyrirséðra aðstæðna."
- },
- "69f9c4cb13e334f5d7098a53": {
-  "title": "Salaleiga í Hljómahöll",
-  "description": "Leigðu sal í Hljómahöll fyrir tónleika, fundi, ráðstefnur, árshátíðir eða brúðkaup. Vel búnir salir með hljóð- og myndbúnaði fyrir stóra og smáa viðburði."
- },
- "6a02f93913e334f5d70adf5f": {
-  "title": "Einelti | Hvað geta forráðamenn gert",
-  "description": "Hvað er einelti og hvað geta forráðamenn gert ef grunur vaknar um samskiptavanda eða einelti? Leiðbeiningar fyrir foreldra barna í Reykjanesbæ."
- },
- "6a3903fec235c5dcf739dde3": {
-  "title": "Þátttaka bæjarsjóðs í gerð girðinga",
-  "description": "Samþykkt Reykjanesbæjar um þátttöku bæjarsjóðs í gerð girðinga meðfram götum, opnum svæðum, göngustígum og á lóðarmörkum. Hvenær greiðir bærinn?"
- },
- "6afdcceb2fb99e8aac76779b": {
-  "title": "Sérstakur húsnæðisstuðningur",
-  "description": "Stuðningur fyrir leigjendur með lágar tekjur og þunga framfærslubyrði. Skilyrði er að hafa fengið húsnæðisbætur hjá HMS. Sjáðu hvernig sótt er um."
- },
- "6a0af12a682b366936a47e97": {
-  "title": "Siðareglur kjörinna fulltrúa",
-  "description": "Siðareglur kjörinna fulltrúa Reykjanesbæjar, bæjarfulltrúa og nefndarfólks, um hátterni, gæslu almannahagsmuna, hagsmunaárekstra og ábyrgð í starfi."
- },
- "69e6256eb460dbcb0979db1a": {
-  "title": "Skólaþjónusta við grunnskóla",
-  "description": "Skólaþjónusta menntasviðs styður við nám, þroska og vellíðan grunnskólabarna í Reykjanesbæ með snemmtækum stuðningi og ráðgjöf við skóla og foreldra."
- },
- "6accb429d018523ac1bc2c4a": {
-  "title": "Skólaþjónusta við leikskóla",
-  "description": "Skólaþjónusta menntasviðs styður við þroska, vellíðan og nám leikskólabarna í Reykjanesbæ með snemmtækum stuðningi og ráðgjöf við leikskóla og foreldra."
- },
- "69c5255ad669c28a27596583": {
-  "title": "Fjármál | Gjaldskrár og ársreikningar",
-  "description": "Fjármál Reykjanesbæjar: gjaldskrá, fasteignagjöld og innheimta, fjárhagsáætlun, ársreikningar og opið bókhald. Áhersla er á ábyrg fjármál og gagnsæi."
- },
- "69c5279fd669c28a27596853": {
-  "title": "Útsvar og fasteignagjöld",
-  "description": "Upplýsingar um útsvar, fasteignagjöld og tengd gjöld í Reykjanesbæ. Útsvarsprósentan er 14,97% og fasteignagjöld byggja á fasteignamati."
- },
- "69c5272ad669c28a275966c5": {
-  "title": "Fundargerðir og stjórnskipulag",
-  "description": "Stjórnsýsla Reykjanesbæjar á einum stað: bæjarstjórn, bæjarstjóri, nefndir og ráð, fundargerðir og stjórnskipulag sveitarfélagsins."
- },
- "6abbd133e9729d763ffc5f2a": {
-  "title": "Nefndir og ráð | Hlutverk og fulltrúar",
-  "description": "Nefndir og ráð Reykjanesbæjar fjalla um málefni á sínum sviðum og undirbúa mál til ákvörðunar. Hér sérðu hlutverk, fulltrúa og fundargerðir hvers ráðs."
- },
- "6a3d594d1e3b000c454c9e4c": {
-  "title": "Atvinnu- og hafnarráð",
-  "description": "Atvinnu- og hafnarráð Reykjanesbæjar fer með málefni Reykjaneshafnar og fundar þriðja fimmtudag hvers mánaðar. Sjáðu fulltrúa og sendu erindi."
- },
- "6a3d5eba1e3b000c454ca8d7": {
-  "title": "Bæjarráð | Fundir og fulltrúar",
-  "description": "Bæjarráð Reykjanesbæjar fer ásamt bæjarstjóra með framkvæmda- og fjármálastjórn bæjarins og fundar alla fimmtudaga kl. 8. Sjáðu fulltrúa og fundargerðir."
- },
- "6a3d63c51e3b000c454cafd3": {
-  "title": "Bæjarstjórn | Fundir og útsendingar",
-  "description": "Bæjarstjórn Reykjanesbæjar fundar 1. og 3. þriðjudag hvers mánaðar kl. 17 og fundirnir eru sendir út á YouTube. Sjáðu bæjarfulltrúa og hlutverk."
- },
- "6a3d5ee31e3b000c454ca94e": {
-  "title": "Íþrótta-, tómstunda- og menningarráð",
-  "description": "Íþrótta-, tómstunda- og menningarráð Reykjanesbæjar fer með íþrótta-, tómstunda- og menningarmál, íþróttamannvirki og félagsmiðstöðvar bæjarins."
- },
- "6a3d62b91e3b000c454caf38": {
-  "title": "Leikskólaráð | Fulltrúar og erindi",
-  "description": "Leikskólaráð Reykjanesbæjar fer með málefni leikskóla og dagforeldra samkvæmt leikskólalögum. Sjáðu fulltrúa ráðsins og sendu erindi til leikskólaráðs."
- },
- "6a3d5ce01e3b000c454ca49b": {
-  "title": "Menntaráð | Fulltrúar og fundir",
-  "description": "Menntaráð Reykjanesbæjar fer með málefni leik-, grunn- og tónlistarskóla og fundar fyrsta föstudag í mánuði. Sjáðu fulltrúa og sendu erindi til ráðsins."
- },
- "6a3d5d6f1e3b000c454ca5de": {
-  "title": "Neyðarstjórn | Viðbrögð í neyð",
-  "description": "Neyðarstjórn Reykjanesbæjar samhæfir aðgerðir þegar neyðarástand skapast, t.d. vegna náttúruvár, og tryggir að mikilvæg þjónusta haldist gangandi."
- },
- "6a3d5dff1e3b000c454ca74c": {
-  "title": "Öldungaráð | Málefni eldra fólks",
-  "description": "Öldungaráð er samráðsvettvangur Reykjanesbæjar, Félags eldri borgara og heilsugæslunnar um þjónustu við eldra fólk og þróun öldrunarmála í bænum."
- },
- "6a3d5e861e3b000c454ca85d": {
-  "title": "Skipulagsráð | Fulltrúar og hlutverk",
-  "description": "Skipulagsráð Reykjanesbæjar fer með skipulags-, umferðar- og umhverfismál, gerir tillögur um götuheiti og lóðaúthlutanir og boðar til íbúafunda."
- },
- "6a3d62931e3b000c454caecd": {
-  "title": "Umhverfis- og framkvæmdaráð",
-  "description": "Umhverfis- og framkvæmdaráð Reykjanesbæjar fer með umhverfis- og framkvæmdamál bæjarins. Hér sérðu fulltrúa ráðsins og getur sent ráðinu erindi."
- },
- "69fb252413e334f5d709e66f": {
-  "title": "Ungmennaráð | Rödd ungs fólks",
-  "description": "Ungmennaráð Reykjanesbæjar var stofnað árið 2011 og er vettvangur ungs fólks til að hafa áhrif á málefni bæjarins. Sjáðu fulltrúa og erindisbréf ráðsins."
- },
- "6a3d60281e3b000c454caa1f": {
-  "title": "Velferðarráð | Fulltrúar og hlutverk",
-  "description": "Velferðarráð Reykjanesbæjar fer með velferðar- og öldrunarmál samkvæmt lögum um félagsþjónustu og styður fólk til sjálfsbjargar. Fulltrúar og fundir."
- },
- "69fb31e313e334f5d709f737": {
-  "title": "Gagnatorg | Tölfræði og þróun",
-  "description": "Á Gagnatorgi Reykjanesbæjar finnur þú myndræna tölfræði um íbúaþróun eftir hverfum, atvinnuleysi, fjölda gesta, rekstur málaflokka og fjármál."
- },
- "69de0e322d591b755f1ef3c5": {
-  "title": "Skjalamóttaka | Senda skjöl örugglega",
-  "description": "Sendu skjöl á öruggan og rafrænan hátt til Reykjanesbæjar í gegnum Signet. Skjaladeild tekur við öllum skjölum og skráir þau formlega í skjalakerfi."
- },
- "6a0ae6e1682b366936a4755e": {
-  "title": "Stefnur, samþykktir og reglur",
-  "description": "Gildandi stefnur, samþykktir og reglur Reykjanesbæjar á einum stað, m.a. grunnstefnan Í krafti fjölbreytileikans, sem marka áherslur og skyldur bæjarins."
- },
- "6ab0f12656ccc54413b3c1df": {
-  "title": "Persónuvernd | Persónuverndarstefna",
-  "description": "Persónuverndarstefna Reykjanesbæjar og upplýsingar um meðferð persónuupplýsinga, réttindi þín og hvernig þú hefur samband við persónuverndarfulltrúa."
- },
- "6ab0f41956ccc54413b3c66b": {
-  "title": "Vafrakökustefna",
-  "description": "Vafrakökustefna Reykjanesbæjar: hvaða vafrakökur vefurinn notar, til hvers, hvernig vefmælingar fara fram og hvernig þú getur stýrt vafrakökum."
- },
- "6a2ac64728d9eb78ea2ab6e5": {
-  "title": "Stjórnsýslumál | Stjórnsýsla bæjarins",
-  "description": "Yfirlit yfir stjórnsýslu Reykjanesbæjar: fundargerðir, stefnur og reglur, umsóknir og eyðublöð, skjalamóttaka, gagnatorg og þátttaka íbúa."
- },
- "69c52743d669c28a2759674c": {
-  "title": "Fundargerðir | Nefndir og ráð",
-  "description": "Fundargerðir bæjarstjórnar, bæjarráðs og nefnda Reykjanesbæjar. Eldri fundargerðir eru aðgengilegar á eldri vef bæjarins meðan á flutningi stendur."
- },
- "6a0ae626682b366936a474a2": {
-  "title": "Þátttaka og lýðræði",
-  "description": "Hvernig getur þú haft áhrif í Reykjanesbæ? Upplýsingar um kosningar, íbúasamráð, ábendingagátt, formleg erindi og Mínar síður, þjónustugátt bæjarins."
- },
- "6aad422756ccc54413b397fa": {
-  "title": "Umsóknir og eyðublöð",
-  "description": "Allar umsóknir og eyðublöð Reykjanesbæjar á einum stað, m.a. um styrki til íþrótta-, tómstunda- og menningarmála, velferðarþjónustu og leyfi."
- },
- "69de283a2d591b755f1f0540": {
-  "title": "Upptökur og útsendingar funda",
-  "description": "Fundir bæjarstjórnar Reykjanesbæjar 1. og 3. þriðjudag hvers mánaðar kl. 17 eru sendir beint út á YouTube. Hér finnur þú útsendingar og upptökur."
- },
- "69e78739153e4e14c1e2331a": {
-  "title": "Styttur og umhverfisverk",
-  "description": "Yfirlit yfir styttur og listaverk í almannarými í Reykjanesbæ, á götum, torgum og útivistarsvæðum. Sjáðu staðsetningu hvers verks á korti."
- },
- "69e78b1d153e4e14c1e23b3e": {
-  "title": "Sagnatröll | Tröll í náttúrunni",
-  "description": "Í Reykjanesbæ leynast sagnatröll í steinum og klettum sem tengjast þjóðsögum svæðisins. Sjáðu yfirlit yfir tröllin og hvar þau er að finna."
- },
- "6a16c659f920e74ff269d5bd": {
-  "title": "Menntasvið | Skólar og skólaþjónusta",
-  "description": "Menntasvið Reykjanesbæjar hefur faglega forystu í uppeldis-, mennta- og tómstundamálum og veitir leik- og grunnskólum skólaþjónustu og ráðgjöf."
- },
- "69c5257ad669c28a27596613": {
-  "title": "Skipulags- og byggingarmál",
-  "description": "Skipulags- og byggingarmál í Reykjanesbæ: skipulagsáætlanir, lóðir, byggingarleyfi, eftirlit og gjaldskrá. Finndu upplýsingar fyrir framkvæmdina þína."
- },
- "69e23b68b460dbcb0979aa29": {
-  "title": "Byggingarmál | Byggingarleyfi",
-  "description": "Ertu að byggja, breyta eða hefja framkvæmdir í Reykjanesbæ? Hér sérðu hvort þú þarft byggingarleyfi eða tilkynningu og hvernig ferlið gengur fyrir sig."
- },
- "6a4670f2b1712afa672915ba": {
-  "title": "Gjaldskrá skipulags- og byggingarmála",
-  "description": "Gjaldskrá Reykjanesbæjar vegna skipulags- og byggingarmála: gjöld fyrir málsmeðferð, byggingarleyfi, úttektir, eftirlit og aðra þjónustu."
- },
- "69e23a87b460dbcb0979a841": {
-  "title": "Lóðamál | Lausar lóðir og umsóknir",
-  "description": "Lausar lóðir í Reykjanesbæ eru birtar á Kortasjá með stærð, byggingarmagni og gatnagerðargjöldum. Sótt er um lóðir í gegnum Mitt Reykjanes."
- },
- "6aabbe7056ccc54413b34443": {
-  "title": "Skipulagsauglýsingar",
-  "description": "Skipulagsauglýsingar Reykjanesbæjar: tillögur að aðal- og deiliskipulagi og grenndarkynningar sem eru í kynningu. Kynntu þér og sendu athugasemdir."
- },
- "69e23542b460dbcb0979a037": {
-  "title": "Skipulagsmál | Aðal- og deiliskipulag",
-  "description": "Skipulagsmál í Reykjanesbæ: aðalskipulag, deiliskipulag, skipulagsauglýsingar og grenndarkynningar. Erindi til skipulagsfulltrúa fara í gegnum Mínar síður."
- },
- "69c526e3d669c28a27596674": {
-  "title": "Umhverfi og samgöngur",
-  "description": "Þjónusta Reykjanesbæjar í umhverfis- og samgöngumálum: almenningssamgöngur, flokkun og úrgangshirða, fráveita, Umhverfisvaktin og Umhverfismiðstöð."
- },
- "69c527b7d669c28a275968c4": {
-  "title": "Almenningssamgöngur | Strætó",
-  "description": "Innanbæjarstrætó í Reykjanesbæ: leiðir, tímatöflur og þjónustuaðili. Kerfið þjónar öllum, líka börnum og ungmennum á leið í íþróttir og tómstundir."
- },
- "69e2450bb460dbcb0979bd41": {
-  "title": "Flokkun og úrgangshirða | Sorphirða",
-  "description": "Í Reykjanesbæ er flokkað í fjóra flokka við hvert heimili og gler, málmar og textíll fara á grenndarstöðvar. Sjáðu hvað má fara í tunnurnar."
- },
- "69e23ffbb460dbcb0979b24c": {
-  "title": "Umhverfismiðstöð Reykjanesbæjar",
-  "description": "Umhverfismiðstöð Reykjanesbæjar við Fitjabraut 1c sinnir viðhaldi opinna svæða og innviða. Opið mán.–fim. kl. 7–16 og fös. kl. 7–12:30. Sími 420 3200."
- },
- "69e23ca9b460dbcb0979abf0": {
-  "title": "Umhverfisvaktin | Framkvæmdir í bænum",
-  "description": "Fylgstu með framkvæmdum og umhverfisverkefnum í Reykjanesbæ á Umhverfisvaktinni: gatnagerð, viðhaldi, endurbótum og öðrum verkefnum hverju sinni."
- },
- "69c5256ed669c28a275965cb": {
-  "title": "Velferð og menntun",
-  "description": "Þjónusta Reykjanesbæjar á öllum æviskeiðum: leikskólar, grunnskólar, þjónusta við ungmenni, eldra fólk og fatlað fólk og félagsþjónusta."
- },
- "6ab294cb52217ef0a97f840c": {
-  "title": "Ég er barn og hef áhyggjur",
-  "description": "Ef þú eða einhver sem þú þekkir þarf hjálp getur þú skrifað barnavernd hér og starfsmaður hefur samband. Ef þú ert í hættu skaltu hringja í 112."
- },
- "6a3d2cca95925535700b51bb": {
-  "title": "Barnavernd | Ferli og áfrýjun",
-  "description": "Hvernig er tilkynnt til barnaverndar, hvað gerist eftir tilkynningu og hvernig er hægt að áfrýja ákvörðun? Upplýsingar um ferli barnaverndarmála."
- },
- "69d638ed6fd60b23d5cee272": {
-  "title": "Börn 0–6 ára | Dagforeldrar og leikskólar",
-  "description": "Þjónusta og stuðningur fyrir börn 0–6 ára og fjölskyldur í Reykjanesbæ: dagforeldrar, leikskólar, stuðningsþjónusta og önnur úrræði."
- },
- "69d8c7d416ded831ba0422a9": {
-  "title": "Farsæld barna | Stuðningur á réttum tíma",
-  "description": "Í Reykjanesbæ er unnið þvert á þjónustukerfi að farsæld barna, svo börn og fjölskyldur fái stuðning snemma og á réttum tíma. Kynntu þér þjónustuna."
- },
- "6a3be9260b2ba88a36c5a955": {
-  "title": "Tengiliðir farsældar barna",
-  "description": "Listi yfir tengiliði farsældar barna í skólum Reykjanesbæjar ásamt netföngum. Tengiliður er fyrsti viðkomustaður foreldra og barna."
- },
- "6a3ab52cc235c5dcf73abd90": {
-  "title": "Foreldrafærninámskeið 0–6 ára",
-  "description": "Uppeldisnámskeið skólaþjónustu Reykjanesbæjar fyrir foreldra barna 0–6 ára, byggð á vel rannsökuðum aðferðum og kennd af fagmenntuðum leiðbeinendum."
- },
- "6ab535364dd55428f01295ee": {
-  "title": "Foreldrafræðsla | Málþroski barna",
-  "description": "Stutt myndbönd um málþroska, málörvun og daglegt líf barna á íslensku með enskum og pólskum texta, unnin af leikskólunum Akri og Velli."
- },
- "69e7951f153e4e14c1e25c3c": {
-  "title": "Sundlaugar Reykjanesbæjar",
-  "description": "Reykjanesbær rekur þrjár sundlaugar: Vatnaveröld, Sundlaug Njarðvíkur og Stapalaug. Sjáðu opnunartíma, aðstöðu og þjónustu hverrar laugar."
- },
- "69de4691f0eee8e848fb86bf": {
-  "title": "Leikskólar | 12 leikskólar í bænum",
-  "description": "Í Reykjanesbæ eru 12 leikskólar með ólíkar áherslur, t.d. á læsi, náttúru og heilsueflingu. Kynntu þér leikskólana, umsóknir og leikskólagjöld."
- },
- "6a33d78ec235c5dcf73999ac": {
-  "title": "Leikskólinn Heiðarsel | Heilsuleikskóli",
-  "description": "Heilsuleikskólinn Heiðarsel í Keflavík tók til starfa árið 1990 og starfar eftir Heilsustefnunni með áherslu á hreyfingu, næringu og sköpun."
- },
- "6a54df3ff4b5f5db7e7b8ae1": {
-  "title": "Leikskólinn Holt | Reggio Emilia",
-  "description": "Holt er sex deilda leikskóli í Njarðvík fyrir 106 börn sem starfar eftir hugmyndafræði Reggio Emilia. Holt er Grænfánaskóli og Heilsueflandi skóli."
- },
- "6a280bd4ecc49dd740e32390": {
-  "title": "Leikskólar Reykjanesbæjar | Yfirlit",
-  "description": "Yfirlit yfir alla leikskóla í Reykjanesbæ með heimilisfangi, netfangi og símanúmeri. Finndu leikskóla í þínu hverfi og hafðu samband."
- },
- "6a54e507f4b5f5db7e7ba472": {
-  "title": "Leikskólinn Tjarnarsel | Elsti leikskólinn",
-  "description": "Tjarnarsel er elsti leikskóli Reykjanesbæjar, stofnaður 1967. Þar eru 96 börn á fimm deildum og lögð er áhersla á mál, læsi og vettvangsferðir."
- },
- "6a54e8c3f4b5f5db7e7bb490": {
-  "title": "Leikskólinn Vesturberg | Opinn leikskóli",
-  "description": "Vesturberg við Vesturbraut tók til starfa árið 1997 og starfar sem opinn leikskóli með svæðaskiptingu þar sem frjáls leikur er leiðarljós."
- },
- "69de3e21f0eee8e848fb7e74": {
-  "title": "Stuðningsþjónusta við börn 0–6 ára",
-  "description": "Reykjanesbær veitir börnum 0–6 ára og fjölskyldum stuðning vegna félagslegra aðstæðna, álags, veikinda eða fötlunar. Bókaðu viðtal við ráðgjafa."
- },
- "69dfa073f0eee8e848fba697": {
-  "title": "Frístund | Frístundaheimili 1.–4. bekkur",
-  "description": "Frístundaheimili eru við alla grunnskóla Reykjanesbæjar fyrir nemendur í 1.–4. bekk eftir skóla til kl. 16:15, með fjölbreyttri tómstundadagskrá."
- },
- "6a02f6f213e334f5d70ad8a1": {
-  "title": "Fréttir af grunnskólum",
-  "description": "Nýjustu fréttir af grunnskólum Reykjanesbæjar: skólastarf, viðburðir, verkefni nemenda og tilkynningar til foreldra og forráðamanna."
- },
- "6a03047413e334f5d70aeeda": {
-  "title": "Grunnskólar Reykjanesbæjar | Yfirlit",
-  "description": "Yfirlit yfir grunnskóla Reykjanesbæjar með heimilisfangi, síma, netfangi og vef hvers skóla, m.a. Akurskóla, Heiðarskóla og Holtaskóla."
- },
- "6a467c45b1712afa672947fe": {
-  "title": "Umsóknir og skjöl | Grunnskólar",
-  "description": "Umsóknir og skjöl fyrir grunnskóla í Reykjanesbæ: nýskráning, beiðni um nýtt skólahverfi, frístundaheimili og námsvist utan sveitarfélags."
- },
- "6ac766273aeae6fa5a497244": {
-  "title": "Skólahverfi | Hvaða skóli á við",
-  "description": "Skólahverfi grunnskóla í Reykjanesbæ. Sjáðu hvaða götur tilheyra hverjum skóla til að finna hverfisskóla barnsins út frá heimilisfangi."
- },
- "6a02f8c613e334f5d70adeb6": {
-  "title": "Viðbragðsáætlun gegn einelti",
-  "description": "Samræmt verklag grunnskóla Reykjanesbæjar þegar grunur vaknar um samskiptavanda eða einelti. Í hverjum skóla starfar samskipta- og eineltisteymi."
- },
- "6a01f79413e334f5d70a9386": {
-  "title": "Stuðningsþjónusta við börn 6–16 ára",
-  "description": "Reykjanesbær veitir grunnskólabörnum og fjölskyldum þeirra stuðning vegna félagslegra aðstæðna, álags, veikinda eða fötlunar. Bókaðu viðtal."
- },
- "69dfa1a5f0eee8e848fba7f4": {
-  "title": "Skjólið | Frístund 5.–10. bekkur",
-  "description": "Skjólið er frístundastarf eftir skóla fyrir börn í 5.–10. bekk og framhaldsskóla með langvarandi stuðningsþarfir, með áherslu á félagsfærni."
- },
- "6a01fd3913e334f5d70aa39d": {
-  "title": "Ævintýrasmiðja | Sumarstarf Skjólsins",
-  "description": "Ævintýrasmiðja er sumarstarf Skjólsins fyrir börn og ungmenni með langvarandi stuðningsþarfir, með vettvangsferðum, sundi og heimsóknum á söfn."
- },
- "69e620acb460dbcb0979d3f1": {
-  "title": "Börn 6–16 ára | Grunnskólar og frístund",
-  "description": "Þjónusta fyrir börn á grunnskólaaldri og fjölskyldur í Reykjanesbæ: grunnskólar, frístund, íþróttir og tómstundir, frístundastyrkur og stuðningur."
- },
- "6ac8f5873a97563d66b8d258": {
-  "title": "Foreldrafærninámskeið 6–16 ára",
-  "description": "Uppeldisnámskeið skólaþjónustu Reykjanesbæjar fyrir foreldra barna 6–16 ára, byggð á vel rannsökuðum aðferðum og kennd af fagmenntuðum leiðbeinendum."
- },
- "69d63bf06fd60b23d5cee7dd": {
-  "title": "Eldra fólk | Þjónusta og stuðningur",
-  "description": "Þjónusta fyrir eldra fólk í Reykjanesbæ: Þjónustumiðstöðin á Nesvöllum, dagdvöl, félagsstarf og hreyfing, heimaþjónusta og húsnæðismál."
- },
- "6a01aead13e334f5d70a5793": {
-  "title": "Dagdvöl eldra fólks á Nesvöllum",
-  "description": "Dagdvöl á Nesvöllum veitir eldra fólki sem býr heima aðstoð, eftirlit og samveru yfir daginn, með sér úrræði fyrir fólk með minnisskerðingu."
- },
- "69fdaf0113e334f5d70a2453": {
-  "title": "Félagsstarf og hreyfing eldra fólks",
-  "description": "Fjölbreytt félagsstarf og hreyfing fyrir eldra fólk í Reykjanesbæ allt árið, aðallega á Nesvöllum en einnig í Virkjun og Reykjaneshöll."
- },
- "6a01aa8013e334f5d70a4be0": {
-  "title": "Heima- og stuðningsþjónusta | Eldra fólk",
-  "description": "Heima- og stuðningsþjónusta Reykjanesbæjar fyrir eldra fólk sem býr heima og þarf aðstoð í daglegu lífi. Sjáðu hverjir geta fengið þjónustuna."
- },
- "6a01ac4513e334f5d70a510a": {
-  "title": "Heimsendur matur | Eldra fólk",
-  "description": "Heimsendur matur alla daga ársins fyrir eldra fólk sem á erfitt með að elda eða komast á Nesvelli. Pantaðu á Mínum síðum undir Velferð."
- },
- "69fdc3f813e334f5d70a2575": {
-  "title": "Húsnæðisúrræði | Félagslegt húsnæði",
-  "description": "Húsnæðisúrræði í Reykjanesbæ, m.a. félagslegt leiguhúsnæði. Sjáðu hvernig sótt er um á Mínum síðum og hvaða gögnum þarf að skila með umsókn."
- },
- "6a01ac9c13e334f5d70a5321": {
-  "title": "Þjónustumiðstöð á Nesvöllum",
-  "description": "Þjónustumiðstöð eldra fólks á Nesvöllum, Njarðarvöllum 4, er opin virka daga kl. 8–16. Þjónusta, félagsstarf og samvera. Sími 420 3400."
- },
- "69e75511b460dbcb097a056f": {
-  "title": "Fatlað fólk | Þjónusta og stuðningur",
-  "description": "Þjónusta Reykjanesbæjar við fatlað fólk sem styður sjálfstætt líf: akstursþjónusta, húsnæði, stuðningsþjónusta, NPA, virkni og frístund."
- },
- "6a01ecb513e334f5d70a7ad8": {
-  "title": "Félagsleg ráðgjöf | Bókaðu tíma",
-  "description": "Félagsleg ráðgjöf styður íbúa Reykjanesbæjar 18 ára og eldri í daglegu lífi, t.d. vegna fjármála eða húsnæðis. Bókaðu tíma hjá ráðgjafa."
- },
- "6a01ee4b13e334f5d70a7f1d": {
-  "title": "Ráðgjöf vegna ofbeldis",
-  "description": "Ef þú verður fyrir ofbeldi í nánu sambandi skaltu leita hjálpar strax. Hringdu í 112 eða í velferðarsvið Reykjanesbæjar í síma 421 6700."
- },
- "6a01e60813e334f5d70a6eea": {
-  "title": "Fjárhagsaðstoð | Sækja um",
-  "description": "Fjárhagsaðstoð Reykjanesbæjar tryggir lágmarksframfærslu fyrir þá sem hafa ekki tekjur eða önnur úrræði. Kynntu þér réttindi og sæktu um."
- },
- "6a01feb713e334f5d70aa8af": {
-  "title": "Húsnæðisúrræði fyrir eldra fólk",
-  "description": "Húsnæðisúrræði fyrir eldra fólk í Reykjanesbæ, m.a. félagslegt leiguhúsnæði. Sjáðu hvernig sótt er um á Mínum síðum og hvernig úthlutun fer fram."
- },
- "69e75353b460dbcb097a0211": {
-  "title": "Ungmenni 16–18 ára",
-  "description": "Þjónusta fyrir ungmenni 16–18 ára í Reykjanesbæ: íþróttir og tómstundir, frístundastyrkur, stuðningsþjónusta og farsæld barna. Finndu rétta úrræðið."
- },
- "6a16c88ff920e74ff269d809": {
-  "title": "Umhverfis- og framkvæmdasvið",
-  "description": "Umhverfis- og framkvæmdasvið Reykjanesbæjar sér um skipulags-, umhverfis- og byggingarmál, innviði og viðhald fasteigna bæjarins."
- },
- "69fb2e5313e334f5d709f008": {
-  "title": "Erindisbréf Ungmennaráðs",
-  "description": "Erindisbréf Ungmennaráðs Reykjanesbæjar (UNGÍR) sem er bæjarstjórn til ráðgjafar um málefni ungs fólks og þjálfar ungmenni í lýðræði."
- },
- "6a01f9a813e334f5d70a9995": {
-  "title": "Stuðningsþjónusta við ungmenni 16–18 ára",
-  "description": "Reykjanesbær veitir ungmennum 16–18 ára og fjölskyldum stuðning vegna félagslegra aðstæðna, álags, veikinda eða fötlunar. Bókaðu viðtal."
- },
- "6a01faef13e334f5d70a9e11": {
-  "title": "Skjólið | Frístund fyrir ungmenni",
-  "description": "Skjólið er frístund eftir skóla fyrir ungmenni í framhaldsskóla og börn í 5.–10. bekk með langvarandi stuðningsþarfir, með áherslu á félagsfærni."
- },
- "69d7afec5054e8dd13553d7c": {
-  "title": "Dagforeldrar | Dagvist yngstu barna",
-  "description": "Dagforeldrar í Reykjanesbæ bjóða heimilislega og örugga dagvist fyrir yngri börn. Leikskólafulltrúi hefur umsjón og eftirlit með dagforeldrum."
- },
- "6a354ea1c235c5dcf739d9cc": {
-  "title": "Listi yfir dagforeldra",
-  "description": "Listi yfir dagforeldra í Reykjanesbæ með heimilisfangi, símanúmeri og hvenær þau hófu störf. Hafðu beint samband til að spyrja um laus pláss."
- },
- "6a16c924f920e74ff269d871": {
-  "title": "Velferðarsvið | Ráðgjöf og þjónusta",
-  "description": "Velferðarsvið Reykjanesbæjar styður börn, fjölskyldur og einstaklinga með fjölbreyttri þjónustu og ráðgjöf sem miðar að auknum lífsgæðum."
- },
- "69e63116b460dbcb0979e43c": {
-  "title": "Vinnuskólinn | Algengar spurningar",
-  "description": "Svör við algengum spurningum um Vinnuskóla Reykjanesbæjar: starfstími sumarið 2026, vinnutími eftir aldri og hvernig forföll eru unnin upp."
- },
- "69e63272b460dbcb0979e67d": {
-  "title": "Laun í Vinnuskólanum",
-  "description": "Laun ungmenna í Vinnuskóla Reykjanesbæjar, launatímabil, launaseðlar í heimabanka og hvernig 16 ára skila skattkorti til að nýta persónuafslátt."
- },
- "69e632c2b460dbcb0979e7b8": {
-  "title": "Stuðningur í Vinnuskólanum",
-  "description": "Forsjáraðilar barna með stuðningsþarfir láta vita við umsókn í Vinnuskóla Reykjanesbæjar, á umsóknarvefnum eða með tölvupósti, svo stuðningur sé tryggður."
- }
+  "6ad1fcbba562c33a8e14baa1": {
+    "title": "Ábendingagátt | Sendu ábendingu",
+    "description": "Sendu Reykjanesbæ ábendingu um það sem þarf að lagfæra í umhverfi eða þjónustu bæjarins. Öllum ábendingum, stórum sem smáum, er tekið fagnandi."
+  },
+  "6a0b0306682b366936a49100": {
+    "title": "Reglur um rafræna vöktun",
+    "description": "Reglur Reykjanesbæjar um rafræna vöktun með myndavélum í og við stofnanir bæjarins: umfang, tilgangur, meðferð upplýsinga og réttindi fólks."
+  },
+  "6a16cad4f920e74ff269dc92": {
+    "title": "Atvinnu- og hafnarsvið",
+    "description": "Atvinnu- og hafnarsvið Reykjanesbæjar eflir atvinnulíf og nýsköpun í bænum og sér um rekstur og þróun hafna Reykjanesbæjar. Kynntu þér verkefni sviðsins."
+  },
+  "6ac9036a3a97563d66b8f850": {
+    "title": "Dagskrá bæjarstjórnar",
+    "description": "Dagskrá funda bæjarstjórnar Reykjanesbæjar. Hér sérðu hvaða mál verða tekin fyrir á næstu fundum bæjarstjórnar og hvenær fundirnir eru haldnir."
+  },
+  "6a3959b7c235c5dcf73a1cb1": {
+    "title": "Fánahyllar | Heiðursviðurkenning",
+    "description": "Listi yfir fánahylla Reykjanesbæjar ár hvert frá upphafi. Hér má sjá hverjir hafa hlotið þennan heiður og á hvaða ári, allt til ársins 2026."
+  },
+  "69f9c79413e334f5d70990cb": {
+    "title": "Akstursþjónusta fatlaðs fólks",
+    "description": "Akstursþjónusta í Reykjanesbæ fyrir fatlað fólk sem getur ekki nýtt strætó, til ferða í vinnu, skóla og sérhæfða þjónustu. Kynntu þér hvernig sótt er um."
+  },
+  "69f9e6b413e334f5d709af23": {
+    "title": "Heima- og stuðningsþjónusta | Fatlað fólk",
+    "description": "Heima- og stuðningsþjónusta Reykjanesbæjar fyrir fólk sem býr heima og þarf aðstoð í daglegu lífi vegna fötlunar, veikinda eða skertrar getu."
+  },
+  "69f9e56113e334f5d709adf1": {
+    "title": "Húsnæði fyrir fatlað fólk",
+    "description": "Upplýsingar um búsetu og húsnæði fyrir fatlað fólk í Reykjanesbæ. Fáðu ráðgjöf og aðstoð við umsókn hjá velferðarsviði eða í Þjónustuveri í síma 421 6700."
+  },
+  "6a01b13713e334f5d70a5d93": {
+    "title": "Notendasamningar og NPA",
+    "description": "Fatlað fólk sem þarf meiri og sérhæfðari aðstoð getur gert notendasamning eða fengið notendastýrða persónulega aðstoð (NPA) hjá Reykjanesbæ."
+  },
+  "69f9d1ce13e334f5d7099c4f": {
+    "title": "Virkni og endurhæfing",
+    "description": "Úrræði í Reykjanesbæ fyrir fólk sem þarf endurhæfingu eða stuðning til að komast í virkni, nám eða vinnu, t.d. Björgin og Hæfingarstöðin."
+  },
+  "69f9e38f13e334f5d709aac0": {
+    "title": "Björgin | Geðræktarmiðstöð Suðurnesja",
+    "description": "Björgin er endurhæfing og athvarf fyrir fólk með geðheilsuvanda á Suðurnesjum. Öll eru velkomin og ekki þarf tilvísun til að sækja þjónustuna."
+  },
+  "69f9d51213e334f5d709a37b": {
+    "title": "Hæfingarstöðin | Dagþjónusta",
+    "description": "Hæfingarstöðin er dagþjónusta fyrir fatlað fólk á Suðurnesjum þar sem þátttakendur efla hæfni sína til starfa og auka þátttöku í daglegu lífi."
+  },
+  "6a4294a9ccd8bc12b4d81d16": {
+    "title": "Fjárfesta í Reykjanesbæ | Lausar lóðir",
+    "description": "Byggðu upp í Reykjanesbæ. Hér finnur þú lausar atvinnulóðir og byggingalóðir og upplýsingar um ferlið frá umsókn til framkvæmda."
+  },
+  "6a16c38ff920e74ff269d1ec": {
+    "title": "Fjármála- og stjórnsýslusvið",
+    "description": "Fjármála- og stjórnsýslusvið Reykjanesbæjar sér um fjármálastjórn, stjórnsýslu og rafræna þjónustu og veitir ráðgjöf þvert á starfsemi bæjarins."
+  },
+  "69e623dab460dbcb0979d81e": {
+    "title": "Frístundastyrkur | Styrkur fyrir börn",
+    "description": "Frístundastyrkur Reykjanesbæjar, áður hvatagreiðslur, er árlegur styrkur til foreldra vegna þátttöku barna í skipulögðu íþrótta- og tómstundastarfi."
+  },
+  "69c524ded669c28a275964dc": {
+    "title": "Leit á vef Reykjanesbæjar",
+    "description": "Leitaðu að síðum, fréttum, viðburðum, fundargerðum og skjölum á vef Reykjanesbæjar. Notaðu síur til að þrengja leitina að því sem þú þarft."
+  },
+  "69e79bb5153e4e14c1e26e56": {
+    "title": "Íþróttir og tómstundir",
+    "description": "Fjölbreytt íþrótta- og tómstundastarf í Reykjanesbæ fyrir alla aldurshópa: íþróttafélög, íþróttamannvirki, félagsmiðstöðvar og skapandi starf."
+  },
+  "69fb197313e334f5d709d31e": {
+    "title": "Heilsueflandi samfélag",
+    "description": "Reykjanesbær tekur þátt í Heilsueflandi samfélagi Embættis landlæknis og vinnur með stofnunum, félögum og íbúum að heilbrigðum lífsháttum."
+  },
+  "69fb1ac813e334f5d709d69f": {
+    "title": "Íþróttafélög | Íþróttastarf fyrir alla",
+    "description": "Yfirlit yfir íþróttafélög í Reykjanesbæ, m.a. Keflavík og Njarðvík, sem bjóða fjölbreytt íþróttastarf fyrir börn, ungmenni og fullorðna."
+  },
+  "69e79968153e4e14c1e269a0": {
+    "title": "Íþróttamannvirki | Íþróttahús og vellir",
+    "description": "Upplýsingar um íþróttamannvirki Reykjanesbæjar, íþróttahús, sundlaugar og velli, sem nýtast íþróttafélögum, skólum og almenningi."
+  },
+  "69fb1bd713e334f5d709d869": {
+    "title": "Tómstundastarf | Félagslíf og skapandi starf",
+    "description": "Tómstundastarf í Reykjanesbæ fer fram í félagsmiðstöðvum, opnu starfi og verkefnum sem styðja við félagslíf, sköpun og vellíðan."
+  },
+  "6ab3d706823526a8dfc898c6": {
+    "title": "Félagsmiðstöðvar | Fjörheimar",
+    "description": "Fjórar félagsmiðstöðvar starfa undir nafni Fjörheima í Reykjanesbæ og eru opnar alla virka daga fyrir grunnskólanemendur á aldrinum 6–16 ára."
+  },
+  "69fb213213e334f5d709deaa": {
+    "title": "Frístundir í Reykjanesbæ | frístundir.is",
+    "description": "Á frístundir.is finnur þú allt frístundastarf í Reykjanesbæ og getur síað framboðið eftir aldri og staðsetningu til að finna það sem hentar."
+  },
+  "69fb1d5113e334f5d709d9aa": {
+    "title": "Tómstundamiðstöð Reykjanesbæjar",
+    "description": "Tómstundamiðstöð Reykjanesbæjar rekur félagsmiðstöðvarnar Fjörheima, Vinnuskólann og fleiri verkefni fyrir börn og ungmenni í bænum."
+  },
+  "69fb259d13e334f5d709e895": {
+    "title": "Hlýjan | Ráðgjöf fyrir 13–18 ára",
+    "description": "Hlýjan býður gjaldfrjálsa, einstaklingsmiðaða ráðgjöf fyrir ungmenni á aldrinum 13–18 ára í Reykjanesbæ. Ráðgjafi hlustar og veitir stuðning."
+  },
+  "69fb239313e334f5d709e3bd": {
+    "title": "Listasmiðja Reykjaness",
+    "description": "Listasmiðja Reykjaness er skapandi sumarstarf fyrir ungmenni sem hófst árið 2021 sem samstarfsverkefni Fjörheima og Vinnuskóla Reykjanesbæjar."
+  },
+  "69e62b4eb460dbcb0979debd": {
+    "title": "Vinnuskóli | Sumarstarf fyrir ungmenni",
+    "description": "Vinnuskóli Reykjanesbæjar er sumarstarf fyrir ungmenni sem felst í fegrun umhverfisins og veitir ungmennum fyrstu reynslu á vinnumarkaði."
+  },
+  "69fb20b413e334f5d709dd14": {
+    "title": "Virkjun mannauðs | Félagsstarf 18 ára+",
+    "description": "Virkjun mannauðs er tómstunda- og félagsmiðstöð í Reykjanesbæ fyrir 18 ára og eldri með fjölbreytta afþreyingu og félagsstarf fyrir alla."
+  },
+  "69e7919e153e4e14c1e253c0": {
+    "title": "Menning og listir | Söfn og viðburðir",
+    "description": "Menningarlíf í Reykjanesbæ: söfn, menningarhús, viðburðir, menningarfélög og styrkir til listafólks. Kynntu þér það sem er í boði allt árið."
+  },
+  "6ac6168b7e2538852e26632c": {
+    "title": "Aðventugarðurinn | Jólastemning",
+    "description": "Aðventugarðurinn í Reykjanesbæ er opinn þrjár helgar í desember og á Þorláksmessu. Þar geta íbúar og gestir notið jólastemningar saman."
+  },
+  "69e79345153e4e14c1e25739": {
+    "title": "Menningarfélög í Reykjanesbæ",
+    "description": "Yfirlit yfir menningarfélög í Reykjanesbæ sem standa fyrir viðburðum, sýningum og námskeiðum og auðga mannlíf bæjarins með fjölbreyttu starfi."
+  },
+  "69e791e7153e4e14c1e2547a": {
+    "title": "Menningarstyrkir | Menningarsjóður",
+    "description": "Reykjanesbær veitir árlega styrki úr Menningarsjóði til menningarverkefna og listsköpunar. Kynntu þér hverjir geta sótt um og hvernig."
+  },
+  "6abb84f67dcfa825250abd9a": {
+    "title": "Handhafar Súlunnar",
+    "description": "Listi yfir handhafa Súlunnar, menningarverðlauna Reykjanesbæjar, ásamt rökstuðningi fyrir framlagi hvers og eins til menningarlífs bæjarins."
+  },
+  "6abb85927dcfa825250ac0f4": {
+    "title": "Listamaður Reykjanesbæjar",
+    "description": "Listi yfir þá sem hlotið hafa nafnbótina Listamaður Reykjanesbæjar, heiðursviðurkenningu bæjarins til listafólks fyrir framlag til menningar."
+  },
+  "69d76fd7861fe32bd98616b3": {
+    "title": "Söfn og menningarhús",
+    "description": "Söfn og menningarhús Reykjanesbæjar: Duus Safnahús, Hljómahöll, bókasöfn, Byggðasafn, Listasafn og Rokksafn Íslands. Sýningar og viðburði allt árið."
+  },
+  "69e7670b587a462a0a208eda": {
+    "title": "Bókasöfn Reykjanesbæjar",
+    "description": "Bókasafn Reykjanesbæjar rekur tvö söfn, aðalsafnið í Hljómahöll og Stapasafn í Innri-Njarðvík. Kynntu þér þjónustu, viðburði og opnunartíma."
+  },
+  "69e76e3a6082fb734ffd00ce": {
+    "title": "Byggðasafn Reykjanesbæjar",
+    "description": "Byggðasafn Reykjanesbæjar varðveitir og miðlar sögu og menningararfi svæðisins með munum, ljósmyndum og skjölum. Kynntu þér sýningar safnsins."
+  },
+  "69d7726a861fe32bd9861766": {
+    "title": "Duus Safnahús | Menning í gamla bænum",
+    "description": "Duus Safnahús við Duusgötu í Keflavík eru menningar- og listamiðstöð Reykjanesbæjar með sýningarsali Byggðasafns og Listasafns Reykjanesbæjar."
+  },
+  "69e781d9153e4e14c1e22f20": {
+    "title": "Hljómahöll | Tónlistar- og menningarhús",
+    "description": "Hljómahöll er tónlistar-, menningar- og ráðstefnuhús í Reykjanesbæ og hefur frá 2014 verið vettvangur tónleika, viðburða og menningar á Suðurnesjum."
+  },
+  "69e772816082fb734ffd10fe": {
+    "title": "Listasafn Reykjanesbæjar",
+    "description": "Listasafn Reykjanesbæjar í Duus Safnahúsum í Keflavík safnar, varðveitir og sýnir myndlist og hefur frá 2003 eflt myndlistarlíf í bænum."
+  },
+  "69e767b4587a462a0a209006": {
+    "title": "Rokksafn Íslands",
+    "description": "Rokksafn Íslands í Hljómahöll varðveitir og miðlar sögu íslenskrar popp- og rokktónlistar. Safnið er tímabundið lokað vegna nýrrar sýningar."
+  },
+  "69e77c16153e4e14c1e2282d": {
+    "title": "Skessan í hellinum",
+    "description": "Skessan í hellinum hefur frá 2008 tekið á móti börnum og fjölskyldum í helli sínum við smábátahöfnina í Gróf. Þangað má færa henni snuddur."
+  },
+  "69e797ad153e4e14c1e2657d": {
+    "title": "Sundlaug Njarðvíkur | Opnunartími",
+    "description": "Sundlaug Njarðvíkur í íþróttamiðstöðinni í Njarðvík er með 12,5 metra innilaug, heita potta og gufubað. Sjáðu aðstöðu og opnunartíma eftir árstíðum."
+  },
+  "69e79578153e4e14c1e25d95": {
+    "title": "Vatnaveröld | Sundmiðstöð Reykjanesbæjar",
+    "description": "Vatnaveröld við Sunnubraut er sundmiðstöð með 50 m innilaug, 25 m útilaug, heitum pottum og yfirbyggðum vatnsleikjagarði. Sjáðu opnunartíma."
+  },
+  "69e7889a153e4e14c1e23415": {
+    "title": "Útivist og áhugaverðir staðir",
+    "description": "Útivist í Reykjanesbæ: leiksvæði, göngu- og hjólaleiðir, fuglaskoðun, náttúruperlur og listaverk í almenningsrými fyrir alla aldurshópa."
+  },
+  "69e78f20153e4e14c1e24b57": {
+    "title": "Fuglaskoðun á Fitjum",
+    "description": "Á Fitjum í Ytri-Njarðvík eru tvö fuglaskoðunarhús þar sem hægt er að fylgjast með fjölbreyttu fuglalífi. Kynntu þér staðsetningu og aðstöðu."
+  },
+  "69e78f9a153e4e14c1e24d40": {
+    "title": "Göngu- og hjólaleiðir",
+    "description": "Helstu göngu- og hjólaleiðir í og við Reykjanesbæ meðfram strönd, um náttúru og sögulega staði. Kynntu þér leiðir fyrir alla aldurshópa."
+  },
+  "69e78e4a153e4e14c1e247a0": {
+    "title": "Hundagerði Reykjanesbæjar",
+    "description": "Hundagerði Reykjanesbæjar er afmarkað svæði við Njarðvíkurskóg þar sem eigendur geta sleppt hundum lausum undir eftirliti. Kynntu þér reglurnar."
+  },
+  "69e78c5d153e4e14c1e23ed4": {
+    "title": "Leiksvæði | Leikvellir og boltavellir",
+    "description": "Leiksvæði í Reykjanesbæ fyrir börn og ungmenni: leikvellir, ærslabelgir, boltavellir, hjólabrettavellir, frísbígolf og fjallahjólabrautir."
+  },
+  "69e78d37153e4e14c1e2434a": {
+    "title": "Ærslabelgir | Hoppsvæði fyrir börn",
+    "description": "Ærslabelgir í Reykjanesbæ eru við Tómstundamiðstöðina á Hafnargötu 88 og við Skógarbraut á Ásbrú. Vinsæl hoppsvæði fyrir börn, sérstaklega á sumrin."
+  },
+  "69e78beb153e4e14c1e23e14": {
+    "title": "Boltavellir | Opnir öllum",
+    "description": "Boltavellir víða um Reykjanesbæ eru opnir til frjálsrar notkunar fyrir knattspyrnu, körfubolta og aðra hreyfingu. Tilvaldir fyrir leik og samveru."
+  },
+  "69e78da1153e4e14c1e24511": {
+    "title": "Fjallahjólabraut á Ásbrú",
+    "description": "Fjallahjólabrautin á Ásbrú reynir á styrk, jafnvægi og tæknilega færni. Hún er opin til frjálsrar notkunar og hentar bæði byrjendum og vönum."
+  },
+  "69e78e21153e4e14c1e246d2": {
+    "title": "Frísbígolf | Þrír folfvellir",
+    "description": "Í Reykjanesbæ eru þrír ókeypis frísbígolfvellir, m.a. 11 brauta völlur við Aðalgötu og 18 brauta völlur í Njarðvíkurskógi. Kynntu þér vellina."
+  },
+  "69e78d83153e4e14c1e2445f": {
+    "title": "Hjólabrettavellir",
+    "description": "Hjólabrettavellir í Reykjanesbæ fyrir bretti, hlaupahjól og BMX-hjól. Opnir til frjálsrar notkunar fyrir byrjendur og lengra komna iðkendur."
+  },
+  "69e78cfe153e4e14c1e241e7": {
+    "title": "Leikvellir | Leiktæki í hverfunum",
+    "description": "Leikvellir eru víðs vegar um Reykjanesbæ með fjölbreyttum leiktækjum fyrir börn á ólíkum aldri. Staðsetningu leikvalla má sjá á kortavef bæjarins."
+  },
+  "69e78969153e4e14c1e236e2": {
+    "title": "Seltjörn | Útivistarsvæði",
+    "description": "Seltjörn er stöðuvatn í jarðsprungu í Reykjanesbæ og vinsælt útivistarsvæði með skjólgóðum gönguleiðum. Kynntu þér svæðið og góða umgengni."
+  },
+  "69c524d1d669c28a27596496": {
+    "title": "Viðburðir | Hvað er á döfinni",
+    "description": "Yfirlit yfir alla viðburði á vegum Reykjanesbæjar á einum stað: tónleikar, hátíðir, sýningar og viðburðir fyrir fjölskyldur. Sjáðu hvað er á döfinni."
+  },
+  "69e21c3eb460dbcb09797de8": {
+    "title": "Fyrir fjölmiðla | Merki og myndir",
+    "description": "Merki Reykjanesbæjar og myndir sem fjölmiðlum er frjálst að nota í umfjöllun um bæinn, ásamt upplýsingum um tengilið sveitarfélagsins."
+  },
+  "6a16c7e9f920e74ff269d65a": {
+    "title": "Menningar- og þjónustusvið",
+    "description": "Menningar- og þjónustusvið Reykjanesbæjar sér um menningarstofnanir, stafræna þróun, upplýsingamiðlun og þjónustu við íbúa og starfsfólk bæjarins."
+  },
+  "6a03158a13e334f5d70af953": {
+    "title": "Menntastefna 2021–2030",
+    "description": "Menntastefna Reykjanesbæjar 2021–2030, Með opnum hug og gleði í hjarta, er leiðarvísir fyrir alla sem starfa með börnum og ungmennum í bænum."
+  },
+  "6a16d457f920e74ff269e7c9": {
+    "title": "Merki Reykjanesbæjar | Súlan",
+    "description": "Merki Reykjanesbæjar byggir á tillögunni Súla frá 1996 og sækir innblástur í súlubyggðina í Eldey. Hér finnur þú merkið og notkunarreglur þess."
+  },
+  "6ab0fc2b56ccc54413b3c984": {
+    "title": "Saga merkis Reykjanesbæjar",
+    "description": "Saga merkis Reykjanesbæjar, Súlunnar, sem Guðjón Davíð Jónsson hannaði og var valið í samkeppni árið 1996. Merkið vísar til súlunnar í Eldey."
+  },
+  "6a048207f54dc88e52e6bdcc": {
+    "title": "Opnunartímar | Þjónustuver og sundlaugar",
+    "description": "Opnunartímar Þjónustuvers Reykjanesbæjar, sundlauga, safna og annarra stofnana bæjarins á einum stað. Þjónustuverið er opið virka daga kl. 9–15."
+  },
+  "6ab3ad8ffcc59f207c0c53f6": {
+    "title": "Ráðningarsamningur bæjarstjóra",
+    "description": "Ráðningarsamningur bæjarstjóra Reykjanesbæjar fyrir kjörtímabilið 2026–2030 með ákvæðum um laun, starfskjör og verksvið bæjarstjóra."
+  },
+  "6a0af718682b366936a48c65": {
+    "title": "Reglugerð um Menningarsjóð",
+    "description": "Reglugerð um Menningarsjóð Reykjanesbæjar: markmið sjóðsins, hverjir geta sótt um styrki til menningarstarfs og hvernig úthlutun fer fram."
+  },
+  "6a0af1df682b366936a47fc5": {
+    "title": "Reglur Forvarnarsjóðs",
+    "description": "Reglur Forvarnarsjóðs Reykjanesbæjar sem styrkir forvarnastarf og forvarnarverkefni í bænum. Kynntu þér markmið sjóðsins og úthlutun styrkja."
+  },
+  "6a0af23d682b366936a4817d": {
+    "title": "Reglur Íþrótta- og afrekssjóðs ÍT",
+    "description": "Reglur Íþrótta- og afrekssjóðs Reykjanesbæjar um styrki til íþróttafólks sem valið hefur verið í landslið, m.a. vegna ferða og keppni erlendis."
+  },
+  "6a27f80aecc49dd740e31ac6": {
+    "title": "Reglur um félagslegt leiguhúsnæði",
+    "description": "Reglur Reykjanesbæjar um félagslegt leiguhúsnæði: hverjir eiga rétt, hvernig sótt er um, fylgiskjöl, mat á umsóknum og úthlutun íbúða."
+  },
+  "6a01e97313e334f5d70a777e": {
+    "title": "Reglur um fjárhagsaðstoð",
+    "description": "Reglur Reykjanesbæjar um fjárhagsaðstoð til einstaklinga og fjölskyldna sem geta ekki séð sér farborða, samkvæmt lögum um félagsþjónustu."
+  },
+  "6a01b1ca13e334f5d70a5e8c": {
+    "title": "Reglur um NPA | Fatlað fólk",
+    "description": "Reglur Reykjanesbæjar um notendastýrða persónulega aðstoð (NPA) fyrir fatlað fólk, byggðar á lögum nr. 38/2018 og samningi SÞ um réttindi fatlaðs fólks."
+  },
+  "6a0af407682b366936a4860a": {
+    "title": "Reglur um stofnframlög",
+    "description": "Reglur Reykjanesbæjar um stofnframlög til almennra íbúða samkvæmt lögum nr. 52/2016, til að auka húsnæðisöryggi tekju- og eignalágra."
+  },
+  "69f9edad13e334f5d709b501": {
+    "title": "Reglur um stuðningsþjónustu",
+    "description": "Reglur Reykjanesbæjar um stuðningsþjónustu við fólk sem þarf aðstoð við heimilishald og daglegt líf vegna aldurs, veikinda eða fötlunar."
+  },
+  "6a0af30e682b366936a4831e": {
+    "title": "Reglur Tómstundasjóðs",
+    "description": "Reglur Tómstundasjóðs Reykjanesbæjar sem styrkir virk tómstundafélög og bandalög þeirra til að halda uppi öflugu félags- og tómstundastarfi."
+  },
+  "69f9ce9713e334f5d7099892": {
+    "title": "Reglur um akstursþjónustu fatlaðs fólks",
+    "description": "Reglur um akstursþjónustu fatlaðs fólks í Reykjanesbæ, sem gerir fólki kleift að sækja vinnu, nám, tómstundir og þjónustu. Réttur og umsókn."
+  },
+  "6a0af536682b366936a48867": {
+    "title": "Reglur um birtingu gagna með fundargerðum",
+    "description": "Reglur Reykjanesbæjar um hvaða gögn eru birt með fundargerðum á vefnum og hvaða gögn eru undanþegin birtingu samkvæmt upplýsingalögum."
+  },
+  "6a0b0780682b366936a4972f": {
+    "title": "Fjárhagsaðstoð og húsnæðisstuðningur",
+    "description": "Reglur Reykjanesbæjar um fjárhagsaðstoð og sérstakan húsnæðisstuðning sem styðja einstaklinga og fjölskyldur til fjárhagslegs og félagslegs öryggis."
+  },
+  "6a01a7c513e334f5d70a4807": {
+    "title": "Frístundastyrkur fyrir 67 ára og eldri",
+    "description": "Reglur um frístundastyrk fyrir íbúa Reykjanesbæjar 67 ára og eldri sem hvetur til þátttöku í heilsueflandi íþrótta- og tómstundastarfi."
+  },
+  "6a0b056a682b366936a496b7": {
+    "title": "Reglur um hvatagreiðslur",
+    "description": "Reglur um hvatagreiðslur Reykjanesbæjar fyrir börn 4–18 ára til niðurgreiðslu á skipulögðu íþrótta-, tómstunda- og listgreinastarfi."
+  },
+  "6a0af5a0682b366936a48901": {
+    "title": "Reglur um meðferð barnaverndarmála",
+    "description": "Reglur um könnun og meðferð barnaverndarmála í Reykjanesbæ og framsal valds til starfsmanna barnaverndar samkvæmt barnaverndarlögum nr. 80/2002."
+  },
+  "6a0af67e682b366936a48b0a": {
+    "title": "Reglur um leikskólavist",
+    "description": "Reglur um leikskólavist í Reykjanesbæ: hverjir geta sótt um, hvernig er sótt um, forgangur að leikskólaplássi og dvalartími barna."
+  },
+  "6a0aefcf682b366936a47cc5": {
+    "title": "Reglur um lóðaveitingar",
+    "description": "Reglur um úthlutun byggingarlóða í Reykjanesbæ: hverjir geta sótt um, hvernig lóðum er úthlutað og skilyrði lóðarleigusamninga."
+  },
+  "6a0af7ca682b366936a48e06": {
+    "title": "Reglur um skil á lóðum",
+    "description": "Reglur Reykjanesbæjar um skil á lóðum: endurgreiðsla gatnagerðargjalda og staðfestingargjalda og hvaða gjöld eru ekki endurgreidd."
+  },
+  "6a0af832682b366936a48f12": {
+    "title": "Styrkir til greiðslu fasteignaskatts",
+    "description": "Reglur Reykjanesbæjar um styrki til greiðslu fasteignaskatts fyrir æskulýðs- og mannúðarsamtök sem ekki eru rekin í ágóðaskyni. Skilyrði og umsókn."
+  },
+  "6a0af765682b366936a48ce2": {
+    "title": "Reglur um umhverfisviðurkenningar",
+    "description": "Reglur um umhverfisviðurkenningar Reykjanesbæjar sem veittar eru einstaklingum og fyrirtækjum fyrir fallega garða og vel hirtar lóðir."
+  },
+  "69fddf2c13e334f5d70a2dbb": {
+    "title": "Reglur um útleigu á félagslegum íbúðum",
+    "description": "Reglur Reykjanesbæjar um útleigu á félagslegum íbúðum í eigu bæjarsjóðs, fyrir aldraða og yngri: úthlutun, úthlutunarhópur og leiguskilmálar."
+  },
+  "6a0b0401682b366936a492c1": {
+    "title": "Fjárstyrkur til lögmannsaðstoðar",
+    "description": "Reglur um fjárstyrk til foreldra og barna 15 ára og eldri til greiðslu lögmannsaðstoðar í barnaverndarmálum samkvæmt 47. gr. barnaverndarlaga."
+  },
+  "6b0ead03b6111ac7c9e003bb": {
+    "title": "Þróunarreitir í auglýsingu",
+    "description": "Reykjanesbær auglýsir þróunarreiti til uppbyggingar, m.a. Flugvelli 14 og 18 og Fischersreit. Kynntu þér reitina og tækifærin í bænum."
+  },
+  "69de07822d591b755f1eeacc": {
+    "title": "Opið bókhald | Tekjur og gjöld",
+    "description": "Í opnu bókhaldi Reykjanesbæjar getur þú skoðað gögn beint úr bókhaldi sveitarfélagsins og séð yfirlit yfir tekjur og gjöld bæjarins."
+  },
+  "69de04e62d591b755f1ee880": {
+    "title": "Reikningagátt | Rafrænir reikningar",
+    "description": "Reykjanesbær tekur eingöngu á móti rafrænum reikningum gegnum skeytamiðlun eða reikningagátt. Hér finnur þú upplýsingar fyrir birgja."
+  },
+  "69e765fe587a462a0a208d1d": {
+    "title": "Útboð | Framkvæmdir og innkaup",
+    "description": "Útboð á vegum Reykjanesbæjar vegna framkvæmda, þjónustu og innkaupa. Innkaupastjóri annast útboðsferlið í samræmi við lög um opinber innkaup."
+  },
+  "69c524a8d669c28a27596414": {
+    "title": "Fréttir og tilkynningar",
+    "description": "Nýjustu fréttir og tilkynningar frá Reykjanesbæ um þjónustu, framkvæmdir, viðburði og málefni bæjarins. Fylgstu með því sem er að gerast."
+  },
+  "69e22ffeb460dbcb09799603": {
+    "title": "Kortavefur | Landupplýsingar",
+    "description": "Á kortavef Reykjanesbæjar getur þú skoðað landupplýsingar, teikningar af mannvirkjum og sótt um graftrarleyfi með því að merkja staðinn á kortið."
+  },
+  "69e2244eb460dbcb09798064": {
+    "title": "Mannauður og laus störf",
+    "description": "Störf og mannauðsmál hjá Reykjanesbæ: laus störf, fríðindi starfsfólks, fræðsla og símenntun, mannauðstengdar stefnur og ráðningarferli."
+  },
+  "69e22541b460dbcb0979838d": {
+    "title": "Fræðsla og símenntun starfsfólks",
+    "description": "Reykjanesbær leggur áherslu á fræðslu og starfsþróun. Í fræðslukerfinu Fróða finnur starfsfólk nýliðafræðslu og fjölbreytt fræðsluefni."
+  },
+  "69e224dfb460dbcb0979824f": {
+    "title": "Fríðindi starfsfólks",
+    "description": "Fríðindi starfsfólks Reykjanesbæjar, m.a. bókasafnskort og gjaldfrjáls aðgangur að sundlaugum, menningarhúsum og strætó innan sveitarfélagsins."
+  },
+  "69e22633b460dbcb0979848c": {
+    "title": "Mannauðstengdar stefnur",
+    "description": "Mannauðsstefna, jafnlaunastefna, jafnréttisáætlun og aðrar mannauðstengdar stefnur Reykjanesbæjar sem tryggja gott og öruggt starfsumhverfi."
+  },
+  "6ab3ab5efcc59f207c0c5042": {
+    "title": "Bæjarstjóri | Vilhjálmur Árnason",
+    "description": "Vilhjálmur Árnason tók við sem bæjarstjóri Reykjanesbæjar 2. júní 2026. Kynntu þér bakgrunn hans, reynslu og hlutverk bæjarstjóra."
+  },
+  "69e22c30b460dbcb097990f7": {
+    "title": "Nýir íbúar | Velkomin",
+    "description": "Ert þú nýr íbúi í Reykjanesbæ? Hér finnur þú gagnlegar upplýsingar um þjónustu, samfélag og afþreyingu, m.a. í gegnum Velkomin til Suðurnesja."
+  },
+  "69de0beb2d591b755f1ef1a6": {
+    "title": "Reykjaneshöfn | Hafnir Reykjanesbæjar",
+    "description": "Reykjaneshöfn rekur hafnir Reykjanesbæjar: smábátahöfnina í Gróf, Helguvíkurhöfn, Keflavíkurhöfn og Njarðvíkurhöfn. Kynntu þér þjónustu hafnanna."
+  },
+  "69de350b2d591b755f1f150b": {
+    "title": "Starfsfólk | Hafðu samband",
+    "description": "Leitaðu að starfsfólki Reykjanesbæjar eftir nafni, sviði eða starfsheiti og finndu netfang og símanúmer þess sem þú þarft að ná sambandi við."
+  },
+  "69e230abb460dbcb0979986d": {
+    "title": "Saga Reykjanesbæjar",
+    "description": "Reykjanesbær varð til 11. júní 1994 við sameiningu Keflavíkur, Njarðvíkur og Hafna. Kynntu þér sögu bæjarins, bæjarstjórnir og afmælisefni."
+  },
+  "6ab0f62056ccc54413b3c6c3": {
+    "title": "Röskun á skólastarfi | Óveður",
+    "description": "Viðbrögð við röskun á starfi leikskóla, grunnskóla og frístundaheimila í Reykjanesbæ vegna óveðurs, náttúruhamfara eða annarra ófyrirséðra aðstæðna."
+  },
+  "69f9c4cb13e334f5d7098a53": {
+    "title": "Salaleiga í Hljómahöll",
+    "description": "Leigðu sal í Hljómahöll fyrir tónleika, fundi, ráðstefnur, árshátíðir eða brúðkaup. Vel búnir salir með hljóð- og myndbúnaði fyrir stóra og smáa viðburði."
+  },
+  "6a02f93913e334f5d70adf5f": {
+    "title": "Einelti | Hvað geta forráðamenn gert",
+    "description": "Hvað er einelti og hvað geta forráðamenn gert ef grunur vaknar um samskiptavanda eða einelti? Leiðbeiningar fyrir foreldra barna í Reykjanesbæ."
+  },
+  "6a3903fec235c5dcf739dde3": {
+    "title": "Þátttaka bæjarsjóðs í gerð girðinga",
+    "description": "Samþykkt Reykjanesbæjar um þátttöku bæjarsjóðs í gerð girðinga meðfram götum, opnum svæðum, göngustígum og á lóðarmörkum. Hvenær greiðir bærinn?"
+  },
+  "6afdcceb2fb99e8aac76779b": {
+    "title": "Sérstakur húsnæðisstuðningur",
+    "description": "Stuðningur fyrir leigjendur með lágar tekjur og þunga framfærslubyrði. Skilyrði er að hafa fengið húsnæðisbætur hjá HMS. Sjáðu hvernig sótt er um."
+  },
+  "6a0af12a682b366936a47e97": {
+    "title": "Siðareglur kjörinna fulltrúa",
+    "description": "Siðareglur kjörinna fulltrúa Reykjanesbæjar, bæjarfulltrúa og nefndarfólks, um hátterni, gæslu almannahagsmuna, hagsmunaárekstra og ábyrgð í starfi."
+  },
+  "69e6256eb460dbcb0979db1a": {
+    "title": "Skólaþjónusta við grunnskóla",
+    "description": "Skólaþjónusta menntasviðs styður við nám, þroska og vellíðan grunnskólabarna í Reykjanesbæ með snemmtækum stuðningi og ráðgjöf við skóla og foreldra."
+  },
+  "6accb429d018523ac1bc2c4a": {
+    "title": "Skólaþjónusta við leikskóla",
+    "description": "Skólaþjónusta menntasviðs styður við þroska, vellíðan og nám leikskólabarna í Reykjanesbæ með snemmtækum stuðningi og ráðgjöf við leikskóla og foreldra."
+  },
+  "69c5255ad669c28a27596583": {
+    "title": "Fjármál | Gjaldskrár og ársreikningar",
+    "description": "Fjármál Reykjanesbæjar: gjaldskrá, fasteignagjöld og innheimta, fjárhagsáætlun, ársreikningar og opið bókhald. Áhersla er á ábyrg fjármál og gagnsæi."
+  },
+  "69c5279fd669c28a27596853": {
+    "title": "Útsvar og fasteignagjöld",
+    "description": "Upplýsingar um útsvar, fasteignagjöld og tengd gjöld í Reykjanesbæ. Útsvarsprósentan er 14,97% og fasteignagjöld byggja á fasteignamati."
+  },
+  "69c5272ad669c28a275966c5": {
+    "title": "Fundargerðir og stjórnskipulag",
+    "description": "Stjórnsýsla Reykjanesbæjar á einum stað: bæjarstjórn, bæjarstjóri, nefndir og ráð, fundargerðir og stjórnskipulag sveitarfélagsins."
+  },
+  "6abbd133e9729d763ffc5f2a": {
+    "title": "Nefndir og ráð | Hlutverk og fulltrúar",
+    "description": "Nefndir og ráð Reykjanesbæjar fjalla um málefni á sínum sviðum og undirbúa mál til ákvörðunar. Hér sérðu hlutverk, fulltrúa og fundargerðir hvers ráðs."
+  },
+  "6a3d594d1e3b000c454c9e4c": {
+    "title": "Atvinnu- og hafnarráð",
+    "description": "Atvinnu- og hafnarráð Reykjanesbæjar fer með málefni Reykjaneshafnar og fundar þriðja fimmtudag hvers mánaðar. Sjáðu fulltrúa og sendu erindi."
+  },
+  "6a3d5eba1e3b000c454ca8d7": {
+    "title": "Bæjarráð | Fundir og fulltrúar",
+    "description": "Bæjarráð Reykjanesbæjar fer ásamt bæjarstjóra með framkvæmda- og fjármálastjórn bæjarins og fundar alla fimmtudaga kl. 8. Sjáðu fulltrúa og fundargerðir."
+  },
+  "6a3d63c51e3b000c454cafd3": {
+    "title": "Bæjarstjórn | Fundir og útsendingar",
+    "description": "Bæjarstjórn Reykjanesbæjar fundar 1. og 3. þriðjudag hvers mánaðar kl. 17 og fundirnir eru sendir út á YouTube. Sjáðu bæjarfulltrúa og hlutverk."
+  },
+  "6a3d5ee31e3b000c454ca94e": {
+    "title": "Íþrótta-, tómstunda- og menningarráð",
+    "description": "Íþrótta-, tómstunda- og menningarráð Reykjanesbæjar fer með íþrótta-, tómstunda- og menningarmál, íþróttamannvirki og félagsmiðstöðvar bæjarins."
+  },
+  "6a3d62b91e3b000c454caf38": {
+    "title": "Leikskólaráð | Fulltrúar og erindi",
+    "description": "Leikskólaráð Reykjanesbæjar fer með málefni leikskóla og dagforeldra samkvæmt leikskólalögum. Sjáðu fulltrúa ráðsins og sendu erindi til leikskólaráðs."
+  },
+  "6a3d5ce01e3b000c454ca49b": {
+    "title": "Menntaráð | Fulltrúar og fundir",
+    "description": "Menntaráð Reykjanesbæjar fer með málefni leik-, grunn- og tónlistarskóla og fundar fyrsta föstudag í mánuði. Sjáðu fulltrúa og sendu erindi til ráðsins."
+  },
+  "6a3d5d6f1e3b000c454ca5de": {
+    "title": "Neyðarstjórn | Viðbrögð í neyð",
+    "description": "Neyðarstjórn Reykjanesbæjar samhæfir aðgerðir þegar neyðarástand skapast, t.d. vegna náttúruvár, og tryggir að mikilvæg þjónusta haldist gangandi."
+  },
+  "6a3d5dff1e3b000c454ca74c": {
+    "title": "Öldungaráð | Málefni eldra fólks",
+    "description": "Öldungaráð er samráðsvettvangur Reykjanesbæjar, Félags eldri borgara og heilsugæslunnar um þjónustu við eldra fólk og þróun öldrunarmála í bænum."
+  },
+  "6a3d5e861e3b000c454ca85d": {
+    "title": "Skipulagsráð | Fulltrúar og hlutverk",
+    "description": "Skipulagsráð Reykjanesbæjar fer með skipulags-, umferðar- og umhverfismál, gerir tillögur um götuheiti og lóðaúthlutanir og boðar til íbúafunda."
+  },
+  "6a3d62931e3b000c454caecd": {
+    "title": "Umhverfis- og framkvæmdaráð",
+    "description": "Umhverfis- og framkvæmdaráð Reykjanesbæjar fer með umhverfis- og framkvæmdamál bæjarins. Hér sérðu fulltrúa ráðsins og getur sent ráðinu erindi."
+  },
+  "69fb252413e334f5d709e66f": {
+    "title": "Ungmennaráð | Rödd ungs fólks",
+    "description": "Ungmennaráð Reykjanesbæjar var stofnað árið 2011 og er vettvangur ungs fólks til að hafa áhrif á málefni bæjarins. Sjáðu fulltrúa og erindisbréf ráðsins."
+  },
+  "6a3d60281e3b000c454caa1f": {
+    "title": "Velferðarráð | Fulltrúar og hlutverk",
+    "description": "Velferðarráð Reykjanesbæjar fer með velferðar- og öldrunarmál samkvæmt lögum um félagsþjónustu og styður fólk til sjálfsbjargar. Fulltrúar og fundir."
+  },
+  "69fb31e313e334f5d709f737": {
+    "title": "Gagnatorg | Tölfræði og þróun",
+    "description": "Á Gagnatorgi Reykjanesbæjar finnur þú myndræna tölfræði um íbúaþróun eftir hverfum, atvinnuleysi, fjölda gesta, rekstur málaflokka og fjármál."
+  },
+  "69de0e322d591b755f1ef3c5": {
+    "title": "Skjalamóttaka | Senda skjöl örugglega",
+    "description": "Sendu skjöl á öruggan og rafrænan hátt til Reykjanesbæjar í gegnum Signet. Skjaladeild tekur við öllum skjölum og skráir þau formlega í skjalakerfi."
+  },
+  "6a0ae6e1682b366936a4755e": {
+    "title": "Stefnur, samþykktir og reglur",
+    "description": "Gildandi stefnur, samþykktir og reglur Reykjanesbæjar á einum stað, m.a. grunnstefnan Í krafti fjölbreytileikans, sem marka áherslur og skyldur bæjarins."
+  },
+  "6ab0f12656ccc54413b3c1df": {
+    "title": "Persónuvernd | Persónuverndarstefna",
+    "description": "Persónuverndarstefna Reykjanesbæjar og upplýsingar um meðferð persónuupplýsinga, réttindi þín og hvernig þú hefur samband við persónuverndarfulltrúa."
+  },
+  "6ab0f41956ccc54413b3c66b": {
+    "title": "Vafrakökustefna",
+    "description": "Vafrakökustefna Reykjanesbæjar: hvaða vafrakökur vefurinn notar, til hvers, hvernig vefmælingar fara fram og hvernig þú getur stýrt vafrakökum."
+  },
+  "6a2ac64728d9eb78ea2ab6e5": {
+    "title": "Stjórnsýslumál | Stjórnsýsla bæjarins",
+    "description": "Yfirlit yfir stjórnsýslu Reykjanesbæjar: fundargerðir, stefnur og reglur, umsóknir og eyðublöð, skjalamóttaka, gagnatorg og þátttaka íbúa."
+  },
+  "69c52743d669c28a2759674c": {
+    "title": "Fundargerðir | Nefndir og ráð",
+    "description": "Fundargerðir bæjarstjórnar, bæjarráðs og nefnda Reykjanesbæjar. Eldri fundargerðir eru aðgengilegar á eldri vef bæjarins meðan á flutningi stendur."
+  },
+  "6a0ae626682b366936a474a2": {
+    "title": "Þátttaka og lýðræði",
+    "description": "Hvernig getur þú haft áhrif í Reykjanesbæ? Upplýsingar um kosningar, íbúasamráð, ábendingagátt, formleg erindi og Mínar síður, þjónustugátt bæjarins."
+  },
+  "6aad422756ccc54413b397fa": {
+    "title": "Umsóknir og eyðublöð",
+    "description": "Allar umsóknir og eyðublöð Reykjanesbæjar á einum stað, m.a. um styrki til íþrótta-, tómstunda- og menningarmála, velferðarþjónustu og leyfi."
+  },
+  "69de283a2d591b755f1f0540": {
+    "title": "Upptökur og útsendingar funda",
+    "description": "Fundir bæjarstjórnar Reykjanesbæjar 1. og 3. þriðjudag hvers mánaðar kl. 17 eru sendir beint út á YouTube. Hér finnur þú útsendingar og upptökur."
+  },
+  "69e78739153e4e14c1e2331a": {
+    "title": "Styttur og umhverfisverk",
+    "description": "Yfirlit yfir styttur og listaverk í almannarými í Reykjanesbæ, á götum, torgum og útivistarsvæðum. Sjáðu staðsetningu hvers verks á korti."
+  },
+  "69e78b1d153e4e14c1e23b3e": {
+    "title": "Sagnatröll | Tröll í náttúrunni",
+    "description": "Í Reykjanesbæ leynast sagnatröll í steinum og klettum sem tengjast þjóðsögum svæðisins. Sjáðu yfirlit yfir tröllin og hvar þau er að finna."
+  },
+  "6a16c659f920e74ff269d5bd": {
+    "title": "Menntasvið | Skólar og skólaþjónusta",
+    "description": "Menntasvið Reykjanesbæjar hefur faglega forystu í uppeldis-, mennta- og tómstundamálum og veitir leik- og grunnskólum skólaþjónustu og ráðgjöf."
+  },
+  "69c5257ad669c28a27596613": {
+    "title": "Skipulags- og byggingarmál",
+    "description": "Skipulags- og byggingarmál í Reykjanesbæ: skipulagsáætlanir, lóðir, byggingarleyfi, eftirlit og gjaldskrá. Finndu upplýsingar fyrir framkvæmdina þína."
+  },
+  "69e23b68b460dbcb0979aa29": {
+    "title": "Byggingarmál | Byggingarleyfi",
+    "description": "Ertu að byggja, breyta eða hefja framkvæmdir í Reykjanesbæ? Hér sérðu hvort þú þarft byggingarleyfi eða tilkynningu og hvernig ferlið gengur fyrir sig."
+  },
+  "6a4670f2b1712afa672915ba": {
+    "title": "Gjaldskrá skipulags- og byggingarmála",
+    "description": "Gjaldskrá Reykjanesbæjar vegna skipulags- og byggingarmála: gjöld fyrir málsmeðferð, byggingarleyfi, úttektir, eftirlit og aðra þjónustu."
+  },
+  "69e23a87b460dbcb0979a841": {
+    "title": "Lóðamál | Lausar lóðir og umsóknir",
+    "description": "Lausar lóðir í Reykjanesbæ eru birtar á Kortasjá með stærð, byggingarmagni og gatnagerðargjöldum. Sótt er um lóðir í gegnum Mitt Reykjanes."
+  },
+  "6aabbe7056ccc54413b34443": {
+    "title": "Skipulagsauglýsingar",
+    "description": "Skipulagsauglýsingar Reykjanesbæjar: tillögur að aðal- og deiliskipulagi og grenndarkynningar sem eru í kynningu. Kynntu þér og sendu athugasemdir."
+  },
+  "69e23542b460dbcb0979a037": {
+    "title": "Skipulagsmál | Aðal- og deiliskipulag",
+    "description": "Skipulagsmál í Reykjanesbæ: aðalskipulag, deiliskipulag, skipulagsauglýsingar og grenndarkynningar. Erindi til skipulagsfulltrúa fara í gegnum Mínar síður."
+  },
+  "69c526e3d669c28a27596674": {
+    "title": "Umhverfi og samgöngur",
+    "description": "Þjónusta Reykjanesbæjar í umhverfis- og samgöngumálum: almenningssamgöngur, flokkun og úrgangshirða, fráveita, Umhverfisvaktin og Umhverfismiðstöð."
+  },
+  "69c527b7d669c28a275968c4": {
+    "title": "Almenningssamgöngur | Strætó",
+    "description": "Innanbæjarstrætó í Reykjanesbæ: leiðir, tímatöflur og þjónustuaðili. Kerfið þjónar öllum, líka börnum og ungmennum á leið í íþróttir og tómstundir."
+  },
+  "69e2450bb460dbcb0979bd41": {
+    "title": "Flokkun og úrgangshirða | Sorphirða",
+    "description": "Í Reykjanesbæ er flokkað í fjóra flokka við hvert heimili og gler, málmar og textíll fara á grenndarstöðvar. Sjáðu hvað má fara í tunnurnar."
+  },
+  "69e23ffbb460dbcb0979b24c": {
+    "title": "Umhverfismiðstöð Reykjanesbæjar",
+    "description": "Umhverfismiðstöð Reykjanesbæjar við Fitjabraut 1c sinnir viðhaldi opinna svæða og innviða. Opið mán.–fim. kl. 7–16 og fös. kl. 7–12:30. Sími 420 3200."
+  },
+  "69e23ca9b460dbcb0979abf0": {
+    "title": "Umhverfisvaktin | Framkvæmdir í bænum",
+    "description": "Fylgstu með framkvæmdum og umhverfisverkefnum í Reykjanesbæ á Umhverfisvaktinni: gatnagerð, viðhaldi, endurbótum og öðrum verkefnum hverju sinni."
+  },
+  "69c5256ed669c28a275965cb": {
+    "title": "Velferð og menntun",
+    "description": "Þjónusta Reykjanesbæjar á öllum æviskeiðum: leikskólar, grunnskólar, þjónusta við ungmenni, eldra fólk og fatlað fólk og félagsþjónusta."
+  },
+  "6ab294cb52217ef0a97f840c": {
+    "title": "Ég er barn og hef áhyggjur",
+    "description": "Ef þú eða einhver sem þú þekkir þarf hjálp getur þú skrifað barnavernd hér og starfsmaður hefur samband. Ef þú ert í hættu skaltu hringja í 112."
+  },
+  "6a3d2cca95925535700b51bb": {
+    "title": "Barnavernd | Ferli og áfrýjun",
+    "description": "Hvernig er tilkynnt til barnaverndar, hvað gerist eftir tilkynningu og hvernig er hægt að áfrýja ákvörðun? Upplýsingar um ferli barnaverndarmála."
+  },
+  "69d638ed6fd60b23d5cee272": {
+    "title": "Börn 0–6 ára | Dagforeldrar og leikskólar",
+    "description": "Þjónusta og stuðningur fyrir börn 0–6 ára og fjölskyldur í Reykjanesbæ: dagforeldrar, leikskólar, stuðningsþjónusta og önnur úrræði."
+  },
+  "69d8c7d416ded831ba0422a9": {
+    "title": "Farsæld barna | Stuðningur á réttum tíma",
+    "description": "Í Reykjanesbæ er unnið þvert á þjónustukerfi að farsæld barna, svo börn og fjölskyldur fái stuðning snemma og á réttum tíma. Kynntu þér þjónustuna."
+  },
+  "6a3be9260b2ba88a36c5a955": {
+    "title": "Tengiliðir farsældar barna",
+    "description": "Listi yfir tengiliði farsældar barna í skólum Reykjanesbæjar ásamt netföngum. Tengiliður er fyrsti viðkomustaður foreldra og barna."
+  },
+  "6a3ab52cc235c5dcf73abd90": {
+    "title": "Foreldrafærninámskeið 0–6 ára",
+    "description": "Uppeldisnámskeið skólaþjónustu Reykjanesbæjar fyrir foreldra barna 0–6 ára, byggð á vel rannsökuðum aðferðum og kennd af fagmenntuðum leiðbeinendum."
+  },
+  "6ab535364dd55428f01295ee": {
+    "title": "Foreldrafræðsla | Málþroski barna",
+    "description": "Stutt myndbönd um málþroska, málörvun og daglegt líf barna á íslensku með enskum og pólskum texta, unnin af leikskólunum Akri og Velli."
+  },
+  "69e7951f153e4e14c1e25c3c": {
+    "title": "Sundlaugar Reykjanesbæjar",
+    "description": "Reykjanesbær rekur þrjár sundlaugar: Vatnaveröld, Sundlaug Njarðvíkur og Stapalaug. Sjáðu opnunartíma, aðstöðu og þjónustu hverrar laugar."
+  },
+  "69de4691f0eee8e848fb86bf": {
+    "title": "Leikskólar | 12 leikskólar í bænum",
+    "description": "Í Reykjanesbæ eru 12 leikskólar með ólíkar áherslur, t.d. á læsi, náttúru og heilsueflingu. Kynntu þér leikskólana, umsóknir og leikskólagjöld."
+  },
+  "6a33d78ec235c5dcf73999ac": {
+    "title": "Leikskólinn Heiðarsel | Heilsuleikskóli",
+    "description": "Heilsuleikskólinn Heiðarsel í Keflavík tók til starfa árið 1990 og starfar eftir Heilsustefnunni með áherslu á hreyfingu, næringu og sköpun."
+  },
+  "6a54df3ff4b5f5db7e7b8ae1": {
+    "title": "Leikskólinn Holt | Reggio Emilia",
+    "description": "Holt er sex deilda leikskóli í Njarðvík fyrir 106 börn sem starfar eftir hugmyndafræði Reggio Emilia. Holt er Grænfánaskóli og Heilsueflandi skóli."
+  },
+  "6a280bd4ecc49dd740e32390": {
+    "title": "Leikskólar Reykjanesbæjar | Yfirlit",
+    "description": "Yfirlit yfir alla leikskóla í Reykjanesbæ með heimilisfangi, netfangi og símanúmeri. Finndu leikskóla í þínu hverfi og hafðu samband."
+  },
+  "6a54e507f4b5f5db7e7ba472": {
+    "title": "Leikskólinn Tjarnarsel | Elsti leikskólinn",
+    "description": "Tjarnarsel er elsti leikskóli Reykjanesbæjar, stofnaður 1967. Þar eru 96 börn á fimm deildum og lögð er áhersla á mál, læsi og vettvangsferðir."
+  },
+  "6a54e8c3f4b5f5db7e7bb490": {
+    "title": "Leikskólinn Vesturberg | Opinn leikskóli",
+    "description": "Vesturberg við Vesturbraut tók til starfa árið 1997 og starfar sem opinn leikskóli með svæðaskiptingu þar sem frjáls leikur er leiðarljós."
+  },
+  "69de3e21f0eee8e848fb7e74": {
+    "title": "Stuðningsþjónusta við börn 0–6 ára",
+    "description": "Reykjanesbær veitir börnum 0–6 ára og fjölskyldum stuðning vegna félagslegra aðstæðna, álags, veikinda eða fötlunar. Bókaðu viðtal við ráðgjafa."
+  },
+  "69dfa073f0eee8e848fba697": {
+    "title": "Frístund | Frístundaheimili 1.–4. bekkur",
+    "description": "Frístundaheimili eru við alla grunnskóla Reykjanesbæjar fyrir nemendur í 1.–4. bekk eftir skóla til kl. 16:15, með fjölbreyttri tómstundadagskrá."
+  },
+  "6a02f6f213e334f5d70ad8a1": {
+    "title": "Fréttir af grunnskólum",
+    "description": "Nýjustu fréttir af grunnskólum Reykjanesbæjar: skólastarf, viðburðir, verkefni nemenda og tilkynningar til foreldra og forráðamanna."
+  },
+  "6a03047413e334f5d70aeeda": {
+    "title": "Grunnskólar Reykjanesbæjar | Yfirlit",
+    "description": "Yfirlit yfir grunnskóla Reykjanesbæjar með heimilisfangi, síma, netfangi og vef hvers skóla, m.a. Akurskóla, Heiðarskóla og Holtaskóla."
+  },
+  "6a467c45b1712afa672947fe": {
+    "title": "Umsóknir og skjöl | Grunnskólar",
+    "description": "Umsóknir og skjöl fyrir grunnskóla í Reykjanesbæ: nýskráning, beiðni um nýtt skólahverfi, frístundaheimili og námsvist utan sveitarfélags."
+  },
+  "6ac766273aeae6fa5a497244": {
+    "title": "Skólahverfi | Hvaða skóli á við",
+    "description": "Skólahverfi grunnskóla í Reykjanesbæ. Sjáðu hvaða götur tilheyra hverjum skóla til að finna hverfisskóla barnsins út frá heimilisfangi."
+  },
+  "6a02f8c613e334f5d70adeb6": {
+    "title": "Viðbragðsáætlun gegn einelti",
+    "description": "Samræmt verklag grunnskóla Reykjanesbæjar þegar grunur vaknar um samskiptavanda eða einelti. Í hverjum skóla starfar samskipta- og eineltisteymi."
+  },
+  "6a01f79413e334f5d70a9386": {
+    "title": "Stuðningsþjónusta við börn 6–16 ára",
+    "description": "Reykjanesbær veitir grunnskólabörnum og fjölskyldum þeirra stuðning vegna félagslegra aðstæðna, álags, veikinda eða fötlunar. Bókaðu viðtal."
+  },
+  "69dfa1a5f0eee8e848fba7f4": {
+    "title": "Skjólið | Frístund 5.–10. bekkur",
+    "description": "Skjólið er frístundastarf eftir skóla fyrir börn í 5.–10. bekk og framhaldsskóla með langvarandi stuðningsþarfir, með áherslu á félagsfærni."
+  },
+  "6a01fd3913e334f5d70aa39d": {
+    "title": "Ævintýrasmiðja | Sumarstarf Skjólsins",
+    "description": "Ævintýrasmiðja er sumarstarf Skjólsins fyrir börn og ungmenni með langvarandi stuðningsþarfir, með vettvangsferðum, sundi og heimsóknum á söfn."
+  },
+  "69e620acb460dbcb0979d3f1": {
+    "title": "Börn 6–16 ára | Grunnskólar og frístund",
+    "description": "Þjónusta fyrir börn á grunnskólaaldri og fjölskyldur í Reykjanesbæ: grunnskólar, frístund, íþróttir og tómstundir, frístundastyrkur og stuðningur."
+  },
+  "6ac8f5873a97563d66b8d258": {
+    "title": "Foreldrafærninámskeið 6–16 ára",
+    "description": "Uppeldisnámskeið skólaþjónustu Reykjanesbæjar fyrir foreldra barna 6–16 ára, byggð á vel rannsökuðum aðferðum og kennd af fagmenntuðum leiðbeinendum."
+  },
+  "69d63bf06fd60b23d5cee7dd": {
+    "title": "Eldra fólk | Þjónusta og stuðningur",
+    "description": "Þjónusta fyrir eldra fólk í Reykjanesbæ: Þjónustumiðstöðin á Nesvöllum, dagdvöl, félagsstarf og hreyfing, heimaþjónusta og húsnæðismál."
+  },
+  "6a01aead13e334f5d70a5793": {
+    "title": "Dagdvöl eldra fólks á Nesvöllum",
+    "description": "Dagdvöl á Nesvöllum veitir eldra fólki sem býr heima aðstoð, eftirlit og samveru yfir daginn, með sér úrræði fyrir fólk með minnisskerðingu."
+  },
+  "69fdaf0113e334f5d70a2453": {
+    "title": "Félagsstarf og hreyfing eldra fólks",
+    "description": "Fjölbreytt félagsstarf og hreyfing fyrir eldra fólk í Reykjanesbæ allt árið, aðallega á Nesvöllum en einnig í Virkjun og Reykjaneshöll."
+  },
+  "6a01aa8013e334f5d70a4be0": {
+    "title": "Heima- og stuðningsþjónusta | Eldra fólk",
+    "description": "Heima- og stuðningsþjónusta Reykjanesbæjar fyrir eldra fólk sem býr heima og þarf aðstoð í daglegu lífi. Sjáðu hverjir geta fengið þjónustuna."
+  },
+  "6a01ac4513e334f5d70a510a": {
+    "title": "Heimsendur matur | Eldra fólk",
+    "description": "Heimsendur matur alla daga ársins fyrir eldra fólk sem á erfitt með að elda eða komast á Nesvelli. Pantaðu á Mínum síðum undir Velferð."
+  },
+  "69fdc3f813e334f5d70a2575": {
+    "title": "Húsnæðisúrræði | Félagslegt húsnæði",
+    "description": "Húsnæðisúrræði í Reykjanesbæ, m.a. félagslegt leiguhúsnæði. Sjáðu hvernig sótt er um á Mínum síðum og hvaða gögnum þarf að skila með umsókn."
+  },
+  "6a01ac9c13e334f5d70a5321": {
+    "title": "Þjónustumiðstöð á Nesvöllum",
+    "description": "Þjónustumiðstöð eldra fólks á Nesvöllum, Njarðarvöllum 4, er opin virka daga kl. 8–16. Þjónusta, félagsstarf og samvera. Sími 420 3400."
+  },
+  "69e75511b460dbcb097a056f": {
+    "title": "Fatlað fólk | Þjónusta og stuðningur",
+    "description": "Þjónusta Reykjanesbæjar við fatlað fólk sem styður sjálfstætt líf: akstursþjónusta, húsnæði, stuðningsþjónusta, NPA, virkni og frístund."
+  },
+  "6a01ecb513e334f5d70a7ad8": {
+    "title": "Félagsleg ráðgjöf | Bókaðu tíma",
+    "description": "Félagsleg ráðgjöf styður íbúa Reykjanesbæjar 18 ára og eldri í daglegu lífi, t.d. vegna fjármála eða húsnæðis. Bókaðu tíma hjá ráðgjafa."
+  },
+  "6a01ee4b13e334f5d70a7f1d": {
+    "title": "Ráðgjöf vegna ofbeldis",
+    "description": "Ef þú verður fyrir ofbeldi í nánu sambandi skaltu leita hjálpar strax. Hringdu í 112 eða í velferðarsvið Reykjanesbæjar í síma 421 6700."
+  },
+  "6a01e60813e334f5d70a6eea": {
+    "title": "Fjárhagsaðstoð | Sækja um",
+    "description": "Fjárhagsaðstoð Reykjanesbæjar tryggir lágmarksframfærslu fyrir þá sem hafa ekki tekjur eða önnur úrræði. Kynntu þér réttindi og sæktu um."
+  },
+  "6a01feb713e334f5d70aa8af": {
+    "title": "Húsnæðisúrræði fyrir eldra fólk",
+    "description": "Húsnæðisúrræði fyrir eldra fólk í Reykjanesbæ, m.a. félagslegt leiguhúsnæði. Sjáðu hvernig sótt er um á Mínum síðum og hvernig úthlutun fer fram."
+  },
+  "69e75353b460dbcb097a0211": {
+    "title": "Ungmenni 16–18 ára",
+    "description": "Þjónusta fyrir ungmenni 16–18 ára í Reykjanesbæ: íþróttir og tómstundir, frístundastyrkur, stuðningsþjónusta og farsæld barna. Finndu rétta úrræðið."
+  },
+  "6a16c88ff920e74ff269d809": {
+    "title": "Umhverfis- og framkvæmdasvið",
+    "description": "Umhverfis- og framkvæmdasvið Reykjanesbæjar sér um skipulags-, umhverfis- og byggingarmál, innviði og viðhald fasteigna bæjarins."
+  },
+  "69fb2e5313e334f5d709f008": {
+    "title": "Erindisbréf Ungmennaráðs",
+    "description": "Erindisbréf Ungmennaráðs Reykjanesbæjar (UNGÍR) sem er bæjarstjórn til ráðgjafar um málefni ungs fólks og þjálfar ungmenni í lýðræði."
+  },
+  "6a01f9a813e334f5d70a9995": {
+    "title": "Stuðningsþjónusta við ungmenni 16–18 ára",
+    "description": "Reykjanesbær veitir ungmennum 16–18 ára og fjölskyldum stuðning vegna félagslegra aðstæðna, álags, veikinda eða fötlunar. Bókaðu viðtal."
+  },
+  "6a01faef13e334f5d70a9e11": {
+    "title": "Skjólið | Frístund fyrir ungmenni",
+    "description": "Skjólið er frístund eftir skóla fyrir ungmenni í framhaldsskóla og börn í 5.–10. bekk með langvarandi stuðningsþarfir, með áherslu á félagsfærni."
+  },
+  "69d7afec5054e8dd13553d7c": {
+    "title": "Dagforeldrar | Dagvist yngstu barna",
+    "description": "Dagforeldrar í Reykjanesbæ bjóða heimilislega og örugga dagvist fyrir yngri börn. Leikskólafulltrúi hefur umsjón og eftirlit með dagforeldrum."
+  },
+  "6a354ea1c235c5dcf739d9cc": {
+    "title": "Listi yfir dagforeldra",
+    "description": "Listi yfir dagforeldra í Reykjanesbæ með heimilisfangi, símanúmeri og hvenær þau hófu störf. Hafðu beint samband til að spyrja um laus pláss."
+  },
+  "6a16c924f920e74ff269d871": {
+    "title": "Velferðarsvið | Ráðgjöf og þjónusta",
+    "description": "Velferðarsvið Reykjanesbæjar styður börn, fjölskyldur og einstaklinga með fjölbreyttri þjónustu og ráðgjöf sem miðar að auknum lífsgæðum."
+  },
+  "69e63116b460dbcb0979e43c": {
+    "title": "Vinnuskólinn | Algengar spurningar",
+    "description": "Svör við algengum spurningum um Vinnuskóla Reykjanesbæjar: starfstími sumarið 2026, vinnutími eftir aldri og hvernig forföll eru unnin upp."
+  },
+  "69e63272b460dbcb0979e67d": {
+    "title": "Laun í Vinnuskólanum",
+    "description": "Laun ungmenna í Vinnuskóla Reykjanesbæjar, launatímabil, launaseðlar í heimabanka og hvernig 16 ára skila skattkorti til að nýta persónuafslátt."
+  },
+  "69e632c2b460dbcb0979e7b8": {
+    "title": "Stuðningur í Vinnuskólanum",
+    "description": "Forsjáraðilar barna með stuðningsþarfir láta vita við umsókn í Vinnuskóla Reykjanesbæjar, á umsóknarvefnum eða með tölvupósti, svo stuðningur sé tryggður."
+  }
 }

@@ -4,17 +4,19 @@ title: "Grænásbraut 910 til sölu"
 url: "https://www.reykjanesbaer.is/reykjanesbaer/baer-taekifaeranna/fasteignir-til-solu/graenasbraut-910-til-solu"
 template: "overview"
 status: "published"
-noindex: true
-updatedAt: "2026-12-03T14:46:15.347Z"
+noindex: false
+metaTitle: "Grænásbraut 910 á Ásbrú til sölu"
+metaDescription: "Reykjanesbær óskar eftir kauptilboðum í Grænásbraut 910 á Ásbrú, 5.507 m² húsnæði kennt við Keili, á 22.476 m² lóð á áberandi stað."
+updatedAt: "2026-12-07T16:10:23.204Z"
 ---
 
 # Grænásbraut 910 til sölu
 
-![Loftmynd sem sýnir keili](https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-1.jpg)
+![Loftmynd af Grænásbraut 910 á Ásbrú, húsnæði kenndu við Keili, við gatnamót Flugvallarbrautar og Grænásbrautar](https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-1.jpg)
 
-![Loftmynd sem sýnir keili](https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-2.jpg)
+![Loftmynd af húsnæðinu að Grænásbraut 910 á Ásbrú og nærliggjandi byggð í vetrarbirtu](https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-2.jpg)
 
-![Loftmynd sem sýnir keili](https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-4.jpg)
+![Loftmynd af Grænásbraut 910 á Ásbrú með Ásbrúarhverfi í bakgrunni](https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-4.jpg)
 
 Reykjanesbær óskar eftir kauptilboðum í Grænásbraut 910 á Ásbrú, 262 Reykjanesbæ, húsnæði sem kennt er við Keili. Eignin er skráð sem skóli eða sérhæfð bygging og er nú nýtt sem bráðabirgðaráðhús Reykjanesbæjar.
 

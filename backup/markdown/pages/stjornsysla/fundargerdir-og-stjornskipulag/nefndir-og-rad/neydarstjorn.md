@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fundargerdir-og-stjornskipulag/ne
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-05T15:41:04.384Z"
+metaTitle: "Neyðarstjórn | Viðbrögð í neyð"
+metaDescription: "Neyðarstjórn Reykjanesbæjar samhæfir aðgerðir þegar neyðarástand skapast, t.d. vegna náttúruvár, og tryggir að mikilvæg þjónusta haldist gangandi."
+updatedAt: "2026-12-04T12:39:04.843Z"
 ---
 
 # Neyðarstjórn

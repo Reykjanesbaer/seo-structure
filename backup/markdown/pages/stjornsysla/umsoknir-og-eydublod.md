@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/umsoknir-og-eydublod"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-05T10:17:27.272Z"
+metaTitle: "Umsóknir og eyðublöð"
+metaDescription: "Allar umsóknir og eyðublöð Reykjanesbæjar á einum stað, m.a. um styrki til íþrótta-, tómstunda- og menningarmála, velferðarþjónustu og leyfi."
+updatedAt: "2026-12-04T12:40:52.837Z"
 ---
 
 # Umsóknir og eyðublöð

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/styttur-og-umhverfisverk"
 template: "collection"
 status: "published"
 noindex: false
-updatedAt: "2026-09-23T16:14:18.662Z"
+metaTitle: "Styttur og umhverfisverk"
+metaDescription: "Yfirlit yfir styttur og listaverk í almannarými í Reykjanesbæ, á götum, torgum og útivistarsvæðum. Sjáðu staðsetningu hvers verks á korti."
+updatedAt: "2026-12-04T12:40:55.904Z"
 ---
 
 # Styttur og umhverfisverk

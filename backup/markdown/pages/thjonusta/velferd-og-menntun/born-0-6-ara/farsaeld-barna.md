@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/far
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-06-30T13:29:11.017Z"
+metaTitle: "Farsæld barna | Stuðningur á réttum tíma"
+metaDescription: "Í Reykjanesbæ er unnið þvert á þjónustukerfi að farsæld barna, svo börn og fjölskyldur fái stuðning snemma og á réttum tíma. Kynntu þér þjónustuna."
+updatedAt: "2026-12-04T12:41:30.689Z"
 ---
 
 # Farsæld barna

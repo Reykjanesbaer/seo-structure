@@ -46,5 +46,5 @@ Veittur verður 10% afsláttur í formi endurgreiðslu gatnagerðargjalda ef hú
 - [Greinagerð](https://reykjanesbaer.payload.is/api/media/file/dalshverfi-iii-greinargerd-og-skilmalar.pdf)
 - [Blágrænar lausnir - Dalshverfi III](https://reykjanesbaer.payload.is/api/media/file/dalshverfi-iii-blagraenar-ofanvatnslausni.pdf)
 - [Blágrænar lausnir: Skipulagsstofnun og Alta Kortasjá](https://www.alta.is/verkefni-1/blagraenar-ofanvatnslausnir)
-- [Gjaldskrá byggingarfulltrúa](/thjonusta/skipulags-og-byggingamal/gjaldskra-skipulags-og-byggingarmal)
+- [Gjaldskrá byggingarfulltrúa](https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/gjaldskra-skipulags-og-byggingarmal)
 - [Kortasjá](https://www.map.is/reykjanesbaer/)

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/ithrottir-og-tomstundir-1/tomstundast
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-11-23T11:22:52.325Z"
+metaTitle: "Félagsmiðstöðvar | Fjörheimar"
+metaDescription: "Fjórar félagsmiðstöðvar starfa undir nafni Fjörheima í Reykjanesbæ og eru opnar alla virka daga fyrir grunnskólanemendur á aldrinum 6–16 ára."
+updatedAt: "2026-12-04T12:31:17.143Z"
 ---
 
 # Félagsmiðstöðvar

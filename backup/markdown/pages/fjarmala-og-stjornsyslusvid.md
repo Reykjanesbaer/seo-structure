@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/fjarmala-og-stjornsyslusvid"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-07-02T10:37:40.505Z"
+metaTitle: "Fjármála- og stjórnsýslusvið"
+metaDescription: "Fjármála- og stjórnsýslusvið Reykjanesbæjar sér um fjármálastjórn, stjórnsýslu og rafræna þjónustu og veitir ráðgjöf þvert á starfsemi bæjarins."
+updatedAt: "2026-12-04T12:31:02.075Z"
 ---
 
 # Fjármála- og stjórnsýslusvið

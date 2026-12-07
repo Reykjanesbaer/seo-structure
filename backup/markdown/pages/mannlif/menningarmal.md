@@ -5,16 +5,18 @@ url: "https://www.reykjanesbaer.is/mannlif/menningarmal"
 template: "landing"
 status: "published"
 noindex: false
-updatedAt: "2026-09-29T09:36:16.884Z"
+metaTitle: "Menning og listir | Söfn og viðburðir"
+metaDescription: "Menningarlíf í Reykjanesbæ: söfn, menningarhús, viðburðir, menningarfélög og styrkir til listafólks. Kynntu þér það sem er í boði allt árið."
+updatedAt: "2026-12-04T12:32:29.854Z"
 ---
 
 # Menning og listir
 
 Reykjanesbær býr yfir öflugu og fjölbreyttu menningarlífi þar sem söfn, menningarhús, viðburðir og öflugt starf félaga og listafólks mynda sterka heild. Bærinn stendur fyrir fjölmörgum viðburðum ár hvert og styður virkt við menningarstarf í gegnum stofnanir, félög og styrkjakerfi.
 
-- [Söfn og menningarhús](/mannlif/sofn-og-menningarhus)
-- [Árlegir viðburðir ](/mannlif/menningarmal/arlegir-vidburdir)
-- [Menningarverðlaun](/mannlif/menningarmal/menningarverdlaun)
-- [Menningarfélög](/mannlif/menningarmal/menningarfelog)
+- [Söfn og menningarhús](https://www.reykjanesbaer.is/mannlif/sofn-og-menningarhus)
+- [Árlegir viðburðir ](https://www.reykjanesbaer.is/mannlif/menningarmal/arlegir-vidburdir)
+- [Menningarverðlaun](https://www.reykjanesbaer.is/mannlif/menningarmal/menningarverdlaun)
+- [Menningarfélög](https://www.reykjanesbaer.is/mannlif/menningarmal/menningarfelog)
 
 <!-- EventListBlock: Menningar viðburðir -->

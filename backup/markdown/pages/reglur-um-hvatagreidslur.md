@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-hvatagreidslur"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T12:26:21.801Z"
+metaTitle: "Reglur um hvatagreiðslur"
+metaDescription: "Reglur um hvatagreiðslur Reykjanesbæjar fyrir börn 4–18 ára til niðurgreiðslu á skipulögðu íþrótta-, tómstunda- og listgreinastarfi."
+updatedAt: "2026-12-04T12:35:32.216Z"
 ---
 
 # Reglur um hvatagreiðslur

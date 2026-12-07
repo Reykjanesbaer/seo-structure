@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/nyir-ibuar"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-04-17T12:48:56.788Z"
+metaTitle: "Nýir íbúar | Velkomin"
+metaDescription: "Ert þú nýr íbúi í Reykjanesbæ? Hér finnur þú gagnlegar upplýsingar um þjónustu, samfélag og afþreyingu, m.a. í gegnum Velkomin til Suðurnesja."
+updatedAt: "2026-12-04T12:38:26.245Z"
 ---
 
 # Nýir íbúar

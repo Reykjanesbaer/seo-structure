@@ -5,7 +5,7 @@ url: "https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksva
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-04-21T14:47:20.965Z"
+updatedAt: "2026-12-04T12:45:37.253Z"
 ---
 
 # Golf

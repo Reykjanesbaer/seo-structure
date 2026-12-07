@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/thatttaka-og-lydraedi"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-12T14:37:09.959Z"
+metaTitle: "Þátttaka og lýðræði"
+metaDescription: "Hvernig getur þú haft áhrif í Reykjanesbæ? Upplýsingar um kosningar, íbúasamráð, ábendingagátt, formleg erindi og Mínar síður, þjónustugátt bæjarins."
+updatedAt: "2026-12-04T12:40:50.763Z"
 ---
 
 # Þátttaka og lýðræði
@@ -32,4 +34,4 @@ Börn og ungmenni eiga rétt á þátttöku og að hafa áhrif á samfélagið s
   
 Reykjanesbær er viðurkennt Barnvænt sveitarfélag hjá UNICEF og hefur innleitt Barnasáttmála Sameinuðu þjóðanna markvisst í starfsemi sveitarfélagsins.  
   
- Nánar má lesa um innleiðinguna [hér](/reykjanesbaer/barnvaent-sveitarfelag)
+ Nánar má lesa um innleiðinguna [hér](https://www.reykjanesbaer.is/reykjanesbaer/barnvaent-sveitarfelag)

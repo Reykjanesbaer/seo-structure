@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/sundlaugar/vatnaverold"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-07-02T12:06:40.611Z"
+metaTitle: "Vatnaveröld | Sundmiðstöð Reykjanesbæjar"
+metaDescription: "Vatnaveröld við Sunnubraut er sundmiðstöð með 50 m innilaug, 25 m útilaug, heitum pottum og yfirbyggðum vatnsleikjagarði. Sjáðu opnunartíma."
+updatedAt: "2026-12-04T12:33:32.583Z"
 ---
 
 # Vatnaveröld

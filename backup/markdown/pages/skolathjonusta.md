@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/skolathjonusta"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-12T10:24:45.103Z"
+metaTitle: "Skólaþjónusta við grunnskóla"
+metaDescription: "Skólaþjónusta menntasviðs styður við nám, þroska og vellíðan grunnskólabarna í Reykjanesbæ með snemmtækum stuðningi og ráðgjöf við skóla og foreldra."
+updatedAt: "2026-12-04T12:38:41.051Z"
 ---
 
 # Skólaþjónusta við grunnskóla

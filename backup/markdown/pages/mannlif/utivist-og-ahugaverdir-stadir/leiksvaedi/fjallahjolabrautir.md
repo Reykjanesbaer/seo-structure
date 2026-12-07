@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksva
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-30T16:45:19.324Z"
+metaTitle: "Fjallahjólabraut á Ásbrú"
+metaDescription: "Fjallahjólabrautin á Ásbrú reynir á styrk, jafnvægi og tæknilega færni. Hún er opin til frjálsrar notkunar og hentar bæði byrjendum og vönum."
+updatedAt: "2026-12-04T12:34:08.216Z"
 ---
 
 # Fjallahjólabrautir

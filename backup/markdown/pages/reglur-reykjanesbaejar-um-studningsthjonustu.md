@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-reykjanesbaejar-um-studningsthjonustu"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-06T12:03:11.669Z"
+metaTitle: "Reglur um stuðningsþjónustu"
+metaDescription: "Reglur Reykjanesbæjar um stuðningsþjónustu við fólk sem þarf aðstoð við heimilishald og daglegt líf vegna aldurs, veikinda eða fötlunar."
+updatedAt: "2026-12-04T12:35:19.910Z"
 ---
 
 # Reglur Reykjanesbæjar um stuðningsþjónustu

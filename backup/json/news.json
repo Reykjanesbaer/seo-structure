@@ -47695,7 +47695,7 @@
   },
   {
     "createdAt": "2026-12-01T15:06:52.401Z",
-    "updatedAt": "2026-12-01T15:17:00.841Z",
+    "updatedAt": "2026-12-07T11:05:03.439Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Lumar þú á hinni fullkomnu jólasmáköku?",
     "image": "6b0ee283b6111ac7c9e06378",
@@ -47765,11 +47765,35 @@
           {
             "children": [
               {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Skráðu smákökuna þína til leiks",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "link",
+                "version": 3,
+                "fields": {
+                  "url": "https://zfrmz.eu/Y46PcL06y50pbV750Nqb",
+                  "newTab": true,
+                  "linkType": "custom"
+                },
+                "id": "6b1692a40da2b10d9a61eed9"
+              },
+              {
                 "detail": 0,
                 "format": 0,
                 "mode": "normal",
                 "style": "",
-                "text": "Skráðu smákökuna þína til leiks og segðu okkur hvað gerir hana sérstaka. Þér er velkomið að deila uppskriftinni með okkur en leyniuppskrift fjölskyldunnar má að sjálfsögðu vera áfram leyndarmál! Hver veit nema þín smákaka verði krýnd Aðventusmákaka ársins 2026? ",
+                "text": " og segðu okkur hvað gerir hana sérstaka. Þér er velkomið að deila uppskriftinni með okkur en leyniuppskrift fjölskyldunnar má að sjálfsögðu vera áfram leyndarmál! Hver veit nema þín smákaka verði krýnd Aðventusmákaka ársins 2026? ",
                 "type": "text",
                 "version": 1
               }
@@ -48117,25 +48141,6 @@
             "version": 1,
             "textFormat": 0,
             "textStyle": ""
-          },
-          {
-            "children": [
-              {
-                "detail": 0,
-                "format": 0,
-                "mode": "normal",
-                "style": "",
-                "text": "Skráning fer fram hér að neðan",
-                "type": "text",
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "format": "left",
-            "indent": 0,
-            "type": "heading",
-            "version": 1,
-            "tag": "h4"
           }
         ],
         "direction": null,
@@ -48147,14 +48152,25 @@
     },
     "blocks": [
       {
-        "blockType": "EmbedBlock",
-        "embedCode": "<iframe aria-label='Smákökukeppni Aðventugarðsins 2026 Skráning' frameborder=\"0\" style=\"height:500px;width:99%;border:none;\" src='https://forms.zohopublic.eu/reykjanesbaer/form/SmkkukeppniAventugarsins2026Skrning/formperma/szC5rsmeO9BZS-UfAZzfSwVXXKX6HyD3aqrEFTpbhbE' >\n</iframe>",
-        "id": "6b0ee25a920e5f1b753f0a93"
+        "blockType": "PageLinkListBlock",
+        "theme": "blue",
+        "contentPosition": "end",
+        "links": [
+          {
+            "link": {
+              "type": "custom",
+              "url": "https://zfrmz.eu/Y46PcL06y50pbV750Nqb",
+              "label": "Taka þátt"
+            },
+            "id": "6b16926d432acefb202d8111"
+          }
+        ],
+        "id": "6b169269432acefb202d8110"
       }
     ],
     "meta": {},
     "publishedDate": "2026-12-01T00:00:00.000Z",
-    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "updatedBy": "69df93faf0eee8e848fba213",
     "tags": [
       "69c5287cd669c28a27596978"
     ],
@@ -48164,19 +48180,19 @@
         "url": "/reykjanesbaer",
         "label": "Reykjanesbær",
         "urlId": "69d7d67013f146def980d257",
-        "id": "6b0ee4eccca866000183460e"
+        "id": "6b1692df854ec000019491b3"
       },
       {
         "url": "/reykjanesbaer/frettir",
         "label": "Fréttir og tilkynningar",
         "urlId": "69c524a9d669c28a2759641f",
-        "id": "6b0ee4eccca866000183460f"
+        "id": "6b1692df854ec000019491b4"
       },
       {
         "url": "/reykjanesbaer/frettir/lumar-thu-a-hinni-fullkomnu-jolasmakoku",
         "label": "Lumar þú á hinni fullkomnu jólasmáköku?",
         "urlId": "6b0ee28cb6111ac7c9e063af",
-        "id": "6b0ee4eccca8660001834610"
+        "id": "6b1692df854ec000019491b5"
       }
     ],
     "collectionSlug": "news",
@@ -48402,5 +48418,443 @@
     ],
     "url": "6b1180a56ac722c57d6f94bd",
     "id": "6b1180a46ac722c57d6f94af"
+  },
+  {
+    "createdAt": "2026-12-04T13:28:57.952Z",
+    "updatedAt": "2026-12-04T13:37:38.111Z",
+    "tenant": "69c408ff576900494461aa30",
+    "title": "Ný tækifæri til fjárfestingar og uppbyggingar",
+    "meta": {},
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "tags": [
+      "69c5287cd669c28a27596978"
+    ],
+    "slug": "ny-taekifaeri-til-fjarfestingar-og-uppbyggingar",
+    "collectionSlug": "news",
+    "parentField": {
+      "relationTo": "pages",
+      "value": "69c524a8d669c28a27596414"
+    },
+    "_status": "published",
+    "blocks": [
+      {
+        "blockType": "PageLinkListBlock",
+        "theme": "blue",
+        "contentPosition": "end",
+        "links": [
+          {
+            "link": {
+              "type": "reference",
+              "reference": {
+                "relationTo": "pages",
+                "value": "6af2fdc589ab3e6593637762"
+              },
+              "label": "Bær tækifæranna"
+            },
+            "id": "6b12c1e20385c20c2ec083a6"
+          }
+        ],
+        "id": "6b12c1d90385c20c2ec083a5"
+      }
+    ],
+    "breadcrumbs": [
+      {
+        "url": "/reykjanesbaer",
+        "label": "Reykjanesbær",
+        "urlId": "69d7d67013f146def980d257",
+        "id": "6b12c222854ec000019491a3"
+      },
+      {
+        "url": "/reykjanesbaer/frettir",
+        "label": "Fréttir og tilkynningar",
+        "urlId": "69c524a9d669c28a2759641f",
+        "id": "6b12c222854ec000019491a4"
+      },
+      {
+        "url": "/reykjanesbaer/frettir/ny-taekifaeri-til-fjarfestingar-og-uppbyggingar",
+        "label": "Ný tækifæri til fjárfestingar og uppbyggingar",
+        "urlId": "6b12c1606ac722c57d71306f",
+        "id": "6b12c222854ec000019491a5"
+      }
+    ],
+    "content": {
+      "root": {
+        "children": [
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Bæjarstjórn Reykjanesbæjar ákvað á fundi sínum þann 1. desember sl. að auglýsa fimm fasteignir til sölu og óska eftir tilboðum í tvo þróunarreiti í sveitarfélaginu.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Um er að ræða fjölbreyttar eignir og áhugaverða þróunarreiti sem bjóða upp á ný tækifæri til fjárfestingar, atvinnustarfsemi og uppbyggingar í ört vaxandi sveitarfélagi.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Fasteignir sem auglýstar eru til sölu:",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Grænásbraut 910",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "listitem",
+                "version": 1,
+                "value": 1
+              },
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Fitjabraut 1C",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "listitem",
+                "version": 1,
+                "value": 2
+              },
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Iðavellir 7B – búningsaðstaða",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "listitem",
+                "version": 1,
+                "value": 3
+              },
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Færanlegt skólahúsnæði neðan við Vatnaveröld",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "listitem",
+                "version": 1,
+                "value": 4
+              },
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Færanlegar kennslustofur við Akurskóla",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "listitem",
+                "version": 1,
+                "value": 5
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "list",
+            "version": 1,
+            "listType": "bullet",
+            "start": 1,
+            "tag": "ul"
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Þróunarreitir sem óskað er eftir tilboðum í:",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Flugvellir 14 og 18 (svæðið er nú nýtt sem æfingavöllur)",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "listitem",
+                "version": 1,
+                "value": 1
+              },
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Fischersreitur",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "listitem",
+                "version": 1,
+                "value": 2
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "list",
+            "version": 1,
+            "listType": "bullet",
+            "start": 1,
+            "tag": "ul"
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Með uppbyggingu þróunarreitanna skapast spennandi tækifæri til að móta bæjarmyndina til framtíðar og stuðla að áframhaldandi þróun sveitarfélagsins.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Áhugasamir fjárfestar, uppbyggingaraðilar og aðrir eru hvattir til að kynna sér þessi tækifæri á vef Reykjanesbæjar undir ",
+                "type": "text",
+                "version": 1
+              },
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "Bær tækifæranna",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "link",
+                "version": 3,
+                "fields": {
+                  "linkType": "custom",
+                  "newTab": false,
+                  "url": "https://www.reykjanesbaer.is/reykjanesbaer/baer-taekifaeranna"
+                }
+              },
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": ", þar sem finna má nánari upplýsingar um eignirnar og þróunarreitina, fyrirkomulag sölu og skil tilboða. Fyrirspurnir vegna þessara eigna skulu sendar á netfangið ",
+                "type": "text",
+                "version": 1
+              },
+              {
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "uthlutun@reykjanesbaer.is",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "format": "",
+                "indent": 0,
+                "type": "link",
+                "version": 3,
+                "fields": {
+                  "linkType": "custom",
+                  "newTab": false,
+                  "url": "mailto:uthlutun@reykjanesbaer.is"
+                }
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          }
+        ],
+        "direction": null,
+        "format": "",
+        "indent": 0,
+        "type": "root",
+        "version": 1
+      }
+    },
+    "description": {
+      "root": {
+        "type": "root",
+        "children": [
+          {
+            "type": "paragraph",
+            "version": 1,
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Reykjanesbær auglýsir fasteignir og þróunarreiti til sölu",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "textFormat": 0,
+            "textStyle": ""
+          }
+        ],
+        "direction": null,
+        "format": "",
+        "indent": 0,
+        "version": 1
+      }
+    },
+    "gallery": [],
+    "image": "6b117f2c6ac722c57d6f8fe2",
+    "publishedDate": "2026-12-04T13:31:00.000Z",
+    "url": "6b12c1606ac722c57d71306f",
+    "id": "6b12c0196ac722c57d712d29"
   }
 ]

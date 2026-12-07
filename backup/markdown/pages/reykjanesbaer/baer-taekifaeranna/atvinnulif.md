@@ -4,8 +4,10 @@ title: "Atvinnulíf"
 url: "https://www.reykjanesbaer.is/reykjanesbaer/baer-taekifaeranna/atvinnulif"
 template: "text"
 status: "published"
-noindex: true
-updatedAt: "2026-11-10T11:30:20.188Z"
+noindex: false
+metaTitle: "Atvinnulíf í Reykjanesbæ"
+metaDescription: "Alþjóðaflugvöllur, stórskipahöfn í Helguvík, gott lóðaframboð og hóflegar álögur. Kynntu þér tækifæri til atvinnuuppbyggingar í Reykjanesbæ."
+updatedAt: "2026-12-07T16:09:51.098Z"
 ---
 
 # Atvinnulíf

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/ithrottir-og-tomstundir-1/tomstundast
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-07-07T12:15:44.755Z"
+metaTitle: "Frístundir í Reykjanesbæ | frístundir.is"
+metaDescription: "Á frístundir.is finnur þú allt frístundastarf í Reykjanesbæ og getur síað framboðið eftir aldri og staðsetningu til að finna það sem hentar."
+updatedAt: "2026-12-04T12:31:19.050Z"
 ---
 
 # Frístundir í Reykjanesbæ

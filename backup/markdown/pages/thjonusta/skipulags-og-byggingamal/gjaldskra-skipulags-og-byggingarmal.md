@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/gjaldskra-
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-07-02T14:10:28.454Z"
+metaTitle: "Gjaldskrá skipulags- og byggingarmála"
+metaDescription: "Gjaldskrá Reykjanesbæjar vegna skipulags- og byggingarmála: gjöld fyrir málsmeðferð, byggingarleyfi, úttektir, eftirlit og aðra þjónustu."
+updatedAt: "2026-12-04T12:41:05.856Z"
 ---
 
 # Gjaldskrá skipulags- og byggingarmála
@@ -28,6 +30,6 @@ Gjaldskrá getur meðal annars tekið til:
 
 ### Hvar finn ég gjaldskrána?
 
-Gildandi gjaldskrá skipulags- og byggingarmála er [aðgengileg hér](/reykjanesbaer/fjarmal/gjaldskra-2026)
+Gildandi gjaldskrá skipulags- og byggingarmála er [aðgengileg hér](https://www.reykjanesbaer.is/reykjanesbaer/fjarmal/gjaldskra-2026)
 
 Gjaldskrá tekur breytingum samkvæmt ákvörðun bæjarstjórnar og gildir sú útgáfa sem í gildi er hverju sinn

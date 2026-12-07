@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/felagsthjonusta/
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-19T09:38:33.503Z"
+metaTitle: "Fjárhagsaðstoð | Sækja um"
+metaDescription: "Fjárhagsaðstoð Reykjanesbæjar tryggir lágmarksframfærslu fyrir þá sem hafa ekki tekjur eða önnur úrræði. Kynntu þér réttindi og sæktu um."
+updatedAt: "2026-12-04T12:43:40.690Z"
 ---
 
 # Fjárhagsaðstoð

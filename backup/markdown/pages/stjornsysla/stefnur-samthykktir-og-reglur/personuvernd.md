@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/stefnur-samthykktir-og-reglur/per
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-02T11:47:27.558Z"
+metaTitle: "Persónuvernd | Persónuverndarstefna"
+metaDescription: "Persónuverndarstefna Reykjanesbæjar og upplýsingar um meðferð persónuupplýsinga, réttindi þín og hvernig þú hefur samband við persónuverndarfulltrúa."
+updatedAt: "2026-12-04T12:39:23.532Z"
 ---
 
 # Persónuvernd

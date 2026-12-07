@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-birtingu-gagna-med-fundargerdum-a-v
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-27T10:03:41.306Z"
+metaTitle: "Reglur um birtingu gagna með fundargerðum"
+metaDescription: "Reglur Reykjanesbæjar um hvaða gögn eru birt með fundargerðum á vefnum og hvaða gögn eru undanþegin birtingu samkvæmt upplýsingalögum."
+updatedAt: "2026-12-04T12:35:24.836Z"
 ---
 
 # Reglur um birtingu gagna með fundargerðum á vef Reykjanesbæjar

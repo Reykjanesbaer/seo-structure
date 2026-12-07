@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-fjarhagsadstod-og-serstakan-husnaed
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T12:36:29.463Z"
+metaTitle: "Fjárhagsaðstoð og húsnæðisstuðningur"
+metaDescription: "Reglur Reykjanesbæjar um fjárhagsaðstoð og sérstakan húsnæðisstuðning sem styðja einstaklinga og fjölskyldur til fjárhagslegs og félagslegs öryggis."
+updatedAt: "2026-12-04T12:35:27.697Z"
 ---
 
 # Reglur um fjárhagsaðstoð og sérstakan húsnæðisstuðning

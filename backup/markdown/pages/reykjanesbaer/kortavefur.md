@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/kortavefur"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-04-17T13:06:47.594Z"
+metaTitle: "Kortavefur | Landupplýsingar"
+metaDescription: "Á kortavef Reykjanesbæjar getur þú skoðað landupplýsingar, teikningar af mannvirkjum og sótt um graftrarleyfi með því að merkja staðinn á kortið."
+updatedAt: "2026-12-04T12:36:32.068Z"
 ---
 
 # Kortavefur

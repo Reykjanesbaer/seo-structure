@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fundargerdir-og-stjornskipulag/ne
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-05T15:39:19.441Z"
+metaTitle: "Leikskólaráð | Fulltrúar og erindi"
+metaDescription: "Leikskólaráð Reykjanesbæjar fer með málefni leikskóla og dagforeldra samkvæmt leikskólalögum. Sjáðu fulltrúa ráðsins og sendu erindi til leikskólaráðs."
+updatedAt: "2026-12-04T12:39:01.088Z"
 ---
 
 # Leikskólaráð

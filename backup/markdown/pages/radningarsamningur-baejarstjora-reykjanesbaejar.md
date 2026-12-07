@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/radningarsamningur-baejarstjora-reykjanesbaej
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-09-23T10:49:12.406Z"
+metaTitle: "Ráðningarsamningur bæjarstjóra"
+metaDescription: "Ráðningarsamningur bæjarstjóra Reykjanesbæjar fyrir kjörtímabilið 2026–2030 með ákvæðum um laun, starfskjör og verksvið bæjarstjóra."
+updatedAt: "2026-12-04T12:35:06.953Z"
 ---
 
 # Ráðningarsamningur bæjarstjóra Reykjanesbæjar

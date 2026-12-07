@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/menningarmal/menningarfelog"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-28T14:28:15.856Z"
+metaTitle: "Menningarfélög í Reykjanesbæ"
+metaDescription: "Yfirlit yfir menningarfélög í Reykjanesbæ sem standa fyrir viðburðum, sýningum og námskeiðum og auðga mannlíf bæjarins með fjölbreyttu starfi."
+updatedAt: "2026-12-04T12:32:34.397Z"
 ---
 
 # Menningarfélög

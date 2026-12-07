@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/velferd-og-menntun/born-0-6-ara/dagforeldrar"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-28T13:34:08.051Z"
+metaTitle: "Dagforeldrar | Dagvist yngstu barna"
+metaDescription: "Dagforeldrar í Reykjanesbæ bjóða heimilislega og örugga dagvist fyrir yngri börn. Leikskólafulltrúi hefur umsjón og eftirlit með dagforeldrum."
+updatedAt: "2026-12-04T12:43:54.538Z"
 ---
 
 # Dagforeldrar í Reykjanesbæ

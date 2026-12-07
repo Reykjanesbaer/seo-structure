@@ -5,9 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/lei
 template: "text"
 status: "published"
 noindex: false
-metaTitle: "Leikskólinn Drekadalur"
-metaDescription: "Leikskólinn Drekadalur er nýlegur sex deilda leikskóli hjá Reykjanesbæ sem opnaði í ágúst 2024. Nafnið á leikskólanum okkar Drekadalur er til þess fallið að ýta undir ímyndunarafl og sköpunargleði barnanna og hjálpa starfsfólki."
-updatedAt: "2026-11-18T15:55:37.961Z"
+metaTitle: "Leikskólinn Asparlaut | Heilsuleikskóli"
+metaDescription: "Heilsuleikskólinn Asparlaut í Keflavík, áður Garðasel, er sex deilda leikskóli fyrir 120 börn með sveigjanlegan vistunartíma. Kynntu þér starfið."
+updatedAt: "2026-12-04T12:18:41.505Z"
 ---
 
 # Leikskólinn Asparlaut

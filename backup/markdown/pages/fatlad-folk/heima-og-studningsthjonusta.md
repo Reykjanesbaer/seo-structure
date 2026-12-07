@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/fatlad-folk/heima-og-studningsthjonusta"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-05T14:29:06.795Z"
+metaTitle: "Heima- og stuðningsþjónusta | Fatlað fólk"
+metaDescription: "Heima- og stuðningsþjónusta Reykjanesbæjar fyrir fólk sem býr heima og þarf aðstoð í daglegu lífi vegna fötlunar, veikinda eða skertrar getu."
+updatedAt: "2026-12-04T12:30:48.306Z"
 ---
 
 # Heima- og stuðningsþjónusta

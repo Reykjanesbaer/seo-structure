@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-skil-a-lodum"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T12:42:43.223Z"
+metaTitle: "Reglur um skil á lóðum"
+metaDescription: "Reglur Reykjanesbæjar um skil á lóðum: endurgreiðsla gatnagerðargjalda og staðfestingargjalda og hvaða gjöld eru ekki endurgreidd."
+updatedAt: "2026-12-04T12:36:15.116Z"
 ---
 
 # Reglur um skil á lóðum

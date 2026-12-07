@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/ithrottir-og-tomstundir-1/tomstundast
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-06-02T14:43:46.353Z"
+metaTitle: "Listasmiðja Reykjaness"
+metaDescription: "Listasmiðja Reykjaness er skapandi sumarstarf fyrir ungmenni sem hófst árið 2021 sem samstarfsverkefni Fjörheima og Vinnuskóla Reykjanesbæjar."
+updatedAt: "2026-12-04T12:32:23.621Z"
 ---
 
 # Listasmiðja Reykjaness

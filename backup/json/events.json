@@ -9377,24 +9377,14 @@
   },
   {
     "createdAt": "2026-10-20T14:34:56.985Z",
-    "updatedAt": "2026-10-20T14:36:36.952Z",
+    "updatedAt": "2026-12-04T13:08:22.032Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Valdimar - Áramótatónleikar",
     "description": {
       "root": {
         "children": [
           {
-            "children": [
-              {
-                "detail": 0,
-                "format": 0,
-                "mode": "normal",
-                "style": "",
-                "text": "Hin frábæra hljómsveit Valdimar heldur áramótatónleika í Stapa í Hljómahöll",
-                "type": "text",
-                "version": 1
-              }
-            ],
+            "children": [],
             "direction": null,
             "format": "",
             "indent": 0,
@@ -9458,7 +9448,7 @@
       }
     ],
     "meta": {},
-    "updatedBy": "69df93faf0eee8e848fba213",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
     "contactInfo": {},
     "majorEvent": false,
     "slug": "valdimar-aramotatonleikar",
@@ -9467,19 +9457,19 @@
         "url": "/mannlif",
         "label": "Mannlíf",
         "urlId": "69d7d66713f146def980d211",
-        "id": "6ad77c74b463d00001791679"
+        "id": "6b12bb45854ec0000194918e"
       },
       {
         "url": "/mannlif/vidburdir",
         "label": "Viðburðir",
         "urlId": "69c524d2d669c28a275964a1",
-        "id": "6ad77c74b463d0000179167a"
+        "id": "6b12bb45854ec0000194918f"
       },
       {
         "url": "/mannlif/vidburdir/valdimar-aramotatonleikar",
         "label": "Valdimar - Áramótatónleikar",
         "urlId": "6ad77c11246632b418be4e44",
-        "id": "6ad77c74b463d0000179167b"
+        "id": "6b12bb46854ec00001949190"
       }
     ],
     "collectionSlug": "events",
@@ -11177,7 +11167,7 @@
   },
   {
     "createdAt": "2026-11-09T13:54:32.143Z",
-    "updatedAt": "2026-12-01T14:56:10.828Z",
+    "updatedAt": "2026-12-04T13:14:51.947Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Aðventugarðurinn",
     "description": {
@@ -11383,7 +11373,7 @@
       }
     ],
     "meta": {},
-    "updatedBy": "69d7c79d5054e8dd13554f6f",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
     "contactInfo": {},
     "majorEvent": true,
     "slug": "adventugardurinn",
@@ -11392,19 +11382,19 @@
         "url": "/mannlif",
         "label": "Mannlíf",
         "urlId": "69d7d66713f146def980d211",
-        "id": "6b0ee00acca8660001834605"
+        "id": "6b12bccb854ec00001949197"
       },
       {
         "url": "/mannlif/vidburdir",
         "label": "Viðburðir",
         "urlId": "69c524d2d669c28a275964a1",
-        "id": "6b0ee00acca8660001834606"
+        "id": "6b12bccb854ec00001949198"
       },
       {
         "url": "/mannlif/vidburdir/adventugardurinn",
         "label": "Aðventugarðurinn",
         "urlId": "6af1d09889ab3e6593627c47",
-        "id": "6b0ee00acca8660001834607"
+        "id": "6b12bccb854ec00001949199"
       }
     ],
     "collectionSlug": "events",
@@ -11728,10 +11718,74 @@
   },
   {
     "createdAt": "2026-11-27T13:59:44.869Z",
-    "updatedAt": "2026-11-27T14:01:30.420Z",
+    "updatedAt": "2026-12-04T13:07:52.067Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Lesið fyrir hund",
     "description": {
+      "root": {
+        "children": [
+          {
+            "children": [],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          }
+        ],
+        "direction": null,
+        "format": "",
+        "indent": 0,
+        "type": "root",
+        "version": 1
+      }
+    },
+    "image": "6b098ccbb6111ac7c9dcc407",
+    "gallery": [],
+    "link": {
+      "type": "reference"
+    },
+    "blocks": null,
+    "meta": {},
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "contactInfo": {},
+    "majorEvent": false,
+    "slug": "lesid-fyrir-hund",
+    "breadcrumbs": [
+      {
+        "url": "/mannlif",
+        "label": "Mannlíf",
+        "urlId": "69d7d66713f146def980d211",
+        "id": "6b12bb28854ec0000194918b"
+      },
+      {
+        "url": "/mannlif/vidburdir",
+        "label": "Viðburðir",
+        "urlId": "69c524d2d669c28a275964a1",
+        "id": "6b12bb28854ec0000194918c"
+      },
+      {
+        "url": "/mannlif/vidburdir/lesid-fyrir-hund",
+        "label": "Lesið fyrir hund",
+        "urlId": "6b098cd1b6111ac7c9dcc43c",
+        "id": "6b12bb28854ec0000194918d"
+      }
+    ],
+    "collectionSlug": "events",
+    "parentField": {
+      "relationTo": "pages",
+      "value": "69c524d1d669c28a27596496"
+    },
+    "_status": "published",
+    "eventTags": [
+      "69d65c69c3b37993a59e347d",
+      "6ab2847852217ef0a97f6c28"
+    ],
+    "location": "69d6663ec3b37993a59e397c",
+    "url": "6b098cd1b6111ac7c9dcc43c",
+    "content": {
       "root": {
         "children": [
           {
@@ -11854,49 +11908,6 @@
         "version": 1
       }
     },
-    "image": "6b098ccbb6111ac7c9dcc407",
-    "gallery": [],
-    "link": {
-      "type": "reference"
-    },
-    "blocks": null,
-    "meta": {},
-    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
-    "contactInfo": {},
-    "majorEvent": false,
-    "slug": "lesid-fyrir-hund",
-    "breadcrumbs": [
-      {
-        "url": "/mannlif",
-        "label": "Mannlíf",
-        "urlId": "69d7d66713f146def980d211",
-        "id": "6b098d3acca866000183432a"
-      },
-      {
-        "url": "/mannlif/vidburdir",
-        "label": "Viðburðir",
-        "urlId": "69c524d2d669c28a275964a1",
-        "id": "6b098d3acca866000183432b"
-      },
-      {
-        "url": "/mannlif/vidburdir/lesid-fyrir-hund",
-        "label": "Lesið fyrir hund",
-        "urlId": "6b098cd1b6111ac7c9dcc43c",
-        "id": "6b098d3acca866000183432c"
-      }
-    ],
-    "collectionSlug": "events",
-    "parentField": {
-      "relationTo": "pages",
-      "value": "69c524d1d669c28a27596496"
-    },
-    "_status": "published",
-    "eventTags": [
-      "69d65c69c3b37993a59e347d",
-      "6ab2847852217ef0a97f6c28"
-    ],
-    "location": "69d6663ec3b37993a59e397c",
-    "url": "6b098cd1b6111ac7c9dcc43c",
     "repetitions": {
       "docs": [
         "6b098cf3b6111ac7c9dcc50b"
@@ -12920,6 +12931,600 @@
       "hasNextPage": false
     },
     "id": "6b0ede8cb6111ac7c9e05288",
+    "defaultSubEvents": []
+  },
+  {
+    "createdAt": "2026-12-04T12:52:54.333Z",
+    "updatedAt": "2026-12-04T13:06:39.000Z",
+    "tenant": "69c408ff576900494461aa30",
+    "title": "Jólalestrarbingó",
+    "description": {
+      "root": {
+        "children": [
+          {
+            "children": [],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          }
+        ],
+        "direction": null,
+        "format": "",
+        "indent": 0,
+        "type": "root",
+        "version": 1
+      }
+    },
+    "image": "6b12b7a06ac722c57d710cfb",
+    "gallery": [],
+    "content": {
+      "root": {
+        "children": [
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Lestu í 15 mínútur á dag undir alls konar skemmtilegum kringumstæðum. Til dæmis við jólatré, hvíslandi, fyrir dýr, í náttfötum, um Grýlu o.s.frv.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Komdu á bókasafnið og sæktu þitt bingóspjald. Þegar þú hefur klárað allt bingóið skaltu skila því til Bókasafns Reykjanesbæjar. Heppnir þátttakendur verða dregnir út 15. janúar og fá smá glaðning.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Gleðilegan jólalestur!",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          }
+        ],
+        "direction": null,
+        "format": "",
+        "indent": 0,
+        "type": "root",
+        "version": 1
+      }
+    },
+    "link": {
+      "type": "reference"
+    },
+    "blocks": null,
+    "meta": {},
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "contactInfo": {},
+    "majorEvent": false,
+    "slug": "jolalestrarbingo",
+    "breadcrumbs": [
+      {
+        "url": "/mannlif",
+        "label": "Mannlíf",
+        "urlId": "69d7d66713f146def980d211",
+        "id": "6b12bade854ec00001949185"
+      },
+      {
+        "url": "/mannlif/vidburdir",
+        "label": "Viðburðir",
+        "urlId": "69c524d2d669c28a275964a1",
+        "id": "6b12bade854ec00001949186"
+      },
+      {
+        "url": "/mannlif/vidburdir/jolalestrarbingo",
+        "label": "Jólalestrarbingó",
+        "urlId": "6b12b7a66ac722c57d710d1d",
+        "id": "6b12bade854ec00001949187"
+      }
+    ],
+    "collectionSlug": "events",
+    "parentField": {
+      "relationTo": "pages",
+      "value": "69c524d1d669c28a27596496"
+    },
+    "_status": "published",
+    "eventTags": [
+      "6ab2847852217ef0a97f6c28",
+      "69d65c69c3b37993a59e347d"
+    ],
+    "url": "6b12b7a66ac722c57d710d1d",
+    "repetitions": {
+      "docs": [
+        "6b12b89b6ac722c57d711262",
+        "6b12b8936ac722c57d711231",
+        "6b12b88b6ac722c57d7111fb",
+        "6b12b8836ac722c57d7111ca",
+        "6b12b87b6ac722c57d7111a2",
+        "6b12b8726ac722c57d711176",
+        "6b12b86b6ac722c57d711144",
+        "6b12b8636ac722c57d7110d7",
+        "6b12b85d6ac722c57d7110ac",
+        "6b12b8556ac722c57d71107b"
+      ],
+      "hasNextPage": true
+    },
+    "subEvents": {
+      "docs": [],
+      "hasNextPage": false
+    },
+    "id": "6b12b7a66ac722c57d710d0f",
+    "defaultSubEvents": []
+  },
+  {
+    "createdAt": "2026-12-04T12:59:08.157Z",
+    "updatedAt": "2026-12-04T13:06:28.338Z",
+    "tenant": "69c408ff576900494461aa30",
+    "title": "Jólaland Ellerts",
+    "description": {
+      "root": {
+        "children": [
+          {
+            "children": [],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          }
+        ],
+        "direction": null,
+        "format": "",
+        "indent": 0,
+        "type": "root",
+        "version": 1
+      }
+    },
+    "gallery": [],
+    "content": {
+      "root": {
+        "children": [
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Velkomin í Stubbaþorp!",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Í ár fá gestir Bókasafns Reykjanesbæjar tækifæri til að upplifa Stubbaþorp, gagnvirkt jólaland í Félagsbíói í Aðalsafni.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "ATH – Skráning nauðsynleg! – hlekkur neðst.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Í ár fá gestir Bókasafns Reykjanesbæjar tækifæri til að upplifa Stubbaþorp, gagnvirkt jólaland í Félagsbíói í Aðalsafni.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Jólalandið er verk Ellerts Grétarssonar, starfsmanns Bókasafns Reykjanesbæjar, en hann hefur unnið að gerð þorpsins í meira en tíu ár. Við gerð Stubbaþorps nýtti hann meðal annars efnivið úr náttúrunni ásamt jólanissum sem hann hefur safnað í gegnum tíðina, en allt þorpið er smíðað og málað af honum sjálfum. Þá lagðist Ellert yfir grunnatriði í rafeindatækni til að gefa þorpinu líf með hreyfieffektum og fallegri jólalýsingu.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Í Stubbaþorpi býr fjöldi persóna sem allar eiga sína sögu. Elli tekur sjálfur á móti gestum, leiðir þá um jólalandið og segir þeim sögurnar á bak við þorpsbúa.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Jólalandið opnar dyr sínar á laugardaginn 5. desember kl 12, 13 og 14.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Hlekkur fyrir skráningu:",
+                "type": "text",
+                "version": 1
+              },
+              {
+                "type": "linebreak",
+                "version": 1
+              },
+              {
+                "type": "autolink",
+                "children": [
+                  {
+                    "detail": 0,
+                    "format": 0,
+                    "mode": "normal",
+                    "style": "",
+                    "text": "https://jolaland.homer.is/",
+                    "type": "text",
+                    "version": 1
+                  }
+                ],
+                "direction": null,
+                "fields": {
+                  "linkType": "custom",
+                  "url": "https://jolaland.homer.is/"
+                },
+                "format": "",
+                "indent": 0,
+                "version": 2
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          }
+        ],
+        "direction": null,
+        "format": "",
+        "indent": 0,
+        "type": "root",
+        "version": 1
+      }
+    },
+    "location": "69d6663ec3b37993a59e397c",
+    "link": {
+      "type": "reference"
+    },
+    "blocks": null,
+    "meta": {},
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "eventTags": [
+      "69d65c69c3b37993a59e347d",
+      "6ab2847852217ef0a97f6c28"
+    ],
+    "contactInfo": {},
+    "majorEvent": false,
+    "slug": "jolaland-ellerts",
+    "breadcrumbs": [
+      {
+        "url": "/mannlif",
+        "label": "Mannlíf",
+        "urlId": "69d7d66713f146def980d211",
+        "id": "6b12bad4854ec00001949182"
+      },
+      {
+        "url": "/mannlif/vidburdir",
+        "label": "Viðburðir",
+        "urlId": "69c524d2d669c28a275964a1",
+        "id": "6b12bad4854ec00001949183"
+      },
+      {
+        "url": "/mannlif/vidburdir/jolaland-ellerts",
+        "label": "Jólaland Ellerts",
+        "urlId": "6b12b91c6ac722c57d7115de",
+        "id": "6b12bad4854ec00001949184"
+      }
+    ],
+    "collectionSlug": "events",
+    "parentField": {
+      "relationTo": "pages",
+      "value": "69c524d1d669c28a27596496"
+    },
+    "_status": "published",
+    "url": "6b12b91c6ac722c57d7115de",
+    "image": "6b12b99b6ac722c57d7117e4",
+    "repetitions": {
+      "docs": [
+        "6b12b93c6ac722c57d7116d0"
+      ],
+      "hasNextPage": false
+    },
+    "subEvents": {
+      "docs": [],
+      "hasNextPage": false
+    },
+    "id": "6b12b91c6ac722c57d7115c7",
+    "defaultSubEvents": []
+  },
+  {
+    "createdAt": "2026-12-04T13:02:56.139Z",
+    "updatedAt": "2026-12-04T13:06:15.769Z",
+    "tenant": "69c408ff576900494461aa30",
+    "title": "Aðventa lesin í Stapasafni",
+    "description": {
+      "root": {
+        "children": [
+          {
+            "children": [],
+            "direction": null,
+            "format": "",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          }
+        ],
+        "direction": null,
+        "format": "",
+        "indent": 0,
+        "type": "root",
+        "version": 1
+      }
+    },
+    "gallery": [],
+    "content": {
+      "root": {
+        "children": [
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Gunnar Björn Gunnarsson les Aðventu, hina rómuðu sögu langafa síns, Gunnars Gunnarssonar, í heild sinni í Stapasafni á sunnudaginn.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Lesturinn hefst kl. 13 og tekur ríflega tvær klukkustundir. Verið velkomin á notalega stund á aðventunni.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          },
+          {
+            "children": [
+              {
+                "detail": 0,
+                "format": 0,
+                "mode": "normal",
+                "style": "",
+                "text": "Gunnar Gunnarsson skrifaði nóvelluna Aðventu árið 1936 og kom hún út í fyrsta sinn það ár í Þýskalandi. Síðan þá hefur sagan um Benedikt, Eitil og Leó verið lesin víða um heim af milljónum manna, ekki síst í desember. Aðventa er það verk Gunnars sem þýtt hefur verið á flest tungumál og selst í stærstum upplögum.",
+                "type": "text",
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "format": "start",
+            "indent": 0,
+            "type": "paragraph",
+            "version": 1,
+            "textFormat": 0,
+            "textStyle": ""
+          }
+        ],
+        "direction": null,
+        "format": "",
+        "indent": 0,
+        "type": "root",
+        "version": 1
+      }
+    },
+    "location": "6abcea7c8c56ad60caa795d5",
+    "link": {
+      "type": "reference"
+    },
+    "blocks": null,
+    "meta": {},
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "eventTags": [
+      "6ab14693daeb6a929341b20b",
+      "6ab1349c56ccc54413b3eb50",
+      "6ab1457adaeb6a929341af89"
+    ],
+    "contactInfo": {},
+    "majorEvent": false,
+    "slug": "adventa-lesin-i-stapasafni",
+    "breadcrumbs": [
+      {
+        "url": "/mannlif",
+        "label": "Mannlíf",
+        "urlId": "69d7d66713f146def980d211",
+        "id": "6b12bac7854ec0000194917f"
+      },
+      {
+        "url": "/mannlif/vidburdir",
+        "label": "Viðburðir",
+        "urlId": "69c524d2d669c28a275964a1",
+        "id": "6b12bac7854ec00001949180"
+      },
+      {
+        "url": "/mannlif/vidburdir/adventa-lesin-i-stapasafni",
+        "label": "Aðventa lesin í Stapasafni",
+        "urlId": "6b12ba006ac722c57d711924",
+        "id": "6b12bac7854ec00001949181"
+      }
+    ],
+    "collectionSlug": "events",
+    "parentField": {
+      "relationTo": "pages",
+      "value": "69c524d1d669c28a27596496"
+    },
+    "_status": "published",
+    "url": "6b12ba006ac722c57d711924",
+    "image": "6b12ba6c6ac722c57d711ba1",
+    "repetitions": {
+      "docs": [
+        "6b12ba186ac722c57d7119eb"
+      ],
+      "hasNextPage": false
+    },
+    "subEvents": {
+      "docs": [],
+      "hasNextPage": false
+    },
+    "id": "6b12ba006ac722c57d711914",
     "defaultSubEvents": []
   }
 ]

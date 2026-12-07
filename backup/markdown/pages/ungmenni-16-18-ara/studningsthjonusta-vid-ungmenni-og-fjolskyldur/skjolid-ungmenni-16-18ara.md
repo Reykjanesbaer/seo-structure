@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/ungmenni-16-18-ara/studningsthjonusta-vid-ung
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-05-12T08:23:51.345Z"
+metaTitle: "Skjólið | Frístund fyrir ungmenni"
+metaDescription: "Skjólið er frístund eftir skóla fyrir ungmenni í framhaldsskóla og börn í 5.–10. bekk með langvarandi stuðningsþarfir, með áherslu á félagsfærni."
+updatedAt: "2026-12-04T12:43:52.460Z"
 ---
 
 # Skjólið

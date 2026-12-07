@@ -5,9 +5,9 @@ url: "https://www.reykjanesbaer.is/forvarnir-i-reykjanesbae"
 template: "text"
 status: "published"
 noindex: false
-metaTitle: "Forvarnir í Reykjanesbæ"
-metaDescription: "Forvarnir eru mikilvægur hluti af því að byggja upp sterkt samfélag þar sem börn, ungmenni og fjölskyldur fá tækifæri til að blómstra."
-updatedAt: "2026-04-17T10:22:39.688Z"
+metaTitle: "Forvarnir | Börn, ungmenni og fjölskyldur"
+metaDescription: "Reykjanesbær vinnur að forvörnum með íbúum og samstarfsaðilum til að efla heilbrigði, öryggi og vellíðan barna, ungmenna og fjölskyldna."
+updatedAt: "2026-12-04T12:19:17.992Z"
 ---
 
 # Forvarnir í Reykjanesbæ

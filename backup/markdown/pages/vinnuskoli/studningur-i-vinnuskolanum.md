@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/vinnuskoli/studningur-i-vinnuskolanum"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-04-20T14:05:57.893Z"
+metaTitle: "Stuðningur í Vinnuskólanum"
+metaDescription: "Forsjáraðilar barna með stuðningsþarfir láta vita við umsókn í Vinnuskóla Reykjanesbæjar, á umsóknarvefnum eða með tölvupósti, svo stuðningur sé tryggður."
+updatedAt: "2026-12-04T12:44:06.206Z"
 ---
 
 # Stuðningur í Vinnuskólanum

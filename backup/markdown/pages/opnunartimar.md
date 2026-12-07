@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/opnunartimar"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-11-20T09:14:18.901Z"
+metaTitle: "Opnunartímar | Þjónustuver og sundlaugar"
+metaDescription: "Opnunartímar Þjónustuvers Reykjanesbæjar, sundlauga, safna og annarra stofnana bæjarins á einum stað. Þjónustuverið er opið virka daga kl. 9–15."
+updatedAt: "2026-12-04T12:35:05.534Z"
 ---
 
 # Opnunartímar

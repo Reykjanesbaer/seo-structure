@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/stjornsyslan"
 template: "landing"
 status: "published"
 noindex: false
-updatedAt: "2026-06-11T14:38:20.115Z"
+metaTitle: "Stjórnsýslumál | Stjórnsýsla bæjarins"
+metaDescription: "Yfirlit yfir stjórnsýslu Reykjanesbæjar: fundargerðir, stefnur og reglur, umsóknir og eyðublöð, skjalamóttaka, gagnatorg og þátttaka íbúa."
+updatedAt: "2026-12-04T12:40:46.896Z"
 ---
 
 # Stjórnsýslumál

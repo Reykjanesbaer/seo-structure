@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/fatlad-folk/virkni/haefingarstodin"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-07-08T15:00:38.242Z"
+metaTitle: "Hæfingarstöðin | Dagþjónusta"
+metaDescription: "Hæfingarstöðin er dagþjónusta fyrir fatlað fólk á Suðurnesjum þar sem þátttakendur efla hæfni sína til starfa og auka þátttöku í daglegu lífi."
+updatedAt: "2026-12-04T12:30:59.514Z"
 ---
 
 # Hæfingarstöðin

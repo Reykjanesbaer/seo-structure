@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/menningarmal/menningarstyrkir"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-06-26T14:05:22.428Z"
+metaTitle: "Menningarstyrkir | Menningarsjóður"
+metaDescription: "Reykjanesbær veitir árlega styrki úr Menningarsjóði til menningarverkefna og listsköpunar. Kynntu þér hverjir geta sótt um og hvernig."
+updatedAt: "2026-12-04T12:32:36.107Z"
 ---
 
 # Menningarstyrkir

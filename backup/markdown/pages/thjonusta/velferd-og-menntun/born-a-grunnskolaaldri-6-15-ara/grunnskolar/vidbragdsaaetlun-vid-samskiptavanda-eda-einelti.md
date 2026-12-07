@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskol
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-12T10:14:22.227Z"
+metaTitle: "Viðbragðsáætlun gegn einelti"
+metaDescription: "Samræmt verklag grunnskóla Reykjanesbæjar þegar grunur vaknar um samskiptavanda eða einelti. Í hverjum skóla starfar samskipta- og eineltisteymi."
+updatedAt: "2026-12-04T12:43:09.211Z"
 ---
 
 # Viðbragðsáætlun við samskiptavanda eða einelti
@@ -18,7 +20,7 @@ Grunnskólar Reykjanesbæjar starfa eftir samræmdu verklagi þegar tilkynning u
 
 Hér geta foreldar nálgast gagnlegar upplýsingar um einkenni samskiptavanda og eineltis og hvað þeir geta gert. Frekari upplýsingar er að finna á heimasíðu skólanna, svo sem tilkynningareyðublað og skipan teymanna.
 
-- [Hvað geta forráðamenn gert?](/samskiptavandi-eda-einelti-hvad-geta-forradamenn-gert)
+- [Hvað geta forráðamenn gert?](https://www.reykjanesbaer.is/samskiptavandi-eda-einelti-hvad-geta-forradamenn-gert)
 
 Hér fyrir neðan má sjá myndræna framsetningu á viðbragðsáætluninni.
 

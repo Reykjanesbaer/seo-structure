@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/umhverfi-og-samgongur/almenningssam
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-02T12:00:22.737Z"
+metaTitle: "Almenningssamgöngur | Strætó"
+metaDescription: "Innanbæjarstrætó í Reykjanesbæ: leiðir, tímatöflur og þjónustuaðili. Kerfið þjónar öllum, líka börnum og ungmennum á leið í íþróttir og tómstundir."
+updatedAt: "2026-12-04T12:41:15.983Z"
 ---
 
 # Almenningssamgöngur

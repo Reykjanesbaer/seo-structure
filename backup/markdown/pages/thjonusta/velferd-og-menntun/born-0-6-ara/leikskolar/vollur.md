@@ -5,10 +5,10 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/lei
 template: "text"
 status: "published"
 noindex: false
-metaTitle: "Leikskólinn Völlur | Fjölbreytt nám og leikur í Reykjanesbæ"
-metaDescription: "Leikskólinn Völlur er fjölmenningarlegur leikskóli í Reykjanesbæ fyrir börn á aldrinum 1–6 ára. Kynntu þér starf og áherslur."
+metaTitle: "Leikskólinn Völlur | Leikskóli á Ásbrú"
+metaDescription: "Leikskólinn Völlur á Ásbrú er fjölmenningarlegur leikskóli fyrir börn á aldrinum 1–6 ára sem starfar eftir Heillasporum. Opið kl. 7:45–16:15."
 metaImage: "https://reykjanesbaer.payload.is/api/media/file/vollur.png"
-updatedAt: "2026-11-06T13:30:56.513Z"
+updatedAt: "2026-12-04T12:18:19.809Z"
 ---
 
 # Leikskólinn Völlur

@@ -5,9 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fjarmal/arsreikningar"
 template: "overview"
 status: "published"
 noindex: false
-metaTitle: "Ársreikningar"
+metaTitle: "Ársreikningar | Rekstur og fjárhagsstaða"
 metaDescription: "Hér má finna ársreikninga Reykjanesbæjar. Ársreikningarnir veita yfirlit yfir rekstur og fjárhagsstöðu sveitarfélagsins og eru staðfestir af bæjarstjórn."
-updatedAt: "2026-07-02T13:13:15.099Z"
+updatedAt: "2026-12-04T12:19:40.457Z"
 ---
 
 # Ársreikningar

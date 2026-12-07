@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/fjarfesta-i-reykjanesbae"
 template: "landing"
 status: "published"
 noindex: false
-updatedAt: "2026-06-29T16:03:40.618Z"
+metaTitle: "Fjárfesta í Reykjanesbæ | Lausar lóðir"
+metaDescription: "Byggðu upp í Reykjanesbæ. Hér finnur þú lausar atvinnulóðir og byggingalóðir og upplýsingar um ferlið frá umsókn til framkvæmda."
+updatedAt: "2026-12-04T12:31:00.847Z"
 ---
 
 # Fjárfesta í Reykjanesbæ

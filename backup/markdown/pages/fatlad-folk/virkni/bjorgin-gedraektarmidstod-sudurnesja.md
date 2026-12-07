@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/fatlad-folk/virkni/bjorgin-gedraektarmidstod-
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-05T12:38:18.515Z"
+metaTitle: "Björgin | Geðræktarmiðstöð Suðurnesja"
+metaDescription: "Björgin er endurhæfing og athvarf fyrir fólk með geðheilsuvanda á Suðurnesjum. Öll eru velkomin og ekki þarf tilvísun til að sækja þjónustuna."
+updatedAt: "2026-12-04T12:30:57.067Z"
 ---
 
 # Björgin – geðræktarmiðstöð Suðurnesja

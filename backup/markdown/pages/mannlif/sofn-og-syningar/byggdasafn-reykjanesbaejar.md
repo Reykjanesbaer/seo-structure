@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/sofn-og-syningar/byggdasafn-reykjanes
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-29T09:38:18.227Z"
+metaTitle: "Byggðasafn Reykjanesbæjar"
+metaDescription: "Byggðasafn Reykjanesbæjar varðveitir og miðlar sögu og menningararfi svæðisins með munum, ljósmyndum og skjölum. Kynntu þér sýningar safnsins."
+updatedAt: "2026-12-04T12:33:15.749Z"
 ---
 
 # Byggðasafn Reykjanesbæjar

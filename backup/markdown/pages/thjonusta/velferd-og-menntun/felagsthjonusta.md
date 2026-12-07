@@ -5,9 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/felagsthjonusta"
 template: "overview"
 status: "published"
 noindex: false
-metaTitle: "Félagsþjónusta hjá Reykjanesbæ"
+metaTitle: "Félagsþjónusta | Ráðgjöf og stuðningur"
 metaDescription: "Félagsþjónusta Reykjanesbæjar styður við fólk og fjölskyldur sem standa frammi fyrir tímabundnum eða langvarandi áskorunum."
-updatedAt: "2026-07-01T11:33:31.874Z"
+updatedAt: "2026-12-04T12:19:50.125Z"
 ---
 
 # Félagsþjónusta
@@ -20,7 +20,7 @@ Við viljum efla velferð, sjálfstæði og lífsgæði með ráðgjöf, stuðni
 
 Ef þú ert óviss um hvert þú átt að leita getur þú haft samband og fengið ráðgjöf um hvaða úrræði hentar best í þínum aðstæðum.
 
-- Félagsleg ráðgjöf — [Félagsleg ráðgjöf](/thjonusta/velferd-og-menntun/felagsthjonusta/felagsleg-radgjof)
-- Heima og stuðningsþjónusta — [Heima og stuðningsþjónusta](/fatlad-folk/heima-og-studningsthjonusta)
-- Fjárhagsaðstoð — [Fjárhagsaðstoð](/thjonusta/velferd-og-menntun/felagsthjonusta/fjarhagsadstod)
-- Húsnæðisúrræði — [Húsnæðisúrræði ](/thjonusta/velferd-og-menntun/eldra-folk/husnaedismal)
+- Félagsleg ráðgjöf — [Félagsleg ráðgjöf](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/felagsthjonusta/felagsleg-radgjof)
+- Heima og stuðningsþjónusta — [Heima og stuðningsþjónusta](https://www.reykjanesbaer.is/fatlad-folk/heima-og-studningsthjonusta)
+- Fjárhagsaðstoð — [Fjárhagsaðstoð](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/felagsthjonusta/fjarhagsadstod)
+- Húsnæðisúrræði — [Húsnæðisúrræði ](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/eldra-folk/husnaedismal)

@@ -5,8 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/reykjan
 template: "overview"
 status: "published"
 noindex: false
-metaTitle: "Reykjanes jarðvangur"
-updatedAt: "2026-05-27T12:52:23.867Z"
+metaTitle: "Reykjanes jarðvangur | UNESCO Geopark"
+metaDescription: "Reykjanesbær er hluti af Reykjanes jarðvangi, UNESCO Global Geopark, þar sem Atlantshafshryggurinn gengur á land og flekaskilin eru sýnileg."
+updatedAt: "2026-12-04T12:19:42.623Z"
 ---
 
 # Reykjanes jarðvangur

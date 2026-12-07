@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-veitingu-fjarstyrks-til-greidslu-lo
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T12:39:14.623Z"
+metaTitle: "Fjárstyrkur til lögmannsaðstoðar"
+metaDescription: "Reglur um fjárstyrk til foreldra og barna 15 ára og eldri til greiðslu lögmannsaðstoðar í barnaverndarmálum samkvæmt 47. gr. barnaverndarlaga."
+updatedAt: "2026-12-04T12:36:21.184Z"
 ---
 
 # Reglur um veitingu fjárstyrks til greiðslu lögmannsaðstoðar

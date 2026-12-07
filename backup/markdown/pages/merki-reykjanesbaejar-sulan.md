@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/merki-reykjanesbaejar-sulan"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-09-21T11:45:59.257Z"
+metaTitle: "Saga merkis Reykjanesbæjar"
+metaDescription: "Saga merkis Reykjanesbæjar, Súlunnar, sem Guðjón Davíð Jónsson hannaði og var valið í samkeppni árið 1996. Merkið vísar til súlunnar í Eldey."
+updatedAt: "2026-12-04T12:35:03.238Z"
 ---
 
 # Saga merkis Reykjanesbæjar – Súlan

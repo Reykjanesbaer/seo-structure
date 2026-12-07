@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fundargerdir-og-stjornskipulag/ne
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-11-17T16:53:23.086Z"
+metaTitle: "Velferðarráð | Fulltrúar og hlutverk"
+metaDescription: "Velferðarráð Reykjanesbæjar fer með velferðar- og öldrunarmál samkvæmt lögum um félagsþjónustu og styður fólk til sjálfsbjargar. Fulltrúar og fundir."
+updatedAt: "2026-12-04T12:39:14.581Z"
 ---
 
 # Velferðarráð

@@ -1,7 +1,7 @@
 [
   {
     "createdAt": "2026-07-17T17:48:21.961Z",
-    "updatedAt": "2026-12-03T16:25:06.050Z",
+    "updatedAt": "2026-12-04T12:44:49.800Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Upplýsingavefur sveitarfélagsins Reykjanesbæjar",
     "hero": [
@@ -353,7 +353,7 @@
             "value": "6af1d09889ab3e6593627c37"
           }
         },
-        "image": "6af43eed89ab3e659364612b",
+        "image": "6af4341789ab3e659364480b",
         "hidden": false,
         "id": "6b1194ae1914b9491f36c4a1"
       }

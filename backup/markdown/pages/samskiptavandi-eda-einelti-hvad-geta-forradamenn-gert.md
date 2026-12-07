@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/samskiptavandi-eda-einelti-hvad-geta-forradam
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-12T14:24:50.115Z"
+metaTitle: "Einelti | Hvað geta forráðamenn gert"
+metaDescription: "Hvað er einelti og hvað geta forráðamenn gert ef grunur vaknar um samskiptavanda eða einelti? Leiðbeiningar fyrir foreldra barna í Reykjanesbæ."
+updatedAt: "2026-12-04T12:38:35.051Z"
 ---
 
 # Samskiptavandi eða einelti - Hvað geta forráðamenn gert

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-fristundastyrk-fyrir-ibua-67-ara-og
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-11T09:59:22.149Z"
+metaTitle: "Frístundastyrkur fyrir 67 ára og eldri"
+metaDescription: "Reglur um frístundastyrk fyrir íbúa Reykjanesbæjar 67 ára og eldri sem hvetur til þátttöku í heilsueflandi íþrótta- og tómstundastarfi."
+updatedAt: "2026-12-04T12:35:30.366Z"
 ---
 
 # Reglur um frístundastyrk fyrir íbúa 67 ára og eldri
@@ -38,4 +40,4 @@ Samþykkt af lýðheilsuráði
 
 ## PDF útgáfa
 
-- [Sækja PDF útgáfu (161 KB)](/reglur-um-fristundastyrk-fyrir-ibua-67-ara-og-eldri)
+- [Sækja PDF útgáfu (161 KB)](https://www.reykjanesbaer.is/reglur-um-fristundastyrk-fyrir-ibua-67-ara-og-eldri)

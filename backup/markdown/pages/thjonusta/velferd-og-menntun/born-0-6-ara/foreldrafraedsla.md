@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/for
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-11-20T15:29:31.905Z"
+metaTitle: "Foreldrafræðsla | Málþroski barna"
+metaDescription: "Stutt myndbönd um málþroska, málörvun og daglegt líf barna á íslensku með enskum og pólskum texta, unnin af leikskólunum Akri og Velli."
+updatedAt: "2026-12-04T12:41:36.195Z"
 ---
 
 # Foreldrafræðsla
@@ -34,5 +36,7 @@ Gerð myndbandanna er samstarfsverkefni leikskólanna Akurs og Vallar og var ver
 - Śpiew i stymulacja językowa — [Filmy](https://www.youtube.com/watch?v=oSO7MmgT-W0)
 - Smoczek — [Filmy](https://www.youtube.com/watch?v=3YjQDqShFGA)
 - Dzieci i czas ekranowy — [Filmy](https://youtube.com/watch?v=s9nBKCuvANc)
+
+ Słownictwo (Polskie napisy)
 
 - Myndsköpun í leikskóla (gagnvirk flettibók) — [Myndsköpun í leikskóla (PDF)](https://heyzine.com/flip-book/bbc083c9f4.html): Handbók um myndsköpun fyrir börn á leikskólaaldri

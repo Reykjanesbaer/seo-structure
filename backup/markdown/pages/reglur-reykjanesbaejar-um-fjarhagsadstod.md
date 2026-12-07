@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-reykjanesbaejar-um-fjarhagsadstod"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-11T14:44:03.340Z"
+metaTitle: "Reglur um fjárhagsaðstoð"
+metaDescription: "Reglur Reykjanesbæjar um fjárhagsaðstoð til einstaklinga og fjölskyldna sem geta ekki séð sér farborða, samkvæmt lögum um félagsþjónustu."
+updatedAt: "2026-12-04T12:35:14.415Z"
 ---
 
 # Reglur Reykjanesbæjar um fjárhagsaðstoð

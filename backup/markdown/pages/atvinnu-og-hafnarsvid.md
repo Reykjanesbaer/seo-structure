@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/atvinnu-og-hafnarsvid"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-06-02T14:40:48.635Z"
+metaTitle: "Atvinnu- og hafnarsvið"
+metaDescription: "Atvinnu- og hafnarsvið Reykjanesbæjar eflir atvinnulíf og nýsköpun í bænum og sér um rekstur og þróun hafna Reykjanesbæjar. Kynntu þér verkefni sviðsins."
+updatedAt: "2026-12-04T12:30:41.172Z"
 ---
 
 # Atvinnu- og hafnarsvið

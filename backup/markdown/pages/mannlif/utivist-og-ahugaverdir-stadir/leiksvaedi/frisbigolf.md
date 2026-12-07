@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksva
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-30T16:11:01.135Z"
+metaTitle: "Frísbígolf | Þrír folfvellir"
+metaDescription: "Í Reykjanesbæ eru þrír ókeypis frísbígolfvellir, m.a. 11 brauta völlur við Aðalgötu og 18 brauta völlur í Njarðvíkurskógi. Kynntu þér vellina."
+updatedAt: "2026-12-04T12:34:10.279Z"
 ---
 
 # Frísbígolf

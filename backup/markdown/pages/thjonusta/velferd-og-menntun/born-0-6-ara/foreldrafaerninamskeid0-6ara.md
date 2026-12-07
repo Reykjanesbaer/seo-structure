@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/for
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-09T14:37:01.680Z"
+metaTitle: "Foreldrafærninámskeið 0–6 ára"
+metaDescription: "Uppeldisnámskeið skólaþjónustu Reykjanesbæjar fyrir foreldra barna 0–6 ára, byggð á vel rannsökuðum aðferðum og kennd af fagmenntuðum leiðbeinendum."
+updatedAt: "2026-12-04T12:41:33.913Z"
 ---
 
 # Foreldrafærninámskeið 0-6 ára

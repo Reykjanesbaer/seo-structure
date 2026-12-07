@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/skipulags"
 template: "collection"
 status: "published"
 noindex: false
-updatedAt: "2026-10-09T13:19:50.112Z"
+metaTitle: "Skipulagsauglýsingar"
+metaDescription: "Skipulagsauglýsingar Reykjanesbæjar: tillögur að aðal- og deiliskipulagi og grenndarkynningar sem eru í kynningu. Kynntu þér og sendu athugasemdir."
+updatedAt: "2026-12-04T12:41:09.811Z"
 ---
 
 # Skipulagsauglýsingar

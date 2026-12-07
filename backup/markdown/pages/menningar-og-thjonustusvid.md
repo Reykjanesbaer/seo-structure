@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/menningar-og-thjonustusvid"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-07-02T10:34:54.999Z"
+metaTitle: "Menningar- og þjónustusvið"
+metaDescription: "Menningar- og þjónustusvið Reykjanesbæjar sér um menningarstofnanir, stafræna þróun, upplýsingamiðlun og þjónustu við íbúa og starfsfólk bæjarins."
+updatedAt: "2026-12-04T12:34:23.467Z"
 ---
 
 # Menningar- og þjónustusvið

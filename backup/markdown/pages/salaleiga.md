@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/salaleiga"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-06-30T10:28:12.919Z"
+metaTitle: "Salaleiga í Hljómahöll"
+metaDescription: "Leigðu sal í Hljómahöll fyrir tónleika, fundi, ráðstefnur, árshátíðir eða brúðkaup. Vel búnir salir með hljóð- og myndbúnaði fyrir stóra og smáa viðburði."
+updatedAt: "2026-12-04T12:38:33.902Z"
 ---
 
 # Salaleiga

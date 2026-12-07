@@ -5,8 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/menningarmal/menningarverdlaun"
 template: "overview"
 status: "published"
 noindex: false
-metaTitle: "Menningarverðlaun"
-updatedAt: "2026-09-29T09:33:26.687Z"
+metaTitle: "Menningarverðlaun | Súlan og bæjarlistamaður"
+metaDescription: "Súlan, menningarverðlaun Reykjanesbæjar, er veitt árlega fyrir framlag til menningarlífs bæjarins. Einnig er útnefndur Listamaður Reykjanesbæjar."
+updatedAt: "2026-12-04T12:19:44.134Z"
 ---
 
 # Menningarverðlaun
@@ -27,5 +28,5 @@ Listamaðurinn skal hafa sterk tengsl við Reykjanesbæ, til dæmis með búsetu
 
 Auglýst er eftir tillögum að Listamanni Reykjanesbæjar í lok hvers kjörtímabils og geta einstaklingar, félög, stofnanir og aðrir sent inn rökstuddar tillögur. Bæjarráð tekur endanlega ákvörðun um hver hlýtur nafnbótina.
 
-- [Handhafar Súlunnar](/mannlif/menningarmal/menningarverdlaun/handhafar-sulurnar)
-- [Listamenn Reykjanesbæjar ](/mannlif/menningarmal/menningarverdlaun/listamadur-reykjanesbaejar)
+- [Handhafar Súlunnar](https://www.reykjanesbaer.is/mannlif/menningarmal/menningarverdlaun/handhafar-sulurnar)
+- [Listamenn Reykjanesbæjar ](https://www.reykjanesbaer.is/mannlif/menningarmal/menningarverdlaun/listamadur-reykjanesbaejar)

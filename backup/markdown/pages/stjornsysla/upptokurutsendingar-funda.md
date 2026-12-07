@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/upptokurutsendingar-funda"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-04-14T11:42:55.168Z"
+metaTitle: "Upptökur og útsendingar funda"
+metaDescription: "Fundir bæjarstjórnar Reykjanesbæjar 1. og 3. þriðjudag hvers mánaðar kl. 17 eru sendir beint út á YouTube. Hér finnur þú útsendingar og upptökur."
+updatedAt: "2026-12-04T12:40:54.576Z"
 ---
 
 # Upptökur og útsendingar funda

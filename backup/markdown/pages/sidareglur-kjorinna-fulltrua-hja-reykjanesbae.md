@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/sidareglur-kjorinna-fulltrua-hja-reykjanesbae
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T12:56:38.110Z"
+metaTitle: "Siðareglur kjörinna fulltrúa"
+metaDescription: "Siðareglur kjörinna fulltrúa Reykjanesbæjar, bæjarfulltrúa og nefndarfólks, um hátterni, gæslu almannahagsmuna, hagsmunaárekstra og ábyrgð í starfi."
+updatedAt: "2026-12-04T12:38:39.571Z"
 ---
 
 # Siðareglur kjörinna fulltrúa hjá Reykjanesbæ

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/fjarmal/opid-bokhald"
 template: "landing"
 status: "published"
 noindex: false
-updatedAt: "2026-07-03T10:21:58.572Z"
+metaTitle: "Opið bókhald | Tekjur og gjöld"
+metaDescription: "Í opnu bókhaldi Reykjanesbæjar getur þú skoðað gögn beint úr bókhaldi sveitarfélagsins og séð yfirlit yfir tekjur og gjöld bæjarins."
+updatedAt: "2026-12-04T12:36:25.144Z"
 ---
 
 # Opið bókhald

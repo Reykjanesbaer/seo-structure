@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fundargerdir-og-stjornskipulag/ne
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-05T15:41:55.385Z"
+metaTitle: "Skipulagsráð | Fulltrúar og hlutverk"
+metaDescription: "Skipulagsráð Reykjanesbæjar fer með skipulags-, umferðar- og umhverfismál, gerir tillögur um götuheiti og lóðaúthlutanir og boðar til íbúafunda."
+updatedAt: "2026-12-04T12:39:09.195Z"
 ---
 
 # Skipulagsráð

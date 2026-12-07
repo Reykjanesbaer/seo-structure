@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fundargerdir-og-stjornskipulag/ne
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-05T15:48:52.818Z"
+metaTitle: "Umhverfis- og framkvæmdaráð"
+metaDescription: "Umhverfis- og framkvæmdaráð Reykjanesbæjar fer með umhverfis- og framkvæmdamál bæjarins. Hér sérðu fulltrúa ráðsins og getur sent ráðinu erindi."
+updatedAt: "2026-12-04T12:39:10.779Z"
 ---
 
 # Umhverfis- og framkvæmdaráð

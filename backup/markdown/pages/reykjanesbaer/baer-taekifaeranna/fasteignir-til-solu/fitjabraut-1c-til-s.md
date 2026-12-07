@@ -4,19 +4,21 @@ title: "Fitjabraut 1C til sölu"
 url: "https://www.reykjanesbaer.is/reykjanesbaer/baer-taekifaeranna/fasteignir-til-solu/fitjabraut-1c-til-s"
 template: "overview"
 status: "published"
-noindex: true
-updatedAt: "2026-12-03T15:53:55.845Z"
+noindex: false
+metaTitle: "Fitjabraut 1C – atvinnuhúsnæði til sölu"
+metaDescription: "Reykjanesbær óskar eftir kauptilboðum í um 769 m² stálgrindarhús að Fitjabraut 1C á um 4.300 m² athafnalóð, nú umhverfismiðstöð bæjarins."
+updatedAt: "2026-12-07T16:10:18.915Z"
 ---
 
 # Fitjabraut 1C til sölu
 
-![Loftmynd sem sýnir fitjabraut 1c](https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-2.jpg)
+![Loftmynd af athafnasvæðinu við Fitjabraut 1C, umhverfismiðstöðin og nærliggjandi atvinnuhúsnæði](https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-2.jpg)
 
-![Loftmynd sem sýnir fitjabraut 1c](https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-3.jpg)
+![Loftmynd yfir atvinnusvæðið við Fitjabraut 1C með höfn og sjó í baksýn](https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-3.jpg)
 
-![Loftmynd sem sýnir fitjabraut 1c](https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-1.jpg)
+![Loftmynd af Fitjabraut 1C í Reykjanesbæ: stálgrindarhús umhverfismiðstöðvar bæjarins á afgirtri athafnalóð](https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-1.jpg)
 
-![Loftmynd sem sýnir fitjabraut 1c með blárri merkingu](https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-merkt-med-blau.png)
+![Loftmynd þar sem lóð og hús að Fitjabraut 1C eru merkt með bláum lit](https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-merkt-med-blau.png)
 
 Reykjanesbær óskar eftir kauptilboðum í atvinnuhúsnæði að Fitjabraut 1C, 260 Reykjanesbæ. Í eigninni er í dag starfrækt umhverfismiðstöð Reykjanesbæjar.
 

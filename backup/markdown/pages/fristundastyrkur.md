@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/fristundastyrkur"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-07-01T13:39:49.066Z"
+metaTitle: "Frístundastyrkur | Styrkur fyrir börn"
+metaDescription: "Frístundastyrkur Reykjanesbæjar, áður hvatagreiðslur, er árlegur styrkur til foreldra vegna þátttöku barna í skipulögðu íþrótta- og tómstundastarfi."
+updatedAt: "2026-12-04T12:31:04.152Z"
 ---
 
 # Frístundastyrkur
@@ -77,5 +79,5 @@ Hafi frístundastyrkur ekki verið nýttur að hluta eða að fullu fellur hann 
 
 Allar fyrirspurnir sem varða frístundastyrk skal senda á netfangið: [fristundastyrkur@reykjanesbaer.is](mailto:fristundastyrkur@reykjanesbaer.is)
 
-- [/reglur-um-hvatagreidslur](/reglur-um-hvatagreidslur)
-- [/reglur-um-fristundastyrk-fyrir-ibua-67-ara-og-eldri](/reglur-um-fristundastyrk-fyrir-ibua-67-ara-og-eldri)
+- [https://www.reykjanesbaer.is/reglur-um-hvatagreidslur](https://www.reykjanesbaer.is/reglur-um-hvatagreidslur)
+- [https://www.reykjanesbaer.is/reglur-um-fristundastyrk-fyrir-ibua-67-ara-og-eldri](https://www.reykjanesbaer.is/reglur-um-fristundastyrk-fyrir-ibua-67-ara-og-eldri)

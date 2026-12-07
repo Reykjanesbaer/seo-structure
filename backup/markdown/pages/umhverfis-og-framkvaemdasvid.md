@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/umhverfis-og-framkvaemdasvid"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-27T10:37:11.623Z"
+metaTitle: "Umhverfis- og framkvæmdasvið"
+metaDescription: "Umhverfis- og framkvæmdasvið Reykjanesbæjar sér um skipulags-, umhverfis- og byggingarmál, innviði og viðhald fasteigna bæjarins."
+updatedAt: "2026-12-04T12:43:46.433Z"
 ---
 
 # Umhverfis- og framkvæmdasvið

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-ithrotta-og-afrekssjods-it"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T11:09:59.680Z"
+metaTitle: "Reglur Íþrótta- og afrekssjóðs ÍT"
+metaDescription: "Reglur Íþrótta- og afrekssjóðs Reykjanesbæjar um styrki til íþróttafólks sem valið hefur verið í landslið, m.a. vegna ferða og keppni erlendis."
+updatedAt: "2026-12-04T12:35:11.241Z"
 ---
 
 # Reglur Íþrótta- og afrekssjóðs ÍT

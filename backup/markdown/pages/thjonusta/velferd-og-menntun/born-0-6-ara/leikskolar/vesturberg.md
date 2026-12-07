@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/lei
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-02T14:25:25.910Z"
+metaTitle: "Leikskólinn Vesturberg | Opinn leikskóli"
+metaDescription: "Vesturberg við Vesturbraut tók til starfa árið 1997 og starfar sem opinn leikskóli með svæðaskiptingu þar sem frjáls leikur er leiðarljós."
+updatedAt: "2026-12-04T12:41:50.068Z"
 ---
 
 # Leikskólinn Vesturberg

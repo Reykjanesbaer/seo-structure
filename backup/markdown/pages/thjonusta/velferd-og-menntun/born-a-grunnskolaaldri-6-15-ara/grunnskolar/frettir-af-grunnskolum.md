@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskol
 template: "collection"
 status: "published"
 noindex: false
-updatedAt: "2026-05-12T14:49:39.231Z"
+metaTitle: "Fréttir af grunnskólum"
+metaDescription: "Nýjustu fréttir af grunnskólum Reykjanesbæjar: skólastarf, viðburðir, verkefni nemenda og tilkynningar til foreldra og forráðamanna."
+updatedAt: "2026-12-04T12:42:59.770Z"
 ---
 
 # Fréttir af grunnskólum

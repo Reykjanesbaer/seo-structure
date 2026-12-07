@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/vinnuskoli/laun-og-launagreidslur"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-04-20T14:04:34.962Z"
+metaTitle: "Laun í Vinnuskólanum"
+metaDescription: "Laun ungmenna í Vinnuskóla Reykjanesbæjar, launatímabil, launaseðlar í heimabanka og hvernig 16 ára skila skattkorti til að nýta persónuafslátt."
+updatedAt: "2026-12-04T12:44:03.741Z"
 ---
 
 # Laun og launagreiðslur

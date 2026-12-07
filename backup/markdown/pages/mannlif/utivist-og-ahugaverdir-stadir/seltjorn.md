@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/seltjor
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-05-06T14:09:48.904Z"
+metaTitle: "Seltjörn | Útivistarsvæði"
+metaDescription: "Seltjörn er stöðuvatn í jarðsprungu í Reykjanesbæ og vinsælt útivistarsvæði með skjólgóðum gönguleiðum. Kynntu þér svæðið og góða umgengni."
+updatedAt: "2026-12-04T12:34:18.407Z"
 ---
 
 # Seltjörn

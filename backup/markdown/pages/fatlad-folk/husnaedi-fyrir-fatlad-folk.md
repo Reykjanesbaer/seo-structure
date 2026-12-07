@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/fatlad-folk/husnaedi-fyrir-fatlad-folk"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-11T10:32:42.725Z"
+metaTitle: "Húsnæði fyrir fatlað fólk"
+metaDescription: "Upplýsingar um búsetu og húsnæði fyrir fatlað fólk í Reykjanesbæ. Fáðu ráðgjöf og aðstoð við umsókn hjá velferðarsviði eða í Þjónustuveri í síma 421 6700."
+updatedAt: "2026-12-04T12:30:49.999Z"
 ---
 
 # Húsnæði fyrir fatlað fólk

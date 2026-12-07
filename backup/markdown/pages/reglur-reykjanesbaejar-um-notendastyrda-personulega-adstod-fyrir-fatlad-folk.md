@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-reykjanesbaejar-um-notendastyrda-perso
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-11T10:41:21.476Z"
+metaTitle: "Reglur um NPA | Fatlað fólk"
+metaDescription: "Reglur Reykjanesbæjar um notendastýrða persónulega aðstoð (NPA) fyrir fatlað fólk, byggðar á lögum nr. 38/2018 og samningi SÞ um réttindi fatlaðs fólks."
+updatedAt: "2026-12-04T12:35:16.074Z"
 ---
 
 # Reglur Reykjanesbæjar um notendastýrða persónulega aðstoð fyrir fatlað fólk

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-leikskolavist"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-13T12:54:44.010Z"
+metaTitle: "Reglur um leikskólavist"
+metaDescription: "Reglur um leikskólavist í Reykjanesbæ: hverjir geta sótt um, hvernig er sótt um, forgangur að leikskólaplássi og dvalartími barna."
+updatedAt: "2026-12-04T12:36:11.845Z"
 ---
 
 # Reglur um leikskólavist í Reykjanesbæ

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/felagsthjonusta/
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-06T12:36:56.439Z"
+metaTitle: "Félagsleg ráðgjöf | Bókaðu tíma"
+metaDescription: "Félagsleg ráðgjöf styður íbúa Reykjanesbæjar 18 ára og eldri í daglegu lífi, t.d. vegna fjármála eða húsnæðis. Bókaðu tíma hjá ráðgjafa."
+updatedAt: "2026-12-04T12:43:36.604Z"
 ---
 
 # Félagsleg ráðgjöf
@@ -33,7 +35,7 @@ Dæmi um ráðgjöf í boði:
 
 Þú getur bókað viðtal hjá ráðgjafa með því að
 
-- [Óska eftir viðtali um félagslega ráðgjöf á vefnum](/thjonusta/velferd-og-menntun/felagsthjonusta/felagsleg-radgjof/osk-eftir-vidtali-hja-radgjafa-a-velferdarsvidi)
+- [Óska eftir viðtali um félagslega ráðgjöf á vefnum](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/felagsthjonusta/felagsleg-radgjof/osk-eftir-vidtali-hja-radgjafa-a-velferdarsvidi)
 - [Senda tölvupóst](mailto:reykjanesbaer@reykjanesbaer.is)
 - [Hringja í Þjónustuver Reykjanesbæjar ](tel:+3544216700)
 

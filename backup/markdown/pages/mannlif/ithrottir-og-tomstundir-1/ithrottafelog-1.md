@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/ithrottir-og-tomstundir-1/ithrottafel
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-07-09T14:25:19.697Z"
+metaTitle: "Íþróttafélög | Íþróttastarf fyrir alla"
+metaDescription: "Yfirlit yfir íþróttafélög í Reykjanesbæ, m.a. Keflavík og Njarðvík, sem bjóða fjölbreytt íþróttastarf fyrir börn, ungmenni og fullorðna."
+updatedAt: "2026-12-04T12:31:11.001Z"
 ---
 
 # Íþróttafélög

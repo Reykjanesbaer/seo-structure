@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-tomstundasjods-reykjanesbaejar"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T11:09:20.443Z"
+metaTitle: "Reglur Tómstundasjóðs"
+metaDescription: "Reglur Tómstundasjóðs Reykjanesbæjar sem styrkir virk tómstundafélög og bandalög þeirra til að halda uppi öflugu félags- og tómstundastarfi."
+updatedAt: "2026-12-04T12:35:21.617Z"
 ---
 
 # Reglur Tómstundasjóðs Reykjanesbæjar

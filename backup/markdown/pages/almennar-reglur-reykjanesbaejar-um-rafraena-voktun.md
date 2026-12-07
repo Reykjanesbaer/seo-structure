@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/almennar-reglur-reykjanesbaejar-um-rafraena-v
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T12:51:11.451Z"
+metaTitle: "Reglur um rafræna vöktun"
+metaDescription: "Reglur Reykjanesbæjar um rafræna vöktun með myndavélum í og við stofnanir bæjarins: umfang, tilgangur, meðferð upplýsinga og réttindi fólks."
+updatedAt: "2026-12-04T12:30:37.492Z"
 ---
 
 # Reglur Reykjanesbæjar um rafræna vöktun

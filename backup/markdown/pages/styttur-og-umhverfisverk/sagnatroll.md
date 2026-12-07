@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/styttur-og-umhverfisverk/sagnatroll"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-04-21T14:36:01.528Z"
+metaTitle: "Sagnatröll | Tröll í náttúrunni"
+metaDescription: "Í Reykjanesbæ leynast sagnatröll í steinum og klettum sem tengjast þjóðsögum svæðisins. Sjáðu yfirlit yfir tröllin og hvar þau er að finna."
+updatedAt: "2026-12-04T12:40:58.278Z"
 ---
 
 # Sagnatröll

@@ -33,8 +33,8 @@ Við höfum áhuga á fjölbreyttum hugmyndum – tónlist, söng, leik, leikjum
 
 Atriðin þurfa ekki að vera stór eða umfangsmikil. Stundum eru það einmitt litlu óvæntu augnablikin sem skapa bestu stemninguna.
 
-- [Umsókn um sölukofa ](/mannlif/menningarmal/arlegir-vidburdir/adventugardurinn/umsokn-um-solukofa-i-adventugardinum)
-- [Umsókn um viðburðahald, uppákomur eða dagskrá](/mannlif/menningarmal/arlegir-vidburdir/adventugardurinn/umsokn-um-vidburdahald-uppakomur-eda-dagskra-i-adventugardinum)
+- [Umsókn um sölukofa ](https://www.reykjanesbaer.is/mannlif/menningarmal/arlegir-vidburdir/adventugardurinn/umsokn-um-solukofa-i-adventugardinum)
+- [Umsókn um viðburðahald, uppákomur eða dagskrá](https://www.reykjanesbaer.is/mannlif/menningarmal/arlegir-vidburdir/adventugardurinn/umsokn-um-vidburdahald-uppakomur-eda-dagskra-i-adventugardinum)
 
 **Umsóknarfrestur er til og með 25. október.**
 

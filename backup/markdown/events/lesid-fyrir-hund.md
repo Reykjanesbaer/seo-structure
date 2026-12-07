@@ -3,7 +3,7 @@ id: "6b098cd0b6111ac7c9dcc42d"
 title: "Lesið fyrir hund"
 url: "https://www.reykjanesbaer.is/mannlif/vidburdir/lesid-fyrir-hund"
 status: "published"
-updatedAt: "2026-11-27T14:01:30.420Z"
+updatedAt: "2026-12-04T13:07:52.067Z"
 ---
 
 # Lesið fyrir hund

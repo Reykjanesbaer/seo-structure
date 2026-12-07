@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-lodaveitingar-i-reykjanesbae"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T11:10:42.226Z"
+metaTitle: "Reglur um lóðaveitingar"
+metaDescription: "Reglur um úthlutun byggingarlóða í Reykjanesbæ: hverjir geta sótt um, hvernig lóðum er úthlutað og skilyrði lóðarleigusamninga."
+updatedAt: "2026-12-04T12:36:13.543Z"
 ---
 
 # Reglur um lóðaveitingar í Reykjanesbæ

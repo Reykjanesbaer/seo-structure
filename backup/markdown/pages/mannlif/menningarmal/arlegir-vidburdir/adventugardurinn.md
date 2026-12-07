@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/menningarmal/arlegir-vidburdir/advent
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-12-04T09:04:18.593Z"
+metaTitle: "Aðventugarðurinn | Jólastemning"
+metaDescription: "Aðventugarðurinn í Reykjanesbæ er opinn þrjár helgar í desember og á Þorláksmessu. Þar geta íbúar og gestir notið jólastemningar saman."
+updatedAt: "2026-12-04T12:32:31.717Z"
 ---
 
 # Aðventugarðurinn
@@ -34,8 +36,8 @@ Hér fyrir neðan getur þú sótt um sölupláss og um að standa fyrir atriðu
 
 ## Umsóknir
 
-- Sækja um að vera með sölukofa í Aðventugarðinum — [Umsókn um sölukofa](/mannlif/menningarmal/arlegir-vidburdir/adventugardurinn/umsokn-um-solukofa-i-adventugardinum)
-- Sækja um að vera með atriði í Aðventugarðinum — [Umsókn um atriði](/mannlif/menningarmal/arlegir-vidburdir/adventugardurinn/umsokn-um-vidburdahald-uppakomur-eda-dagskra-i-adventugardinum)
+- Sækja um að vera með sölukofa í Aðventugarðinum — [Umsókn um sölukofa](https://www.reykjanesbaer.is/mannlif/menningarmal/arlegir-vidburdir/adventugardurinn/umsokn-um-solukofa-i-adventugardinum)
+- Sækja um að vera með atriði í Aðventugarðinum — [Umsókn um atriði](https://www.reykjanesbaer.is/mannlif/menningarmal/arlegir-vidburdir/adventugardurinn/umsokn-um-vidburdahald-uppakomur-eda-dagskra-i-adventugardinum)
 
 ## Spurt og svarað
 

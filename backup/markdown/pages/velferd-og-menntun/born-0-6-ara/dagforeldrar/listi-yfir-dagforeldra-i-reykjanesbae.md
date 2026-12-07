@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/velferd-og-menntun/born-0-6-ara/dagforeldrar/
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-28T14:24:07.657Z"
+metaTitle: "Listi yfir dagforeldra"
+metaDescription: "Listi yfir dagforeldra í Reykjanesbæ með heimilisfangi, símanúmeri og hvenær þau hófu störf. Hafðu beint samband til að spyrja um laus pláss."
+updatedAt: "2026-12-04T12:43:56.414Z"
 ---
 
 # Listi yfir dagforeldra í Reykjanesbæ

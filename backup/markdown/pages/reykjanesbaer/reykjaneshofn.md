@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/reykjaneshofn"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-21T13:30:43.904Z"
+metaTitle: "Reykjaneshöfn | Hafnir Reykjanesbæjar"
+metaDescription: "Reykjaneshöfn rekur hafnir Reykjanesbæjar: smábátahöfnina í Gróf, Helguvíkurhöfn, Keflavíkurhöfn og Njarðvíkurhöfn. Kynntu þér þjónustu hafnanna."
+updatedAt: "2026-12-04T12:38:27.558Z"
 ---
 
 # Reykjaneshöfn

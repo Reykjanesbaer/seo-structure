@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/hundage
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-14T10:03:17.322Z"
+metaTitle: "Hundagerði Reykjanesbæjar"
+metaDescription: "Hundagerði Reykjanesbæjar er afmarkað svæði við Njarðvíkurskóg þar sem eigendur geta sleppt hundum lausum undir eftirliti. Kynntu þér reglurnar."
+updatedAt: "2026-12-04T12:33:41.266Z"
 ---
 
 # Hundagerði

@@ -5,9 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/umhverfi-og-samgongur/fraveita"
 template: "overview"
 status: "published"
 noindex: false
-metaTitle: "Fráveita"
-metaDescription: "Á undanförnum árum hefur verið lögð markviss áhersla á að bæta frárennslismál í Reykjanesbæ. "
-updatedAt: "2026-10-07T13:52:15.845Z"
+metaTitle: "Fráveita | Skólp og ofanvatn"
+metaDescription: "Fráveita Reykjanesbæjar: hvernig skólp og ofanvatn eru leidd og hreinsuð, hreinsistöðin við Fitjabraut og blágrænar ofanvatnslausnir í nýrri byggð."
+updatedAt: "2026-12-04T12:18:46.189Z"
 ---
 
 # Fráveita

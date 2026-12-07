@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/sofn-og-syningar/skessan-i-hellinum"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-09-29T09:40:44.900Z"
+metaTitle: "Skessan í hellinum"
+metaDescription: "Skessan í hellinum hefur frá 2008 tekið á móti börnum og fjölskyldum í helli sínum við smábátahöfnina í Gróf. Þangað má færa henni snuddur."
+updatedAt: "2026-12-04T12:33:28.578Z"
 ---
 
 # Skessan í hellinum

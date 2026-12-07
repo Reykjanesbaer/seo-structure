@@ -5,14 +5,16 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/mannaudur-og-laus-storf"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-23T12:47:25.437Z"
+metaTitle: "Mannauður og laus störf"
+metaDescription: "Störf og mannauðsmál hjá Reykjanesbæ: laus störf, fríðindi starfsfólks, fræðsla og símenntun, mannauðstengdar stefnur og ráðningarferli."
+updatedAt: "2026-12-04T12:36:33.856Z"
 ---
 
 # Mannauður og laus störf
 
 Hér má finna upplýsingar um störf hjá Reykjanesbæ og mannauðsmál sveitarfélagsins. Á undirsíðum má meðal annars sjá auglýst laus störf, kynna sér fríðindi starfsfólks, fræðslu og símenntun, mannauðstengdar stefnur og ráðningarferli.
 
-- [Laus störf hjá Reykjanesbæ](/reykjanesbaer/mannaudur-og-laus-storf/laus-storf)
+- [Laus störf hjá Reykjanesbæ](https://www.reykjanesbaer.is/reykjanesbaer/mannaudur-og-laus-storf/laus-storf)
 
 ![](https://reykjanesbaer.payload.is/api/media/file/skrifstofa-thjonusta.png)
 

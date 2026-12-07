@@ -5,16 +5,16 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/barnavernd"
 template: "text"
 status: "published"
 noindex: false
-metaTitle: "Barnavernd "
-metaDescription: "Barnavernd vinnur að því að tryggja börnum öryggi, velferð og góð uppeldisskilyrði og styður fjölskyldur þegar aðstæður kalla á."
-updatedAt: "2026-09-29T09:11:20.758Z"
+metaTitle: "Barnavernd | Tilkynningar og stuðningur"
+metaDescription: "Barnavernd Reykjanesbæjar tryggir öryggi og velferð barna og styður fjölskyldur. Hér sérðu hvenær á að láta barnavernd vita. Í neyð hringdu í 112."
+updatedAt: "2026-12-04T12:19:13.943Z"
 ---
 
 # Barnavernd
 
 Barnavernd vinnur að því að tryggja börnum öryggi, velferð og góð uppeldisskilyrði og styður fjölskyldur þegar aðstæður kalla á. Allir einstaklingar undir 18 ára aldri teljast börn, einnig ófædd börn.
 
-- [Ég er barn og hef áhyggjur](/thjonusta/velferd-og-menntun/barnavernd/eg-er-barn-og-hef-ahyggjur)
+- [Ég er barn og hef áhyggjur](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/barnavernd/eg-er-barn-og-hef-ahyggjur)
 - [Tilkynning til barnaverndar](https://forms.signet.is/Home/Submit/2384)
 
 ## Hvenær á að hafa samband við barnavernd

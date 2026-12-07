@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/mannaudur-og-laus-storf/fridind
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-05-21T13:29:29.885Z"
+metaTitle: "Fríðindi starfsfólks"
+metaDescription: "Fríðindi starfsfólks Reykjanesbæjar, m.a. bókasafnskort og gjaldfrjáls aðgangur að sundlaugum, menningarhúsum og strætó innan sveitarfélagsins."
+updatedAt: "2026-12-04T12:38:19.720Z"
 ---
 
 # Fríðindi

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/vinnuskoli/algengar-spurningar-um-vinnuskolan
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-04-20T13:58:47.419Z"
+metaTitle: "Vinnuskólinn | Algengar spurningar"
+metaDescription: "Svör við algengum spurningum um Vinnuskóla Reykjanesbæjar: starfstími sumarið 2026, vinnutími eftir aldri og hvernig forföll eru unnin upp."
+updatedAt: "2026-12-04T12:44:00.325Z"
 ---
 
 # Algengar spurningar um Vinnuskólann

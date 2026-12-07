@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/gongu-o
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-07-02T09:42:07.056Z"
+metaTitle: "Göngu- og hjólaleiðir"
+metaDescription: "Helstu göngu- og hjólaleiðir í og við Reykjanesbæ meðfram strönd, um náttúru og sögulega staði. Kynntu þér leiðir fyrir alla aldurshópa."
+updatedAt: "2026-12-04T12:33:39.594Z"
 ---
 
 # Göngu- og hjólaleiðir

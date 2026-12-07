@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/stefnur-samthykktir-og-reglur"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-16T16:48:05.913Z"
+metaTitle: "Stefnur, samþykktir og reglur"
+metaDescription: "Gildandi stefnur, samþykktir og reglur Reykjanesbæjar á einum stað, m.a. grunnstefnan Í krafti fjölbreytileikans, sem marka áherslur og skyldur bæjarins."
+updatedAt: "2026-12-04T12:39:20.900Z"
 ---
 
 # Stefnur, samþykktir og reglur
@@ -31,30 +33,30 @@ updatedAt: "2026-10-16T16:48:05.913Z"
 
 |  |  |
 | --- | --- |
-|  | [Málefnasáttmáli Sjálfstæðisflokksins og Miðflokksins 2026 - 2030](#media:6ac4cc257e2538852e25d0ee) |
-|  | [Bæjarmálasamþykkt Reykjanesbæjar 2026](#media:6ac663863aeae6fa5a4922f3) |
-|  | [Aðgerðaáætlun gegn hávaða](#media:6abf8a050bed54e87b35b132) |
-|  | [Húsnæðisáætlun Reykjanesbæjar](#media:6abf8a880bed54e87b35b2a4) |
-|  | [Jafnréttisáætlun Reykjanesbæjar 2024-2027](#media:69e22769b460dbcb097985f4) |
+|  | [Málefnasáttmáli Sjálfstæðisflokksins og Miðflokksins 2026 - 2030](https://reykjanesbaer.payload.is/api/media/file/malefnasattmali-sjalfstaedisflokksins-og-midflokksins-2026-2030.pdf) |
+|  | [Bæjarmálasamþykkt Reykjanesbæjar 2026](https://reykjanesbaer.payload.is/api/media/file/baejarmalasamthykkt-reykjanesbaejar.pdf) |
+|  | [Aðgerðaáætlun gegn hávaða](https://reykjanesbaer.payload.is/api/media/file/adgerdaaaetlun-gegn-havada.pdf) |
+|  | [Húsnæðisáætlun Reykjanesbæjar](https://reykjanesbaer.payload.is/api/media/file/husnaedisaaetlun-reykjanesbaejar.pdf) |
+|  | [Jafnréttisáætlun Reykjanesbæjar 2024-2027](https://reykjanesbaer.payload.is/api/media/file/jafnrettisaaetlun-reykjanesbaejar-2024-2027.pdf) |
 |  | [Lög um opinber innkaup](https://www.althingi.is/lagas/nuna/2016120.html) |
-|  | [Lögreglusamþykkt fyrir sveitarfélög í umdæmi lögreglustjórans á Suðurnesjum](#media:6abf8bec0bed54e87b35b77c) |
-|  | [Samkomulag veitinga- og skemmtistaða við lögregluna á Suðurnesjum og Reykjanesbæ](#media:6abf8c290bed54e87b35b8f1) |
+|  | [Lögreglusamþykkt fyrir sveitarfélög í umdæmi lögreglustjórans á Suðurnesjum](https://reykjanesbaer.payload.is/api/media/file/logreglusamthykkt-fyrir-sveitarfelog-i-umdaemi-logreglustjorans-a-sudurnesjum.pdf) |
+|  | [Samkomulag veitinga- og skemmtistaða við lögregluna á Suðurnesjum og Reykjanesbæ](https://reykjanesbaer.payload.is/api/media/file/samkomulag-veitinga-og-skemmtistada-vid-logregluna-a-sudurnesjum-og-reykjanesbae.pdf) |
 |  | [Samþykkt um hundahald á Suðurnesjum](https://www.hes.is/dyrahald/samthykkt-um-hundahald-a-sudurnesjum/) |
 |  | [Samþykkt um kattahald á Suðurnesjum](https://www.hes.is/wp-content/uploads/2017/05/samthykkt-kattahald.pdf) |
-|  | [Allir með - Future vision 2022-2030](#media:6abf8c910bed54e87b35ba31) |
-|  | [Viðbragðsáætlun Íþrótta- og æskulýðsstarfs](#media:6abf8cd40bed54e87b35bc22) |
-|  | [Samþykkt um stafræn skilti í lögsögu Reykjanesbæjar](#media:6abf8d250bed54e87b35be8a) |
-|  | [Bókasafn Reykjanesbæjar - Framtíðarsýn](#media:6abf8d740bed54e87b35c003) |
-|  | [Samþykkt um djúpgámalausnir](#media:6abf8dc10bed54e87b35c0e3) |
-|  | [Samþykkt um meðhöndlun úrgangs í Reykjanesbæ](#media:6abf8e010bed54e87b35c1d7) |
-|  | [Umferðaröryggisáætlun Reykjanesbæjar](#media:6abf8e3d0bed54e87b35c32a) |
-|  | [Samþykkt um gatnagerðargjald í Reykjanesbæ](#media:6abf8e8d0bed54e87b35c492) |
-|  | [Leiðbeiningar um starfsemi á miðsvæðum](#media:6abf8ec00bed54e87b35c532) |
-|  | [Samþykkt um Bílastæðasjóð](#media:6abf8efc0bed54e87b35c6a6) |
-|  | [Samþykkt um skilti í lögsögu Reykjanesbæjar](#media:6abf8f3d0bed54e87b35c822) |
-|  | [Samþykkt um götu- og torgsölu í Reykjanesbæ](#media:6abf8f6d0bed54e87b35c9a1) |
-|  | [Samþykkt um fráveitu í Reykjanesbæ](#media:6abf8fa80bed54e87b35cb38) |
-|  | [Samþykkt um þátttöku bæjarsjóðs í gerð girðinga](/samthykkt-um-thatttoku-baejarsjods-i-gerd-girdinga) |
+|  | [Allir með - Future vision 2022-2030](https://reykjanesbaer.payload.is/api/media/file/allir-med-future-vision-2022-2030.pdf) |
+|  | [Viðbragðsáætlun Íþrótta- og æskulýðsstarfs](https://reykjanesbaer.payload.is/api/media/file/vidbragdsaaetlun-ithrotta-og-aeskulydsstarfs.pdf) |
+|  | [Samþykkt um stafræn skilti í lögsögu Reykjanesbæjar](https://reykjanesbaer.payload.is/api/media/file/samthykkt-um-stafraen-skilti-i-logsogu-reykjanesbaejar.pdf) |
+|  | [Bókasafn Reykjanesbæjar - Framtíðarsýn](https://reykjanesbaer.payload.is/api/media/file/bokasafn-reykjanesbaejar-framtidarsyn.pdf) |
+|  | [Samþykkt um djúpgámalausnir](https://reykjanesbaer.payload.is/api/media/file/samthykkt-um-djupgamalausnir.pdf) |
+|  | [Samþykkt um meðhöndlun úrgangs í Reykjanesbæ](https://reykjanesbaer.payload.is/api/media/file/samthykkt-um-medhondlun-urgangs-i-reykjanesbae.pdf) |
+|  | [Umferðaröryggisáætlun Reykjanesbæjar](https://reykjanesbaer.payload.is/api/media/file/umferdaroryggisaaetlun-reykjanesbaejar.pdf) |
+|  | [Samþykkt um gatnagerðargjald í Reykjanesbæ](https://reykjanesbaer.payload.is/api/media/file/samthykkt-um-gatnagerdargjald-i-reykjanesbae.pdf) |
+|  | [Leiðbeiningar um starfsemi á miðsvæðum](https://reykjanesbaer.payload.is/api/media/file/leidbeiningar-um-starfsemi-a-midsvaedum.pdf) |
+|  | [Samþykkt um Bílastæðasjóð](https://reykjanesbaer.payload.is/api/media/file/samthykkt-um-bilastaedasjod.pdf) |
+|  | [Samþykkt um skilti í lögsögu Reykjanesbæjar](https://reykjanesbaer.payload.is/api/media/file/samthykkt-um-skilti-i-logsogu-reykjanesbaejar.pdf) |
+|  | [Samþykkt um götu- og torgsölu í Reykjanesbæ](https://reykjanesbaer.payload.is/api/media/file/samthykkt-um-gotu-og-torgsolu-i-reykjanesbae.pdf) |
+|  | [Samþykkt um fráveitu í Reykjanesbæ](https://reykjanesbaer.payload.is/api/media/file/samthykkt-um-fraveitu-i-reykjanesbae.pdf) |
+|  | [Samþykkt um þátttöku bæjarsjóðs í gerð girðinga](https://www.reykjanesbaer.is/samthykkt-um-thatttoku-baejarsjods-i-gerd-girdinga) |
 
 ## Reglur
 
@@ -62,28 +64,28 @@ updatedAt: "2026-10-16T16:48:05.913Z"
 | --- | --- |
 |  | [Lög um opinber innkaup](https://vefsafn.is/is/20260613072139mp_/https://www.althingi.is/lagas/nuna/2016120.html) |
 |  | [Reglur um kortlagningu hávaða og aðgerðaáætlanir](https://www.reglugerd.is/reglugerdir/eftir-raduneytum/umhverfis--og-audlindaraduneyti/nr/7839) |
-|  | [Siðareglur kjörinna fulltrúa](/sidareglur-kjorinna-fulltrua-hja-reykjanesbae) |
-|  | [Reglur um akstursþjónustu fatlaðs fólks](/reglur-um-akstursthjonustu-fatlads-folks-i-reykjanesbae) |
-|  | [Reglur Reykjanesbæjar um stuðningsþjónustu  ](/reglur-reykjanesbaejar-um-studningsthjonustu) |
-|  | [Reglur um stoðþjónustu](#media:69f9fc8113e334f5d709c53b) |
-|  | [Reglugerð Forvarnasjóðs Reykjanesbæjar](/reglugerd-forvarnasjods-reykjanesbaejar) |
-|  | [Reglugerð Íþrótta- og afreksjóðs Reykjanesbæjar](#media:6abf97640bed54e87b35e29b) |
-|  | [Reglugerð Tómstundasjóðs Reykjanesbæjar](#media:6abf97970bed54e87b35e352) |
-|  | [Reglur Reykjanesbæjar um notendastýrða persónulega aðstoð fyrir fatlað fólk](/reglur-reykjanesbaejar-um-notendastyrda-personulega-adstod-fyrir-fatlad-folk) |
-|  | [Reglur Reykjanesbæjar um stofnframlög](/reglur-reykjanesbaejar-um-stofnframlog) |
-|  | [Reglur um birtingu gagna með fundargerðum á vef Reykjanesbæjar](/reglur-um-birtingu-gagna-med-fundargerdum-a-vef-reykjanesbaejar) |
-|  | [Reglur um könnun og meðferð mála og framsal valds til starfsmanna barnaverndarnefndar Reykjanesbæjar](/reglur-um-konnun-og-medferd-mala-og-framsal-valds-til-starfsmanna-barnaverndarnefndar-reykjanesbaejar) |
-|  | [Reglur um leikskólavist](/reglur-um-leikskolavist) |
-|  | [Reglur um lóðaveitingar](/reglur-um-lodaveitingar-i-reykjanesbae) |
-|  | [Reglur um Menningarsjóð Reykjanesbæjar](#media:6abf985b0bed54e87b35eb89) |
-|  | [Reglur um umhverfisviðurkenningar](/reglur-um-umhverfisvidurkenningar-reykjanesbaejar) |
-|  | [Reglur um skil á lóðum](/reglur-um-skil-a-lodum) |
-|  | [Reglur um styrki til greiðslu fasteignaskatts](/reglur-um-styrki-til-greidslu-fasteignaskatts) |
-|  | [Reglur um rafræna vöktun](/almennar-reglur-reykjanesbaejar-um-rafraena-voktun) |
-|  | [Reglur um veitingu fjárstyrks til greiðslu lögmannsaðstoðar sbr. 47. gr. barnaverndarlaga nr. 80/2002](/reglur-um-veitingu-fjarstyrks-til-greidslu-logmannsadstodar-samkvaemt-47-gr-barnaverndarlaga-nr-802002) |
-|  | [Reglur um hvatagreiðslur](/reglur-um-hvatagreidslur) |
-|  | [Reglur um fjarhagsaðstoð og sérstakan húsnæðisstuðning. ](#media:6abf99390bed54e87b35f05b) |
-|  | [Reglur um stuðningsþjónustu við börn og fjölskyldur](#media:6abf99780bed54e87b35f230) |
+|  | [Siðareglur kjörinna fulltrúa](https://www.reykjanesbaer.is/sidareglur-kjorinna-fulltrua-hja-reykjanesbae) |
+|  | [Reglur um akstursþjónustu fatlaðs fólks](https://www.reykjanesbaer.is/reglur-um-akstursthjonustu-fatlads-folks-i-reykjanesbae) |
+|  | [Reglur Reykjanesbæjar um stuðningsþjónustu  ](https://www.reykjanesbaer.is/reglur-reykjanesbaejar-um-studningsthjonustu) |
+|  | [Reglur um stoðþjónustu](https://reykjanesbaer.payload.is/api/media/file/reglur-reykjanesbaejar-um-stodthjonustu-fyrir-fatlad-folk-med-langvarandi-studningstharfir.pdf) |
+|  | [Reglugerð Forvarnasjóðs Reykjanesbæjar](https://www.reykjanesbaer.is/reglugerd-forvarnasjods-reykjanesbaejar) |
+|  | [Reglugerð Íþrótta- og afreksjóðs Reykjanesbæjar](https://reykjanesbaer.payload.is/api/media/file/reglugerd-ithrotta-og-afreksjods-reykjanesbaejar.pdf) |
+|  | [Reglugerð Tómstundasjóðs Reykjanesbæjar](https://reykjanesbaer.payload.is/api/media/file/reglugerd-tomstundasjods-reykjanesbaejar.pdf) |
+|  | [Reglur Reykjanesbæjar um notendastýrða persónulega aðstoð fyrir fatlað fólk](https://www.reykjanesbaer.is/reglur-reykjanesbaejar-um-notendastyrda-personulega-adstod-fyrir-fatlad-folk) |
+|  | [Reglur Reykjanesbæjar um stofnframlög](https://www.reykjanesbaer.is/reglur-reykjanesbaejar-um-stofnframlog) |
+|  | [Reglur um birtingu gagna með fundargerðum á vef Reykjanesbæjar](https://www.reykjanesbaer.is/reglur-um-birtingu-gagna-med-fundargerdum-a-vef-reykjanesbaejar) |
+|  | [Reglur um könnun og meðferð mála og framsal valds til starfsmanna barnaverndarnefndar Reykjanesbæjar](https://www.reykjanesbaer.is/reglur-um-konnun-og-medferd-mala-og-framsal-valds-til-starfsmanna-barnaverndarnefndar-reykjanesbaejar) |
+|  | [Reglur um leikskólavist](https://www.reykjanesbaer.is/reglur-um-leikskolavist) |
+|  | [Reglur um lóðaveitingar](https://www.reykjanesbaer.is/reglur-um-lodaveitingar-i-reykjanesbae) |
+|  | [Reglur um Menningarsjóð Reykjanesbæjar](https://reykjanesbaer.payload.is/api/media/file/reglur-um-menningarsjod-reykjanesbaejar.pdf) |
+|  | [Reglur um umhverfisviðurkenningar](https://www.reykjanesbaer.is/reglur-um-umhverfisvidurkenningar-reykjanesbaejar) |
+|  | [Reglur um skil á lóðum](https://www.reykjanesbaer.is/reglur-um-skil-a-lodum) |
+|  | [Reglur um styrki til greiðslu fasteignaskatts](https://www.reykjanesbaer.is/reglur-um-styrki-til-greidslu-fasteignaskatts) |
+|  | [Reglur um rafræna vöktun](https://www.reykjanesbaer.is/almennar-reglur-reykjanesbaejar-um-rafraena-voktun) |
+|  | [Reglur um veitingu fjárstyrks til greiðslu lögmannsaðstoðar sbr. 47. gr. barnaverndarlaga nr. 80/2002](https://www.reykjanesbaer.is/reglur-um-veitingu-fjarstyrks-til-greidslu-logmannsadstodar-samkvaemt-47-gr-barnaverndarlaga-nr-802002) |
+|  | [Reglur um hvatagreiðslur](https://www.reykjanesbaer.is/reglur-um-hvatagreidslur) |
+|  | [Reglur um fjarhagsaðstoð og sérstakan húsnæðisstuðning. ](https://reykjanesbaer.payload.is/api/media/file/reglur-um-fjarhagsadstod-og-serstakan-husnaedisstudning.pdf) |
+|  | [Reglur um stuðningsþjónustu við börn og fjölskyldur](https://reykjanesbaer.payload.is/api/media/file/reglur-um-studningsthjonustu-vid-born-og-fjolskyldur.pdf) |
 
 *Tenglar*
 

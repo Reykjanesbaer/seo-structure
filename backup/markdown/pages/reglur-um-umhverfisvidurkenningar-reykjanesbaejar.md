@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-umhverfisvidurkenningar-reykjanesba
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T11:27:41.851Z"
+metaTitle: "Reglur um umhverfisviðurkenningar"
+metaDescription: "Reglur um umhverfisviðurkenningar Reykjanesbæjar sem veittar eru einstaklingum og fyrirtækjum fyrir fallega garða og vel hirtar lóðir."
+updatedAt: "2026-12-04T12:36:18.613Z"
 ---
 
 # Reglur um umhverfisviðurkenningar Reykjanesbæjar

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksva
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-30T16:40:09.109Z"
+metaTitle: "Hjólabrettavellir"
+metaDescription: "Hjólabrettavellir í Reykjanesbæ fyrir bretti, hlaupahjól og BMX-hjól. Opnir til frjálsrar notkunar fyrir byrjendur og lengra komna iðkendur."
+updatedAt: "2026-12-04T12:34:14.828Z"
 ---
 
 # Hjólabrettavellir

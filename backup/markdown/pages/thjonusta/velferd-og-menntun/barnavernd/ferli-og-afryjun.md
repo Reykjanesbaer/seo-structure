@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/barnavernd/ferli
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-07-21T13:27:18.656Z"
+metaTitle: "Barnavernd | Ferli og áfrýjun"
+metaDescription: "Hvernig er tilkynnt til barnaverndar, hvað gerist eftir tilkynningu og hvernig er hægt að áfrýja ákvörðun? Upplýsingar um ferli barnaverndarmála."
+updatedAt: "2026-12-04T12:41:26.764Z"
 ---
 
 # Ferli og áfrýjun

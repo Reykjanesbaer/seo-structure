@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/stu
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-02T13:44:59.569Z"
+metaTitle: "Stuðningsþjónusta við börn 0–6 ára"
+metaDescription: "Reykjanesbær veitir börnum 0–6 ára og fjölskyldum stuðning vegna félagslegra aðstæðna, álags, veikinda eða fötlunar. Bókaðu viðtal við ráðgjafa."
+updatedAt: "2026-12-04T12:42:55.205Z"
 ---
 
 # Stuðningsþjónusta við börn 0-6 ára og fjölskyldur

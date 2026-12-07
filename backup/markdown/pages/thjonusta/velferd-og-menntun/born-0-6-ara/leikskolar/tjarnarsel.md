@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/lei
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-11-18T15:08:22.314Z"
+metaTitle: "Leikskólinn Tjarnarsel | Elsti leikskólinn"
+metaDescription: "Tjarnarsel er elsti leikskóli Reykjanesbæjar, stofnaður 1967. Þar eru 96 börn á fimm deildum og lögð er áhersla á mál, læsi og vettvangsferðir."
+updatedAt: "2026-12-04T12:41:48.483Z"
 ---
 
 # Leikskólinn Tjarnarsel

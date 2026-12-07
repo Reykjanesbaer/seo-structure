@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/menningarmal/menningarverdlaun/listam
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-09-29T09:32:59.458Z"
+metaTitle: "Listamaður Reykjanesbæjar"
+metaDescription: "Listi yfir þá sem hlotið hafa nafnbótina Listamaður Reykjanesbæjar, heiðursviðurkenningu bæjarins til listafólks fyrir framlag til menningar."
+updatedAt: "2026-12-04T12:32:39.993Z"
 ---
 
 # Listamaður Reykjanesbæjar

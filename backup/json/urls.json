@@ -9169,5 +9169,77 @@
     },
     "id": "6b1180a56ac722c57d6f94bd",
     "alternateUrls": {}
+  },
+  {
+    "createdAt": "2026-12-04T12:52:54.536Z",
+    "updatedAt": "2026-12-04T12:52:54.536Z",
+    "tenant": "69c408ff576900494461aa30",
+    "owner": {
+      "relationTo": "events",
+      "value": "6b12b7a66ac722c57d710d0f"
+    },
+    "parentUrl": "69c524d2d669c28a275964a1",
+    "url": "/mannlif/vidburdir/jolalestrarbingo",
+    "label": "Jólalestrarbingó",
+    "children": {
+      "docs": [],
+      "hasNextPage": false
+    },
+    "id": "6b12b7a66ac722c57d710d1d",
+    "alternateUrls": {}
+  },
+  {
+    "createdAt": "2026-12-04T12:59:08.358Z",
+    "updatedAt": "2026-12-04T12:59:08.358Z",
+    "tenant": "69c408ff576900494461aa30",
+    "owner": {
+      "relationTo": "events",
+      "value": "6b12b91c6ac722c57d7115c7"
+    },
+    "parentUrl": "69c524d2d669c28a275964a1",
+    "url": "/mannlif/vidburdir/jolaland-ellerts",
+    "label": "Jólaland Ellerts",
+    "children": {
+      "docs": [],
+      "hasNextPage": false
+    },
+    "id": "6b12b91c6ac722c57d7115de",
+    "alternateUrls": {}
+  },
+  {
+    "createdAt": "2026-12-04T13:02:56.357Z",
+    "updatedAt": "2026-12-04T13:02:56.357Z",
+    "tenant": "69c408ff576900494461aa30",
+    "owner": {
+      "relationTo": "events",
+      "value": "6b12ba006ac722c57d711914"
+    },
+    "parentUrl": "69c524d2d669c28a275964a1",
+    "url": "/mannlif/vidburdir/adventa-lesin-i-stapasafni",
+    "label": "Aðventa lesin í Stapasafni",
+    "children": {
+      "docs": [],
+      "hasNextPage": false
+    },
+    "id": "6b12ba006ac722c57d711924",
+    "alternateUrls": {}
+  },
+  {
+    "createdAt": "2026-12-04T13:34:24.643Z",
+    "updatedAt": "2026-12-04T13:34:24.643Z",
+    "tenant": "69c408ff576900494461aa30",
+    "owner": {
+      "relationTo": "news",
+      "value": "6b12c0196ac722c57d712d29"
+    },
+    "parentUrl": "69c524a9d669c28a2759641f",
+    "url": "/reykjanesbaer/frettir/ny-taekifaeri-til-fjarfestingar-og-uppbyggingar",
+    "label": "Ný tækifæri til fjárfestingar og uppbyggingar",
+    "children": {
+      "docs": [],
+      "hasNextPage": false
+    },
+    "id": "6b12c1606ac722c57d71306f",
+    "alternateUrls": {}
   }
 ]

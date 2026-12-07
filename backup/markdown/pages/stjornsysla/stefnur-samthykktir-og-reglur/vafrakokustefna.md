@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/stefnur-samthykktir-og-reglur/vaf
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-02T11:47:08.739Z"
+metaTitle: "Vafrakökustefna"
+metaDescription: "Vafrakökustefna Reykjanesbæjar: hvaða vafrakökur vefurinn notar, til hvers, hvernig vefmælingar fara fram og hvernig þú getur stýrt vafrakökum."
+updatedAt: "2026-12-04T12:40:45.205Z"
 ---
 
 # Vafrakökustefna
@@ -16,6 +18,6 @@ Reykjanesbær notar Umami og  [Google Analytica](https://developers.google.com
 
 Það er stefna Reykjanesbæjar að nota vafrakökur sparlega og upplýsingum er ekki miðlað til annarra nema samkvæmt lagaskyldu til eftirlitsaðila.
 
-[Með því að smella á þennan tengil má lesa Persónuverndarstefnu Reykjanesbæjar ](/stjornsysla/stefnur-samthykktir-og-reglur/personuvernd)
+[Með því að smella á þennan tengil má lesa Persónuverndarstefnu Reykjanesbæjar ](https://www.reykjanesbaer.is/stjornsysla/stefnur-samthykktir-og-reglur/personuvernd)
 
 **Einnig kallað fótspor*

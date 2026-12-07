@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-reykjanesbaejar-um-felagslegt-leiguhus
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-06-09T11:25:21.092Z"
+metaTitle: "Reglur um félagslegt leiguhúsnæði"
+metaDescription: "Reglur Reykjanesbæjar um félagslegt leiguhúsnæði: hverjir eiga rétt, hvernig sótt er um, fylgiskjöl, mat á umsóknum og úthlutun íbúða."
+updatedAt: "2026-12-04T12:35:12.853Z"
 ---
 
 # Reglur Reykjanesbæjar um félagslegt leiguhúsnæði

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskol
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-09T14:00:50.583Z"
+metaTitle: "Frístund | Frístundaheimili 1.–4. bekkur"
+metaDescription: "Frístundaheimili eru við alla grunnskóla Reykjanesbæjar fyrir nemendur í 1.–4. bekk eftir skóla til kl. 16:15, með fjölbreyttri tómstundadagskrá."
+updatedAt: "2026-12-04T12:42:57.223Z"
 ---
 
 # Frístund

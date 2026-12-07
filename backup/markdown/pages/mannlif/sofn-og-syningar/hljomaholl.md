@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/sofn-og-syningar/hljomaholl"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-20T14:10:45.060Z"
+metaTitle: "Hljómahöll | Tónlistar- og menningarhús"
+metaDescription: "Hljómahöll er tónlistar-, menningar- og ráðstefnuhús í Reykjanesbæ og hefur frá 2014 verið vettvangur tónleika, viðburða og menningar á Suðurnesjum."
+updatedAt: "2026-12-04T12:33:22.100Z"
 ---
 
 # Hljómahöll
@@ -22,5 +24,5 @@ Nánari upplýsingar um viðburði, salaleigu og starfsemi Hljómahallar má fin
 
 Staðsetning: Hjallavegur 2, 260 Reykjanesbær Sími: 420 1030 Netfang: [info@hljomaholl.is](mailto:info@hljomaholl.is)
 
-- [Salaleiga](/salaleiga)
+- [Salaleiga](https://www.reykjanesbaer.is/salaleiga)
 - [Vefsíða Hljómahallar](https://www.hljomaholl.is/)

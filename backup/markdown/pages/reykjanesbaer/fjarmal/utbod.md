@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/fjarmal/utbod"
 template: "collection"
 status: "published"
 noindex: false
-updatedAt: "2026-07-02T13:41:20.781Z"
+metaTitle: "Útboð | Framkvæmdir og innkaup"
+metaDescription: "Útboð á vegum Reykjanesbæjar vegna framkvæmda, þjónustu og innkaupa. Innkaupastjóri annast útboðsferlið í samræmi við lög um opinber innkaup."
+updatedAt: "2026-12-04T12:36:28.428Z"
 ---
 
 # Útboð

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/lodamal"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-19T13:08:07.191Z"
+metaTitle: "Lóðamál | Lausar lóðir og umsóknir"
+metaDescription: "Lausar lóðir í Reykjanesbæ eru birtar á Kortasjá með stærð, byggingarmagni og gatnagerðargjöldum. Sótt er um lóðir í gegnum Mitt Reykjanes."
+updatedAt: "2026-12-04T12:41:08.060Z"
 ---
 
 # Lóðamál

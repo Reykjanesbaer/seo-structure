@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/roskun-a-skolastarfi"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-09-23T16:48:01.824Z"
+metaTitle: "Röskun á skólastarfi | Óveður"
+metaDescription: "Viðbrögð við röskun á starfi leikskóla, grunnskóla og frístundaheimila í Reykjanesbæ vegna óveðurs, náttúruhamfara eða annarra ófyrirséðra aðstæðna."
+updatedAt: "2026-12-04T12:38:32.719Z"
 ---
 
 # Röskun á skólastarfi
@@ -35,8 +37,8 @@ Ef röskunin nær til fleiri starfsstöðva eða alls sveitarfélagsins verða u
 
 Foreldrar og forsjáraðilar eru hvattir til að fylgjast vel með:
 
-- skilaboðum frá viðkomandi [leikskóla](/thjonusta/velferd-og-menntun/born-0-6-ara/leikskolar) eða [grunnskóla](/thjonusta/velferd-og-menntun/born-a-grunnskolaaldri-6-15-ara/grunnskolar/frettir-af-grunnskolum)
-- [fréttum og tilkynningum frá Reykjanesbæ](/reykjanesbaer/frettir)
+- skilaboðum frá viðkomandi [leikskóla](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/leikskolar) eða [grunnskóla](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskolaaldri-6-15-ara/grunnskolar/frettir-af-grunnskolum)
+- [fréttum og tilkynningum frá Reykjanesbæ](https://www.reykjanesbaer.is/reykjanesbaer/frettir)
 - [veðurspám og viðvörunum Veðurstofu Íslands](https://www.vedur.is/) og upplýsingum um [færð og umferð](https://umferdin.is/)
 - tilmælum frá [Lögreglunni á Suðurnesjum](https://island.is/s/logreglan/sudurnes) og [Almannavörnum](https://www.almannavarnir.is/)
 

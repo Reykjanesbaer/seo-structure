@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fundargerdir-og-stjornskipulag/ne
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-11-17T16:49:39.004Z"
+metaTitle: "Öldungaráð | Málefni eldra fólks"
+metaDescription: "Öldungaráð er samráðsvettvangur Reykjanesbæjar, Félags eldri borgara og heilsugæslunnar um þjónustu við eldra fólk og þróun öldrunarmála í bænum."
+updatedAt: "2026-12-04T12:39:07.381Z"
 ---
 
 # Öldungaráð

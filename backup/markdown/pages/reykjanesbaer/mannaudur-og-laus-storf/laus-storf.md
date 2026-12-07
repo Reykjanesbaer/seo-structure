@@ -5,9 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/mannaudur-og-laus-storf/laus-st
 template: "collection"
 status: "published"
 noindex: false
-metaTitle: "Laus störf hjá Reykjanesbæ | Starfsumhverfi og mannauðsmál"
+metaTitle: "Laus störf | Starfsumhverfi og umsóknir"
 metaDescription: "Skoðaðu laus störf hjá Reykjanesbæ og kynntu þér starfsumhverfi, starfskjör og mannauðsmál sveitarfélagsins áður en þú sækir um."
-updatedAt: "2026-11-06T13:27:11.557Z"
+updatedAt: "2026-12-04T12:18:51.496Z"
 ---
 
 # Laus störf

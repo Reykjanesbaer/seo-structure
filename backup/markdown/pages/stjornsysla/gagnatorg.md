@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/gagnatorg"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-07-03T10:27:43.594Z"
+metaTitle: "Gagnatorg | Tölfræði og þróun"
+metaDescription: "Á Gagnatorgi Reykjanesbæjar finnur þú myndræna tölfræði um íbúaþróun eftir hverfum, atvinnuleysi, fjölda gesta, rekstur málaflokka og fjármál."
+updatedAt: "2026-12-04T12:39:16.515Z"
 ---
 
 # Gagnatorg

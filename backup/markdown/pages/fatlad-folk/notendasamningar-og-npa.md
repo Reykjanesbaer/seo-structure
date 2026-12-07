@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/fatlad-folk/notendasamningar-og-npa"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-02T11:56:05.064Z"
+metaTitle: "Notendasamningar og NPA"
+metaDescription: "Fatlað fólk sem þarf meiri og sérhæfðari aðstoð getur gert notendasamning eða fengið notendastýrða persónulega aðstoð (NPA) hjá Reykjanesbæ."
+updatedAt: "2026-12-04T12:30:52.796Z"
 ---
 
 # Notendasamningar og NPA

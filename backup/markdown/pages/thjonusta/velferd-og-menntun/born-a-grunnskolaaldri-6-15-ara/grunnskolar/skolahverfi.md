@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskol
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-08T13:38:15.812Z"
+metaTitle: "Skólahverfi | Hvaða skóli á við"
+metaDescription: "Skólahverfi grunnskóla í Reykjanesbæ. Sjáðu hvaða götur tilheyra hverjum skóla til að finna hverfisskóla barnsins út frá heimilisfangi."
+updatedAt: "2026-12-04T12:43:07.575Z"
 ---
 
 # Skólahverfi

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksva
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-30T16:25:13.322Z"
+metaTitle: "Leikvellir | Leiktæki í hverfunum"
+metaDescription: "Leikvellir eru víðs vegar um Reykjanesbæ með fjölbreyttum leiktækjum fyrir börn á ólíkum aldri. Staðsetningu leikvalla má sjá á kortavef bæjarins."
+updatedAt: "2026-12-04T12:34:16.741Z"
 ---
 
 # Leikvellir

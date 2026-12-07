@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/merki-reykjanesbaejar"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-28T15:49:48.521Z"
+metaTitle: "Merki Reykjanesbæjar | Súlan"
+metaDescription: "Merki Reykjanesbæjar byggir á tillögunni Súla frá 1996 og sækir innblástur í súlubyggðina í Eldey. Hér finnur þú merkið og notkunarreglur þess."
+updatedAt: "2026-12-04T12:35:01.707Z"
 ---
 
 # Merki Reykjanesbæjar

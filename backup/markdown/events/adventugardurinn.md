@@ -3,7 +3,7 @@ id: "6af1d09889ab3e6593627c37"
 title: "Aðventugarðurinn"
 url: "https://www.reykjanesbaer.is/mannlif/vidburdir/adventugardurinn"
 status: "published"
-updatedAt: "2026-12-01T14:56:10.828Z"
+updatedAt: "2026-12-04T13:14:51.947Z"
 ---
 
 # Aðventugarðurinn

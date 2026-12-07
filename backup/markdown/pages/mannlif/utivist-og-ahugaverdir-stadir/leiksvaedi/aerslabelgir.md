@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksva
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-14T10:09:01.207Z"
+metaTitle: "Ærslabelgir | Hoppsvæði fyrir börn"
+metaDescription: "Ærslabelgir í Reykjanesbæ eru við Tómstundamiðstöðina á Hafnargötu 88 og við Skógarbraut á Ásbrú. Vinsæl hoppsvæði fyrir börn, sérstaklega á sumrin."
+updatedAt: "2026-12-04T12:33:44.417Z"
 ---
 
 # Ærslabelgir

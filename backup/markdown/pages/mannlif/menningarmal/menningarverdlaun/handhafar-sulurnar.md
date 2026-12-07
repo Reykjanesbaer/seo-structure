@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/menningarmal/menningarverdlaun/handha
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-11-23T09:17:21.768Z"
+metaTitle: "Handhafar Súlunnar"
+metaDescription: "Listi yfir handhafa Súlunnar, menningarverðlauna Reykjanesbæjar, ásamt rökstuðningi fyrir framlagi hvers og eins til menningarlífs bæjarins."
+updatedAt: "2026-12-04T12:32:37.660Z"
 ---
 
 # Handhafar Súlurnar

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/umhverfi-og-samgongur/flokkun-og-ur
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-28T15:50:37.022Z"
+metaTitle: "Flokkun og úrgangshirða | Sorphirða"
+metaDescription: "Í Reykjanesbæ er flokkað í fjóra flokka við hvert heimili og gler, málmar og textíll fara á grenndarstöðvar. Sjáðu hvað má fara í tunnurnar."
+updatedAt: "2026-12-04T12:41:17.779Z"
 ---
 
 # Flokkun og úrgangshirða

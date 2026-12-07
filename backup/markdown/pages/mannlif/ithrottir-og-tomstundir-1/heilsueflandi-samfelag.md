@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/ithrottir-og-tomstundir-1/heilsueflan
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-06T10:39:24.232Z"
+metaTitle: "Heilsueflandi samfélag"
+metaDescription: "Reykjanesbær tekur þátt í Heilsueflandi samfélagi Embættis landlæknis og vinnur með stofnunum, félögum og íbúum að heilbrigðum lífsháttum."
+updatedAt: "2026-12-04T12:31:09.420Z"
 ---
 
 # Heilsueflandi samfélag

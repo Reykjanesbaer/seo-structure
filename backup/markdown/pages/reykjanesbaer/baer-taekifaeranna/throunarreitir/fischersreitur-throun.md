@@ -4,19 +4,21 @@ title: "Fischersreitur – þróun"
 url: "https://www.reykjanesbaer.is/reykjanesbaer/baer-taekifaeranna/throunarreitir/fischersreitur-throun"
 template: "overview"
 status: "published"
-noindex: true
-updatedAt: "2026-12-03T14:33:15.875Z"
+noindex: false
+metaTitle: "Fischersreitur – þróunarreitur við Hafnargötu"
+metaDescription: "Reykjanesbær óskar eftir tilboðum og hugmyndum um þróun Fischersreits: varðveisla Fischershúss, garður opinn almenningi og hófleg uppbygging."
+updatedAt: "2026-12-07T16:10:26.222Z"
 ---
 
 # Fischersreitur – þróun
 
-![Loftmynd sem sýnir fischersreit 1](https://reykjanesbaer.payload.is/api/media/file/fischersreitur.jpg)
+![Loftmynd af Fischersreit við Hafnargötu í Reykjanesbæ: opið svæði afmarkað steinhleðslum milli eldri húsa, smábátahöfn og sjór í baksýn](https://reykjanesbaer.payload.is/api/media/file/fischersreitur.jpg)
 
-![Loftmynd sem sýnir fischersreit ](https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-2.jpg)
+![Fischersreitur séður beint ofan frá: opið svæði afmarkað steinhleðslum, umkringt eldri byggingum](https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-2.jpg)
 
-![Loftmynd sem sýnir fischersreit](https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-3.jpg)
+![Loftmynd af Fischersreit við hringtorg á Hafnargötu, með íbúðabyggð Keflavíkur í bakgrunni](https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-3.jpg)
 
-![Loftmynd sem sýnir fischersreit](https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-4.png)
+![Loftmynd þar sem afmörkun Fischersreits við Hafnargötu er merkt með bláum lit](https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-4.png)
 
 Reykjanesbær óskar eftir kauptilboðum og hugmyndum um þróun Fischersreits að Hafnargötu 2 – 2A –4 í Reykjanesbæ. Markmiðið er að varðveita Fischershús og koma því í notkun, skapa garð sem er opinn almenningi og skoða hóflega uppbyggingu sem fellur vel að umhverfinu.
 

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/abendingagatt-reykjanesbaejar"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-21T14:02:55.852Z"
+metaTitle: "Ábendingagátt | Sendu ábendingu"
+metaDescription: "Sendu Reykjanesbæ ábendingu um það sem þarf að lagfæra í umhverfi eða þjónustu bæjarins. Öllum ábendingum, stórum sem smáum, er tekið fagnandi."
+updatedAt: "2026-12-04T12:30:35.349Z"
 ---
 
 # Ábendingagátt Reykjanesbæjar

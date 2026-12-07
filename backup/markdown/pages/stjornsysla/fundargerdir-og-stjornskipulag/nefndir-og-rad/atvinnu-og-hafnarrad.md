@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fundargerdir-og-stjornskipulag/ne
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-05T15:37:56.539Z"
+metaTitle: "Atvinnu- og hafnarráð"
+metaDescription: "Atvinnu- og hafnarráð Reykjanesbæjar fer með málefni Reykjaneshafnar og fundar þriðja fimmtudag hvers mánaðar. Sjáðu fulltrúa og sendu erindi."
+updatedAt: "2026-12-04T12:38:51.802Z"
 ---
 
 # Atvinnu- og hafnarráð

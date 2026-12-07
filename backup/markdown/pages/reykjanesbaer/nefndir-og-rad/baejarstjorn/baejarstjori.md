@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/nefndir-og-rad/baejarstjorn/bae
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-11-11T14:16:47.804Z"
+metaTitle: "Bæjarstjóri | Vilhjálmur Árnason"
+metaDescription: "Vilhjálmur Árnason tók við sem bæjarstjóri Reykjanesbæjar 2. júní 2026. Kynntu þér bakgrunn hans, reynslu og hlutverk bæjarstjóra."
+updatedAt: "2026-12-04T12:38:23.952Z"
 ---
 
 # Bæjarstjóri
@@ -18,6 +20,6 @@ Vilhjálmur starfaði um árabil sem lögreglumaður, meðal annars hjá **lögr
 
 Vilhjálmur er kvæntur **Sigurlaugu Pétursdóttur** og eiga þau þrjá syni.
 
-- [Panta viðtal við bæjarstjóra](/reykjanesbaer/nefndir-og-rad/baejarstjorn/baejarstjori/panta-vidtal-vid-baejarstjora)
+- [Panta viðtal við bæjarstjóra](https://www.reykjanesbaer.is/reykjanesbaer/nefndir-og-rad/baejarstjorn/baejarstjori/panta-vidtal-vid-baejarstjora)
 - [Hafa samband](mailto:baejarstjori@reykjanesbaer.is)
-- [Skoða ráðningarsamning](/radningarsamningur-baejarstjora-reykjanesbaejar)
+- [Skoða ráðningarsamning](https://www.reykjanesbaer.is/radningarsamningur-baejarstjora-reykjanesbaejar)

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/eldra-folk/dagdv
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-11-23T12:15:27.568Z"
+metaTitle: "Dagdvöl eldra fólks á Nesvöllum"
+metaDescription: "Dagdvöl á Nesvöllum veitir eldra fólki sem býr heima aðstoð, eftirlit og samveru yfir daginn, með sér úrræði fyrir fólk með minnisskerðingu."
+updatedAt: "2026-12-04T12:43:22.129Z"
 ---
 
 # Dagdvöl

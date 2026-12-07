@@ -5,8 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/fjarmal/fjarhagsaaetlun"
 template: "overview"
 status: "published"
 noindex: false
-metaTitle: "Fjárhagsáætlun"
-updatedAt: "2026-07-02T13:25:18.579Z"
+metaTitle: "Fjárhagsáætlun | Rekstur og fjárfestingar"
+metaDescription: "Fjárhagsáætlun Reykjanesbæjar er unnin árlega og samþykkt af bæjarstjórn. Hér er áætlun um rekstur, framkvæmdir og fjárfestingar næstu ára."
+updatedAt: "2026-12-04T12:18:53.521Z"
 ---
 
 # Fjárhagsáætlun

@@ -5,9 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/almannavarnir"
 template: "text"
 status: "published"
 noindex: false
-metaTitle: "Almannavarnir "
-metaDescription: "Almannavarnir hafa það hlutverk að samræma viðbrögð þegar hættuástand skapast vegna náttúruhamfara eða annarra neyðaratvika. "
-updatedAt: "2026-07-30T08:53:21.527Z"
+metaTitle: "Almannavarnir | Viðbrögð í neyð"
+metaDescription: "Almannavarnir í Reykjanesbæ: rétt viðbrögð við jarðskjálftum og öðrum neyðaratvikum, viðvaranir og hvert á að leita. Í neyð hringdu í 112."
+updatedAt: "2026-12-04T12:19:11.779Z"
 ---
 
 # Almannavarnir
@@ -50,7 +50,7 @@ Ef hættuástand skapast eða þörf er á aðstoð skal hafa samband við [112]
 
 Lögreglan gefur fyrirmæli um rýmingu ef hætta skapast.
 
-[Rýmingaráætlun Reykjanesbæjar](https://) er aðgengileg á [íslensku](#media:69de23452d591b755f1efdac), [ensku](#media:69de24c22d591b755f1efe6a) og [pólsku](#media:69de24fb2d591b755f1efe93).
+[Rýmingaráætlun Reykjanesbæjar](https://) er aðgengileg á [íslensku](https://reykjanesbaer.payload.is/api/media/file/rymingaraaetlun-reykjanesbaejar-a-islensku.pdf), [ensku](https://reykjanesbaer.payload.is/api/media/file/rymingaraaetlun-reykjanesbaejar-a-ensku.pdf) og [pólsku](https://reykjanesbaer.payload.is/api/media/file/rymingaraaetlun-reykjanesbaejar-a-polsku.pdf).
 
 Fjöldahjálparstöðvar eru virkjaðar þegar þörf krefur, m.a. í íþróttahúsum og skólum á svæðinu. Reykjanesbær: [Íþróttarhúsið við Sunnubraut](https://www.google.com/maps/place/Blue+H%C3%B6llin/@63.9973659,-22.5636119,17z/data=!3m1!4b1!4m6!3m5!1s0x48d60219caea45ed:0x68f95350b2b68881!8m2!3d63.9973659!4d-22.561037!16s%2Fg%2F11c5rm9mz4?entry=ttu), Stapaskóli
 

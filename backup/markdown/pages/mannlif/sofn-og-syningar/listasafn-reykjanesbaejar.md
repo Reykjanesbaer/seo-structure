@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/sofn-og-syningar/listasafn-reykjanesb
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-29T09:38:41.081Z"
+metaTitle: "Listasafn Reykjanesbæjar"
+metaDescription: "Listasafn Reykjanesbæjar í Duus Safnahúsum í Keflavík safnar, varðveitir og sýnir myndlist og hefur frá 2003 eflt myndlistarlíf í bænum."
+updatedAt: "2026-12-04T12:33:24.097Z"
 ---
 
 # Listasafn Reykjanesbæjar

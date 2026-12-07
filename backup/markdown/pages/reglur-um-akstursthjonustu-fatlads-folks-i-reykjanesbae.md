@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-akstursthjonustu-fatlads-folks-i-re
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-05T11:10:40.825Z"
+metaTitle: "Reglur um akstursþjónustu fatlaðs fólks"
+metaDescription: "Reglur um akstursþjónustu fatlaðs fólks í Reykjanesbæ, sem gerir fólki kleift að sækja vinnu, nám, tómstundir og þjónustu. Réttur og umsókn."
+updatedAt: "2026-12-04T12:35:22.825Z"
 ---
 
 # Reglur um akstursþjónustu fatlaðs fólks í Reykjanesbæ

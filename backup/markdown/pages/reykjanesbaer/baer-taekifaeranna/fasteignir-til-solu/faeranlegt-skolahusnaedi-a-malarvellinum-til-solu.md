@@ -4,15 +4,17 @@ title: "Færanlegt skólahúsnæði á malarvellinum til sölu"
 url: "https://www.reykjanesbaer.is/reykjanesbaer/baer-taekifaeranna/fasteignir-til-solu/faeranlegt-skolahusnaedi-a-malarvellinum-til-solu"
 template: "overview"
 status: "published"
-noindex: true
-updatedAt: "2026-12-03T16:03:27.974Z"
+noindex: false
+metaTitle: "Færanlegt skólahúsnæði á malarvellinum til sölu"
+metaDescription: "Reykjanesbær óskar eftir kauptilboðum í um 1.500 m² færanlegt skólahúsnæði á malarvellinum í Keflavík, með 12 skólastofum, til brottflutnings."
+updatedAt: "2026-12-07T16:10:15.629Z"
 ---
 
 # Færanlegt skólahúsnæði á malarvellinum til sölu
 
-![Loftmynd sem sýnir færanlegt skólahúsnæði á malarvellinum](https://reykjanesbaer.payload.is/api/media/file/faeranlegt-skolahusnaedi-a-malarvellinum-til-solu-mynd-1.jpg)
+![Loftmynd af færanlegu skólahúsnæði á malarvellinum í Keflavík, umkringt íbúðabyggð](https://reykjanesbaer.payload.is/api/media/file/faeranlegt-skolahusnaedi-a-malarvellinum-til-solu-mynd-1.jpg)
 
-![Loftmynd sem sýnir færanlegt skólahúsnæði á malarvellinum](https://reykjanesbaer.payload.is/api/media/file/faeranlegt-skolahusnaedi-a-malarvellinum-til-solu-2.jpg)
+![Færanlega skólahúsnæðið á malarvellinum séð beint ofan frá: samtengdar húseiningar](https://reykjanesbaer.payload.is/api/media/file/faeranlegt-skolahusnaedi-a-malarvellinum-til-solu-2.jpg)
 
 Reykjanesbær óskar eftir kauptilboðum í færanlegt skólahúsnæði á malarvellinum í Keflavík. Húsnæðið er um 1.500 m² og var tekið í notkun árið 2023. Sala tekur til húsnæðisins til brottflutnings. Engin lóðarréttindi fylgir skólahúsnæðinu.
 

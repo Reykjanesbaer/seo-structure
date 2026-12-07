@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/lei
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-13T16:50:36.994Z"
+metaTitle: "Leikskólinn Holt | Reggio Emilia"
+metaDescription: "Holt er sex deilda leikskóli í Njarðvík fyrir 106 börn sem starfar eftir hugmyndafræði Reggio Emilia. Holt er Grænfánaskóli og Heilsueflandi skóli."
+updatedAt: "2026-12-04T12:41:44.520Z"
 ---
 
 # Leikskólinn Holt

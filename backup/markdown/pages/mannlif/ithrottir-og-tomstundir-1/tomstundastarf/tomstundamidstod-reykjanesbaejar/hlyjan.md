@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/ithrottir-og-tomstundir-1/tomstundast
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-06T11:54:26.643Z"
+metaTitle: "Hlýjan | Ráðgjöf fyrir 13–18 ára"
+metaDescription: "Hlýjan býður gjaldfrjálsa, einstaklingsmiðaða ráðgjöf fyrir ungmenni á aldrinum 13–18 ára í Reykjanesbæ. Ráðgjafi hlustar og veitir stuðning."
+updatedAt: "2026-12-04T12:31:23.044Z"
 ---
 
 # Hlýjan

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/markadsefni-og-myndir"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-11-12T10:22:23.656Z"
+metaTitle: "Fyrir fjölmiðla | Merki og myndir"
+metaDescription: "Merki Reykjanesbæjar og myndir sem fjölmiðlum er frjálst að nota í umfjöllun um bæinn, ásamt upplýsingum um tengilið sveitarfélagsins."
+updatedAt: "2026-12-04T12:34:21.671Z"
 ---
 
 # Fyrir fjölmiðla
@@ -20,7 +22,7 @@ Merkið er aðgengilegt í mismunandi útgáfum og skráarsniðum fyrir bæði v
 
 - Merki Reykjanesbæjar fyrir vefmiðla (RGB) — [sækja (Zip)](https://reykjanesbaer.payload.is/api/media/file/reykjanesbaer-merki-rgb.zip)
 - Merki Reykjanesbæjar fyrir prentun (CMYK) — [sækja (Zip)](https://reykjanesbaer.payload.is/api/media/file/merki-reykjanesbaejar-cmyk.zip)
-- Saga merkis Reykjanesbæjar – Súlan — [Saga merkis Reykjanesbæjar – Súlan](/merki-reykjanesbaejar-sulan)
+- Saga merkis Reykjanesbæjar – Súlan — [Saga merkis Reykjanesbæjar – Súlan](https://www.reykjanesbaer.is/merki-reykjanesbaejar-sulan)
 - Reglur um notkun merkis — [Hönnunarstaðall](https://reykjanesbaer.payload.is/api/media/file/honnunarstadall-reykjanesbaejar-1.pdf)
 
 ## Ljósmyndir til notkunar

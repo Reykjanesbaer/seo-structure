@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/samthykkt-um-thatttoku-baejarsjods-i-gerd-gir
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-06-22T09:44:31.167Z"
+metaTitle: "Þátttaka bæjarsjóðs í gerð girðinga"
+metaDescription: "Samþykkt Reykjanesbæjar um þátttöku bæjarsjóðs í gerð girðinga meðfram götum, opnum svæðum, göngustígum og á lóðarmörkum. Hvenær greiðir bærinn?"
+updatedAt: "2026-12-04T12:38:36.208Z"
 ---
 
 # Samþykkt um þátttöku bæjarsjóðs í gerð girðinga

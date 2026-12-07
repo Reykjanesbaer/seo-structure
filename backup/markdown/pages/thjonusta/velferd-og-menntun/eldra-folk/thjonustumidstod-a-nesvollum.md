@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/eldra-folk/thjon
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-07-01T13:32:05.722Z"
+metaTitle: "Þjónustumiðstöð á Nesvöllum"
+metaDescription: "Þjónustumiðstöð eldra fólks á Nesvöllum, Njarðarvöllum 4, er opin virka daga kl. 8–16. Þjónusta, félagsstarf og samvera. Sími 420 3400."
+updatedAt: "2026-12-04T12:43:31.676Z"
 ---
 
 # Þjónustumiðstöð á Nesvöllum

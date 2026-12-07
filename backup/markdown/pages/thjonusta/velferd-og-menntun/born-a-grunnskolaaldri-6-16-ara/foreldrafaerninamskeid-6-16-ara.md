@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskol
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-09T14:22:13.442Z"
+metaTitle: "Foreldrafærninámskeið 6–16 ára"
+metaDescription: "Uppeldisnámskeið skólaþjónustu Reykjanesbæjar fyrir foreldra barna 6–16 ára, byggð á vel rannsökuðum aðferðum og kennd af fagmenntuðum leiðbeinendum."
+updatedAt: "2026-12-04T12:43:18.512Z"
 ---
 
 # Foreldrafærninámskeið 6-16 ára

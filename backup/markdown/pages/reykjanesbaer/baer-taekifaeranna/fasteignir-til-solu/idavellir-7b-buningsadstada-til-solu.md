@@ -4,17 +4,19 @@ title: "Iðavellir 7B búningsaðstaða til sölu"
 url: "https://www.reykjanesbaer.is/reykjanesbaer/baer-taekifaeranna/fasteignir-til-solu/idavellir-7b-buningsadstada-til-solu"
 template: "overview"
 status: "published"
-noindex: true
-updatedAt: "2026-12-04T11:41:20.754Z"
+noindex: false
+metaTitle: "Iðavellir 7B – búningsaðstaða til sölu"
+metaDescription: "Reykjanesbær óskar eftir kauptilboðum í 194 m² steypt hús að Iðavöllum 7B, áður búningsaðstaða við knattspyrnuvöll. Engin lóðarréttindi fylgja."
+updatedAt: "2026-12-07T16:10:11.274Z"
 ---
 
 # Iðavellir 7B búningsaðstaða til sölu
 
-![Loftmynd sem sýnir Iðavelli 7B](https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu.jpg)
+![Loftmynd af Iðavöllum 7B: einnar hæðar hús með rauðu þaki, áður búningsaðstaða við knattspyrnuvöll, umkringt bílastæðum](https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu.jpg)
 
-![Loftmynd sem sýnir fischersreit Iðavelli 7B – búningsaðstaða](https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu-1.jpg)
+![Iðavellir 7B séð úr lofti: lágreist hús með rauðu þaki við snævi þakinn völl og bílastæði](https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu-1.jpg)
 
-![Iðavellir 7B búningsaðstaða hús](https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu.png)
+![Loftmynd af svæðinu við Iðavelli 7B þar sem húsið er merkt með bláum lit við hlið knattspyrnuvallar](https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu.png)
 
 Reykjanesbær óskar eftir kauptilboðum í húsnæði að Iðavöllum 7B, 230 Reykjanesbæ, sem áður var nýtt sem búningsaðstaða við knattspyrnuvöllinn. Eignin stendur nú auð samkvæmt fyrirliggjandi minnisblaði. Engin lóðarréttindi fylgja með húsnæðinu.
 

@@ -13,19 +13,19 @@ Mikill mannfjöldi lagði leið sína í skrúðgarðinn í Keflavík á þjóð
 
 Dagskráin hófst með hátíðarguðþjónustu í Keflavíkurkirkju þar sem sr. Erla Guðmundsdóttir þjónaði fyrir altari og kór Keflavíkurkirkju söng undir stjórn Arnórs Vilbergssonar organista. Að guðþjónustu lokinni var gengið fylktu liði með hátíðarfánann í skrúðgarðinn undir forystu skáta úr Heiðabúum og Lúðrasveitar Tónlistarskóla Reykjanesbæjar.
 
-Jón Ólafur Jónsson, íþróttakempa og félagsmálafrömuður, dró íslenska fánann að húni en fáninn er sá stærsti á Íslandi, rétt um 25 fermetrar að stærð. Hann er þriðja kynslóð af fánanum sem flaggað var á Þingvöllum 17. Júní 1944. Vilhjálmur Árnason bæjarstjóri flutti fánahylli þakkarorð en þann heiður hlýtur íbúi sem lagt hefur gott af mörkum til samfélagsins með störfum sínum. [Þakkarorðin má lesa hér.](#media:6a390f62c235c5dcf739f628)
+Jón Ólafur Jónsson, íþróttakempa og félagsmálafrömuður, dró íslenska fánann að húni en fáninn er sá stærsti á Íslandi, rétt um 25 fermetrar að stærð. Hann er þriðja kynslóð af fánanum sem flaggað var á Þingvöllum 17. Júní 1944. Vilhjálmur Árnason bæjarstjóri flutti fánahylli þakkarorð en þann heiður hlýtur íbúi sem lagt hefur gott af mörkum til samfélagsins með störfum sínum. [Þakkarorðin má lesa hér.](https://reykjanesbaer.payload.is/api/media/file/jon-olafur-jonsson-fanahyllir-17-juni-2026.pdf)
 
-Karlakór Keflavíkur flutti þjóðsönginn og Margrét Þórarinsdóttir forseti bæjarstjórnar flutti setningarræðu hátíðarinnar. [Hana má lesa hér.](#media:6a390fc3c235c5dcf739f6d3)
+Karlakór Keflavíkur flutti þjóðsönginn og Margrét Þórarinsdóttir forseti bæjarstjórnar flutti setningarræðu hátíðarinnar. [Hana má lesa hér.](https://reykjanesbaer.payload.is/api/media/file/margret-thorarinsdottir-forseti-baejarstjornar-setningarraeda.pdf)
 
-Að setningarræðu lokinni flutti fjallkona ársins, Ástríður Auðbjörg Halldórsdóttir nýstúdent, ljóðið Ljóslínur eftir Þórdísi Helgadóttur. [Ljóðið má lesa hér.](#media:6a390fffc235c5dcf739f7b3)
+Að setningarræðu lokinni flutti fjallkona ársins, Ástríður Auðbjörg Halldórsdóttir nýstúdent, ljóðið Ljóslínur eftir Þórdísi Helgadóttur. [Ljóðið má lesa hér.](https://reykjanesbaer.payload.is/api/media/file/ljodid-ljoslinur-eftir-thordisi-helgadottur.pdf)
 
-Berglind Kristinsdóttir, framkvæmdastjóri sambands sveitarfélaga á Suðurnesjum, var ræðumaður dagsins og [má lesa ræðu hennar hér.](#media:6a391047c235c5dcf739f922)
+Berglind Kristinsdóttir, framkvæmdastjóri sambands sveitarfélaga á Suðurnesjum, var ræðumaður dagsins og [má lesa ræðu hennar hér.](https://reykjanesbaer.payload.is/api/media/file/berglind-kristinsdottir-17-juni-raeda.pdf)
 
 Í hátíðardagskránni fór einnig fram afhending heiðursnafnbótarinnar Listamaður Reykjanesbæjar 2026–2030. Að þessu sinni hlutu tónlistarmennirnir Magnús Þór Sigmundsson og Jóhann Helgason nafnbótina sameiginlega.
 
 Magnús og Jóhann hafa í áratugi verið meðal þekktustu lagahöfunda og flytjenda landsins og átt stóran þátt í að móta íslenskt tónlistarlíf. Með verkum sínum hafa þeir jafnframt verið öflugir fulltrúar Reykjanesbæjar sem tónlistarbæjar.
 
-Með nafnbótinni fylgdu verðlaunafé, viðurkenningarskjal og listmunurinn Lífangar eftir leirlistakonuna Arnbjörgu Drífu Káradóttur. Þakkarávarp forseta [bæjarstjórnar má lesa hér.](#media:6a39109ec235c5dcf739f9fa)
+Með nafnbótinni fylgdu verðlaunafé, viðurkenningarskjal og listmunurinn Lífangar eftir leirlistakonuna Arnbjörgu Drífu Káradóttur. Þakkarávarp forseta [bæjarstjórnar má lesa hér.](https://reykjanesbaer.payload.is/api/media/file/listamadur-reykjanesbaejar-thakkaravarp-forseta-baejarstjornar.pdf)
 
 Að lokinni formlegri dagskrá tók við fjölbreytt skemmtidagskrá fyrir alla fjölskylduna. Fram komu fjölbreyttir hópar og einstaklingar sem buðu upp á söng, dans, tónlist og aðra afþreyingu. Börnin nutu sín vel á leik- og skemmtistöðvum og víða mátti sjá fjölskyldur og vini njóta samverunnar í góða veðrinu.
 

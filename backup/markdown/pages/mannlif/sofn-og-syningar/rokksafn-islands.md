@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/sofn-og-syningar/rokksafn-islands"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-29T09:40:11.335Z"
+metaTitle: "Rokksafn Íslands"
+metaDescription: "Rokksafn Íslands í Hljómahöll varðveitir og miðlar sögu íslenskrar popp- og rokktónlistar. Safnið er tímabundið lokað vegna nýrrar sýningar."
+updatedAt: "2026-12-04T12:33:26.078Z"
 ---
 
 # Rokksafn Íslands

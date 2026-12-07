@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/felagsthjonusta/
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-11T16:08:42.863Z"
+metaTitle: "Húsnæðisúrræði fyrir eldra fólk"
+metaDescription: "Húsnæðisúrræði fyrir eldra fólk í Reykjanesbæ, m.a. félagslegt leiguhúsnæði. Sjáðu hvernig sótt er um á Mínum síðum og hvernig úthlutun fer fram."
+updatedAt: "2026-12-04T12:43:42.468Z"
 ---
 
 # Húsnæðisúrræði fyrir eldra fólk í Reykjanesbæ
@@ -46,4 +48,4 @@ Sólarhringsþjónusta er veitt á þremur heimilum í bænum. Að auki fá marg
 
 ## Reglur um útleigu á félagslegum íbúðum
 
-- [Skoða reglur um útleigu](/reglur-um-utleigu-a-felagslegum-ibudum)
+- [Skoða reglur um útleigu](https://www.reykjanesbaer.is/reglur-um-utleigu-a-felagslegum-ibudum)

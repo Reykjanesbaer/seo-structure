@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/um-reykjanesbae"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-09-24T13:17:41.366Z"
+metaTitle: "Saga Reykjanesbæjar"
+metaDescription: "Reykjanesbær varð til 11. júní 1994 við sameiningu Keflavíkur, Njarðvíkur og Hafna. Kynntu þér sögu bæjarins, bæjarstjórnir og afmælisefni."
+updatedAt: "2026-12-04T12:38:30.382Z"
 ---
 
 # Saga Reykjanesbæjar

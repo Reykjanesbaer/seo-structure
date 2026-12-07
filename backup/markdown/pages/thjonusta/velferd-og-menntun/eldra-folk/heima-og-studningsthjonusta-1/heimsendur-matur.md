@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/eldra-folk/heima
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-11T10:15:34.407Z"
+metaTitle: "Heimsendur matur | Eldra fólk"
+metaDescription: "Heimsendur matur alla daga ársins fyrir eldra fólk sem á erfitt með að elda eða komast á Nesvelli. Pantaðu á Mínum síðum undir Velferð."
+updatedAt: "2026-12-04T12:43:27.310Z"
 ---
 
 # Heimsendur matur

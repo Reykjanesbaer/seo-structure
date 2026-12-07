@@ -15,7 +15,7 @@ updatedAt: "2026-05-28T08:56:28.948Z"
 
 ## Betri rekstrarniðurstaða en gert var ráð fyrir á árinu 2025 hjá Reykjanesbæ
 
-[Ársreikningur Reykjanesbæjar 2025](#media:69fcab2d13e334f5d70a175b) var samþykktur að lokinni síðari umræðu í bæjarstjórn Reykjanesbæjar í dag 5. maí, 2026.
+[Ársreikningur Reykjanesbæjar 2025](https://reykjanesbaer.payload.is/api/media/file/arsreikningur-reykjanesbaejar-2025.pdf) var samþykktur að lokinni síðari umræðu í bæjarstjórn Reykjanesbæjar í dag 5. maí, 2026.
 
 Jákvæða rekstrarniðurstaða nam 440 milljónum króna hjá bæjarsjóði Reykjanesbæjar og 2.254 milljónum króna í samanteknum ársreikningi. Er niðurstaðan mun betri frá því sem áætlað var fyrir árið 2025 og eru auknar útsvarstekjur að skýra frávik frá fjárhagsáætlun að stærstum hluta. Aukið veltufé frá rekstri var nýtt til innviðauppbyggingar vegna mikillar fjölgunar íbúa síðustu árin og í krefjandi viðhaldsverkefni á skólahúsnæði og öðru húsnæði stofnana vegna rakaskemmda. Fjárfestingar námu 4.566 milljónum króna og söluverð eigna 3 milljónum króna í A hluta bæjarsjóðs og námu fjárfestingar 7.925 milljónum króna og söluverð eigna 444 milljónum króna í samanteknum ársreikningi A og B hluta.
 

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-forvarnarsjods-reykjanesbaejar"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T11:10:12.146Z"
+metaTitle: "Reglur Forvarnarsjóðs"
+metaDescription: "Reglur Forvarnarsjóðs Reykjanesbæjar sem styrkir forvarnastarf og forvarnarverkefni í bænum. Kynntu þér markmið sjóðsins og úthlutun styrkja."
+updatedAt: "2026-12-04T12:35:09.162Z"
 ---
 
 # Reglur Forvarnarsjóðs Reykjanesbæjar

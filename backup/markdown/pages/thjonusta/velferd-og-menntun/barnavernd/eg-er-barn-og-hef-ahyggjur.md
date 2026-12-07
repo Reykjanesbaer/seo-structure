@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/barnavernd/eg-er
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-09-22T14:47:28.465Z"
+metaTitle: "Ég er barn og hef áhyggjur"
+metaDescription: "Ef þú eða einhver sem þú þekkir þarf hjálp getur þú skrifað barnavernd hér og starfsmaður hefur samband. Ef þú ert í hættu skaltu hringja í 112."
+updatedAt: "2026-12-04T12:41:25.444Z"
 ---
 
 # Ég er barn og hef áhyggjur

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksva
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-30T16:58:56.229Z"
+metaTitle: "Boltavellir | Opnir öllum"
+metaDescription: "Boltavellir víða um Reykjanesbæ eru opnir til frjálsrar notkunar fyrir knattspyrnu, körfubolta og aðra hreyfingu. Tilvaldir fyrir leik og samveru."
+updatedAt: "2026-12-04T12:34:05.826Z"
 ---
 
 # Boltavellir

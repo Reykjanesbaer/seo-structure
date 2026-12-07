@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskol
 template: "collection"
 status: "published"
 noindex: false
-updatedAt: "2026-09-14T15:41:20.050Z"
+metaTitle: "Grunnskólar Reykjanesbæjar | Yfirlit"
+metaDescription: "Yfirlit yfir grunnskóla Reykjanesbæjar með heimilisfangi, síma, netfangi og vef hvers skóla, m.a. Akurskóla, Heiðarskóla og Holtaskóla."
+updatedAt: "2026-12-04T12:43:02.287Z"
 ---
 
 # Grunnskólar Reykjanesbæjar

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fundargerdir-og-stjornskipulag/ne
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-11-17T16:54:48.321Z"
+metaTitle: "Ungmennaráð | Rödd ungs fólks"
+metaDescription: "Ungmennaráð Reykjanesbæjar var stofnað árið 2011 og er vettvangur ungs fólks til að hafa áhrif á málefni bæjarins. Sjáðu fulltrúa og erindisbréf ráðsins."
+updatedAt: "2026-12-04T12:39:12.341Z"
 ---
 
 # Ungmennaráð

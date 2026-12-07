@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/ithrottir-og-tomstundir-1/ithrottaman
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-12T15:14:24.271Z"
+metaTitle: "Íþróttamannvirki | Íþróttahús og vellir"
+metaDescription: "Upplýsingar um íþróttamannvirki Reykjanesbæjar, íþróttahús, sundlaugar og velli, sem nýtast íþróttafélögum, skólum og almenningi."
+updatedAt: "2026-12-04T12:31:12.648Z"
 ---
 
 # Íþróttamannvirki

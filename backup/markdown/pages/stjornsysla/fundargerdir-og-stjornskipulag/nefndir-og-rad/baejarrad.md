@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fundargerdir-og-stjornskipulag/ne
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-05T15:39:40.839Z"
+metaTitle: "Bæjarráð | Fundir og fulltrúar"
+metaDescription: "Bæjarráð Reykjanesbæjar fer ásamt bæjarstjóra með framkvæmda- og fjármálastjórn bæjarins og fundar alla fimmtudaga kl. 8. Sjáðu fulltrúa og fundargerðir."
+updatedAt: "2026-12-04T12:38:54.196Z"
 ---
 
 # Bæjarráð

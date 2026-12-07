@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/byggingama
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-02T10:00:03.942Z"
+metaTitle: "Byggingarmál | Byggingarleyfi"
+metaDescription: "Ertu að byggja, breyta eða hefja framkvæmdir í Reykjanesbæ? Hér sérðu hvort þú þarft byggingarleyfi eða tilkynningu og hvernig ferlið gengur fyrir sig."
+updatedAt: "2026-12-04T12:41:03.022Z"
 ---
 
 # Byggingarmál

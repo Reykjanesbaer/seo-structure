@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/sundlaugar/sundlaug-njardvikur"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-07-02T12:13:01.858Z"
+metaTitle: "Sundlaug Njarðvíkur | Opnunartími"
+metaDescription: "Sundlaug Njarðvíkur í íþróttamiðstöðinni í Njarðvík er með 12,5 metra innilaug, heita potta og gufubað. Sjáðu aðstöðu og opnunartíma eftir árstíðum."
+updatedAt: "2026-12-04T12:33:30.472Z"
 ---
 
 # Sundlaug Njarðvíkur

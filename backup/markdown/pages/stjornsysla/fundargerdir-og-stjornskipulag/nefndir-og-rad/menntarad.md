@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fundargerdir-og-stjornskipulag/ne
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-11-17T16:50:22.596Z"
+metaTitle: "Menntaráð | Fulltrúar og fundir"
+metaDescription: "Menntaráð Reykjanesbæjar fer með málefni leik-, grunn- og tónlistarskóla og fundar fyrsta föstudag í mánuði. Sjáðu fulltrúa og sendu erindi til ráðsins."
+updatedAt: "2026-12-04T12:39:03.068Z"
 ---
 
 # Menntaráð

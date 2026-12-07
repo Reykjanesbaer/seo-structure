@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/lei
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-11-25T12:00:30.976Z"
+metaTitle: "Leikskólinn Heiðarsel | Heilsuleikskóli"
+metaDescription: "Heilsuleikskólinn Heiðarsel í Keflavík tók til starfa árið 1990 og starfar eftir Heilsustefnunni með áherslu á hreyfingu, næringu og sköpun."
+updatedAt: "2026-12-04T12:41:42.111Z"
 ---
 
 # Leikskólinn Heiðarsel

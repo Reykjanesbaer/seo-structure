@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fundargerdir-og-stjornskipulag/ne
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-12-01T15:46:24.481Z"
+metaTitle: "Bæjarstjórn | Fundir og útsendingar"
+metaDescription: "Bæjarstjórn Reykjanesbæjar fundar 1. og 3. þriðjudag hvers mánaðar kl. 17 og fundirnir eru sendir út á YouTube. Sjáðu bæjarfulltrúa og hlutverk."
+updatedAt: "2026-12-04T12:38:55.998Z"
 ---
 
 # Bæjarstjórn Reykjanesbæjar

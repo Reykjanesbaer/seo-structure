@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/menntastefna-reykjanesbaejar"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-02T13:41:02.745Z"
+metaTitle: "Menntastefna 2021–2030"
+metaDescription: "Menntastefna Reykjanesbæjar 2021–2030, Með opnum hug og gleði í hjarta, er leiðarvísir fyrir alla sem starfa með börnum og ungmennum í bænum."
+updatedAt: "2026-12-04T12:34:59.733Z"
 ---
 
 # Menntastefna Reykjanesbæjar

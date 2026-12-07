@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-reykjanesbaejar-um-stofnframlog"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T11:13:54.827Z"
+metaTitle: "Reglur um stofnframlög"
+metaDescription: "Reglur Reykjanesbæjar um stofnframlög til almennra íbúða samkvæmt lögum nr. 52/2016, til að auka húsnæðisöryggi tekju- og eignalágra."
+updatedAt: "2026-12-04T12:35:18.312Z"
 ---
 
 # Reglur Reykjanesbæjar um stofnframlög

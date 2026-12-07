@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskol
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-05-11T16:05:26.805Z"
+metaTitle: "Ævintýrasmiðja | Sumarstarf Skjólsins"
+metaDescription: "Ævintýrasmiðja er sumarstarf Skjólsins fyrir börn og ungmenni með langvarandi stuðningsþarfir, með vettvangsferðum, sundi og heimsóknum á söfn."
+updatedAt: "2026-12-04T12:43:15.424Z"
 ---
 
 # Ævintýrasmiðja

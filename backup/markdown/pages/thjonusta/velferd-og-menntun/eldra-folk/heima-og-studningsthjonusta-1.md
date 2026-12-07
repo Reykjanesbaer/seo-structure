@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/eldra-folk/heima
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-05-11T10:16:01.156Z"
+metaTitle: "Heima- og stuðningsþjónusta | Eldra fólk"
+metaDescription: "Heima- og stuðningsþjónusta Reykjanesbæjar fyrir eldra fólk sem býr heima og þarf aðstoð í daglegu lífi. Sjáðu hverjir geta fengið þjónustuna."
+updatedAt: "2026-12-04T12:43:25.655Z"
 ---
 
 # Heima- og stuðningsþjónusta eldra fólks

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-konnun-og-medferd-mala-og-framsal-v
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T11:20:40.673Z"
+metaTitle: "Reglur um meðferð barnaverndarmála"
+metaDescription: "Reglur um könnun og meðferð barnaverndarmála í Reykjanesbæ og framsal valds til starfsmanna barnaverndar samkvæmt barnaverndarlögum nr. 80/2002."
+updatedAt: "2026-12-04T12:35:33.659Z"
 ---
 
 # Reglur um könnun og meðferð mála og framsal valds til starfsmanna barnaverndarnefndar Reykjanesbæjar

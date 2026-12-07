@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/svid/menntasvid"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-27T13:25:47.665Z"
+metaTitle: "Menntasvið | Skólar og skólaþjónusta"
+metaDescription: "Menntasvið Reykjanesbæjar hefur faglega forystu í uppeldis-, mennta- og tómstundamálum og veitir leik- og grunnskólum skólaþjónustu og ráðgjöf."
+updatedAt: "2026-12-04T12:40:59.850Z"
 ---
 
 # Menntasvið

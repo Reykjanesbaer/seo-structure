@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/velferdarsvid"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-06-02T14:42:59.116Z"
+metaTitle: "Velferðarsvið | Ráðgjöf og þjónusta"
+metaDescription: "Velferðarsvið Reykjanesbæjar styður börn, fjölskyldur og einstaklinga með fjölbreyttri þjónustu og ráðgjöf sem miðar að auknum lífsgæðum."
+updatedAt: "2026-12-04T12:43:57.727Z"
 ---
 
 # Velferðarsvið

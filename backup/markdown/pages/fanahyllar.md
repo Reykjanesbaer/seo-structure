@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/fanahyllar"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-06-22T15:54:48.243Z"
+metaTitle: "Fánahyllar | Heiðursviðurkenning"
+metaDescription: "Listi yfir fánahylla Reykjanesbæjar ár hvert frá upphafi. Hér má sjá hverjir hafa hlotið þennan heiður og á hvaða ári, allt til ársins 2026."
+updatedAt: "2026-12-04T12:30:43.818Z"
 ---
 
 # Fánahyllar

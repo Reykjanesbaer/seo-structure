@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/fjarmal/utsvar-fasteignagjold-og-
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-28T14:13:29.156Z"
+metaTitle: "Útsvar og fasteignagjöld"
+metaDescription: "Upplýsingar um útsvar, fasteignagjöld og tengd gjöld í Reykjanesbæ. Útsvarsprósentan er 14,97% og fasteignagjöld byggja á fasteignamati."
+updatedAt: "2026-12-04T12:38:46.279Z"
 ---
 
 # Útsvar, fasteignagjöld og tengd gjöld
@@ -30,7 +32,7 @@ Greiðsluseðlar vegna fasteignagjalda birtast eingöngu sem kröfur í banka ne
 
 Hægt er að skrá kreditkort fyrir boðgreiðslur fasteignagjalda hjá innheimtu í síma [421 6700](tel:4216700).
 
-Greiðendur sem eiga rétt á [tekjutengdum afslætti](#media:6abe89300bed54e87b3540a4) sem tekjulágir elli- og örorkulífeyrisþegar þurfa ekki að sækja um hann sérstaklega en allar slíkar upplýsingar eru sóttar rafrænt til ríkisskattstjóra í upphafsálagningu og í lok júní þegar álagningu skatta fyrra árs er lokið.
+Greiðendur sem eiga rétt á [tekjutengdum afslætti](https://reykjanesbaer.payload.is/api/media/file/afslattur-til-tekjulagra-elli-og-ororkulifeyristhega-af-fasteignaskatti-a-arinu-2026.pdf) sem tekjulágir elli- og örorkulífeyrisþegar þurfa ekki að sækja um hann sérstaklega en allar slíkar upplýsingar eru sóttar rafrænt til ríkisskattstjóra í upphafsálagningu og í lok júní þegar álagningu skatta fyrra árs er lokið.
 
 Stofn til útreiknings á tekjutengdum afslætti er tekju- og útsvarsstofn auk fjármagnstekna samkvæmt skattframtali vegna tekna nýliðins árs.
 

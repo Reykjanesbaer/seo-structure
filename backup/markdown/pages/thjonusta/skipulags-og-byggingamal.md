@@ -5,14 +5,16 @@ url: "https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal"
 template: "landing"
 status: "published"
 noindex: false
-updatedAt: "2026-12-01T14:37:28.285Z"
+metaTitle: "Skipulags- og byggingarmál"
+metaDescription: "Skipulags- og byggingarmál í Reykjanesbæ: skipulagsáætlanir, lóðir, byggingarleyfi, eftirlit og gjaldskrá. Finndu upplýsingar fyrir framkvæmdina þína."
+updatedAt: "2026-12-07T10:19:38.316Z"
 ---
 
 # Skipulags- og byggingarmál
 
 Skipulags- og byggingarmál snúa að uppbyggingu, þróun og mótun byggðar í Reykjanesbæ. Hér finnur þú upplýsingar um skipulagsáætlanir, lóðir, byggingarleyfi, eftirlit og gjaldskrár.
 
-- [/thjonusta/skipulags-og-byggingamal/skipulagsmal](/thjonusta/skipulags-og-byggingamal/skipulagsmal)
-- [/thjonusta/skipulags-og-byggingamal/byggingamal](/thjonusta/skipulags-og-byggingamal/byggingamal)
-- [/thjonusta/skipulags-og-byggingamal/lodamal](/thjonusta/skipulags-og-byggingamal/lodamal)
-- [Gjaldskrá skipulags- og byggingarmála](/thjonusta/skipulags-og-byggingamal/gjaldskra-skipulags-og-byggingarmal)
+- [https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/skipulagsmal](https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/skipulagsmal)
+- [https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/byggingamal](https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/byggingamal)
+- [https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/lodamal](https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/lodamal)
+- [Gjaldskrá skipulags- og byggingarmála](https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/gjaldskra-skipulags-og-byggingarmal)

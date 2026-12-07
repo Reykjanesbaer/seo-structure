@@ -5,8 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/barnvaent-sveitarfelag"
 template: "text"
 status: "published"
 noindex: false
-metaDescription: "Reykjanesbær er Barnvænt sveitarfélag UNICEF og vinnur samkvæmt Barnasáttmála Sameinuðu þjóðanna að því að tryggja réttindi, þátttöku og velferð barna"
-updatedAt: "2026-11-20T11:25:48.553Z"
+metaTitle: "Barnvænt sveitarfélag | UNICEF"
+metaDescription: "Reykjanesbær er Barnvænt sveitarfélag UNICEF og vinnur samkvæmt Barnasáttmála Sameinuðu þjóðanna að réttindum, þátttöku og velferð barna."
+updatedAt: "2026-12-04T12:19:21.409Z"
 ---
 
 # Barnvænt sveitarfélag
@@ -27,4 +28,4 @@ Hér fyrir neðan eru tenglar á efni um Barnasáttmála Sameinuðu þjóðanna,
 - [Aðgerðaáætlun Reykjanesbæjar 2023-2025](https://reykjanesbaer.payload.is/api/media/file/adgerdaaaetlun-reykjanesbaejar-barnasattmala-sameinudu-thjodanna.pdf)
 - [Barnvæn sveitarfélög – UNICEF](http://barnvaensveitarfelog.is)
 - [Child Friendly Cities Initiative](https://www.childfriendlycities.org/)
-- [Ungmennaráð Reykjanesbæjar](/stjornsysla/fundargerdir-og-stjornskipulag/nefndir-og-rad/ungmennarad)
+- [Ungmennaráð Reykjanesbæjar](https://www.reykjanesbaer.is/stjornsysla/fundargerdir-og-stjornskipulag/nefndir-og-rad/ungmennarad)

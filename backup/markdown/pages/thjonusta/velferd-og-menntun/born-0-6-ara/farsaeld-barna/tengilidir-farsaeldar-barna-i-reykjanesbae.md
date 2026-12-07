@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/far
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-06-24T14:41:13.283Z"
+metaTitle: "Tengiliðir farsældar barna"
+metaDescription: "Listi yfir tengiliði farsældar barna í skólum Reykjanesbæjar ásamt netföngum. Tengiliður er fyrsti viðkomustaður foreldra og barna."
+updatedAt: "2026-12-04T12:41:32.318Z"
 ---
 
 # Tengiliðir farsældar barna í Reykjanesbæ

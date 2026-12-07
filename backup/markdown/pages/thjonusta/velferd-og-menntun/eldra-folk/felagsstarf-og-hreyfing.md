@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/eldra-folk/felag
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-07-01T10:51:25.486Z"
+metaTitle: "Félagsstarf og hreyfing eldra fólks"
+metaDescription: "Fjölbreytt félagsstarf og hreyfing fyrir eldra fólk í Reykjanesbæ allt árið, aðallega á Nesvöllum en einnig í Virkjun og Reykjaneshöll."
+updatedAt: "2026-12-04T12:43:23.975Z"
 ---
 
 # Félagsstarf og hreyfing
@@ -45,7 +47,7 @@ Félagsstarfið fer að mestu fram í þjónustumiðstöðinni á Nesvöllum, en
 
 Eldra fólk í Reykjanesbæ hefur aðgang að fjölbreyttum möguleikum til hreyfingar og afþreyingar. Fyrir hugmyndir og framboð er líka hægt að skoða [Frístundir.is](http://xn--frstundir-h5a.is/) og velja Reykjanesbæ.
 
-- [Sundlaugar](/thjonusta/velferd-og-menntun/born-0-6-ara/ithrottir-og-tomstundir/sundlaugar)
+- [Sundlaugar](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/ithrottir-og-tomstundir/sundlaugar)
 - [Menningarhúsin og sýningar](https://www.duushus.is/)
 - [Bókasafn](https://visitreykjanesbaer.is/upplifun/menning/bokasafn/)
 - [Hreyfistöðvar](https://visitreykjanesbaer.is/upplifun/utivist/hreyfistodvar/)

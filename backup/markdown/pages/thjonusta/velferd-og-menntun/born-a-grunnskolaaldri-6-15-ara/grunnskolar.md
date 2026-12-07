@@ -5,9 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskol
 template: "landing"
 status: "published"
 noindex: false
-metaTitle: "Grunnskólar í Reykjanesbæ | Umsóknir og skólahverfi"
-metaDescription: "Skoðaðu grunnskóla Reykjanesbæjar og finndu upplýsingar um skólahverfi, skólavist, umsóknir og þjónustu fyrir börn 6–16 ára."
-updatedAt: "2026-11-09T10:44:50.548Z"
+metaTitle: "Grunnskólar | Sjö skólar fyrir 6–16 ára"
+metaDescription: "Í Reykjanesbæ eru sjö grunnskólar fyrir börn 6–16 ára. Kynntu þér skólana, heitan mat í hádeginu og frístund til kl. 16:15."
+updatedAt: "2026-12-04T12:19:23.938Z"
 ---
 
 # Grunnskólar
@@ -18,10 +18,10 @@ updatedAt: "2026-11-09T10:44:50.548Z"
 
 Nemendur sækja skóla eftir skólahverfum. Ef takmarka þarf nemendafjölda hafa börn með lögheimili í hverfinu forgang. Forsjáraðilar sækja um skólavist. Umsóknir utan lögheimilis eru afgreiddar samkvæmt [viðmiðunarreglum Sambands íslenskra sveitarfélaga](https://www.samband.is/grunnskolar).
 
-- Allir grunnskólar — [Allir grunnskólar](/thjonusta/velferd-og-menntun/born-a-grunnskolaaldri-6-15-ara/grunnskolar/grunnskolar-reykjanesbaejar)
-- Frístund — [Frístund](/thjonusta/velferd-og-menntun/born-a-grunnskolaaldri-6-15-ara/fristundaheimili)
-- Umsóknir og skjöl — [Umsóknir og skjöl](/thjonusta/velferd-og-menntun/born-a-grunnskolaaldri-6-15-ara/grunnskolar/grunnskoli-umsoknir-og-skjol)
-- Menntastefnan — [Menntastefnan](/menntastefna-reykjanesbaejar)
+- Allir grunnskólar — [Allir grunnskólar](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskolaaldri-6-15-ara/grunnskolar/grunnskolar-reykjanesbaejar)
+- Frístund — [Frístund](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskolaaldri-6-15-ara/fristundaheimili)
+- Umsóknir og skjöl — [Umsóknir og skjöl](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskolaaldri-6-15-ara/grunnskolar/grunnskoli-umsoknir-og-skjol)
+- Menntastefnan — [Menntastefnan](https://www.reykjanesbaer.is/menntastefna-reykjanesbaejar)
 
 - [Upplýsingar Sambands íslenskra sveitarfélaga um grunnskóla ](https://www.samband.is/grunnskolar)
 

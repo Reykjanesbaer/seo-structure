@@ -12,7 +12,7 @@ updatedAt: "2026-10-06T10:31:47.356Z"
 
 Reykjanesbær tekur ekki á móti viðkvæmum persónugreinanlegum upplýsingum í gegnum tölvupóst.
 
-Vinsamlegast sendið gögn í gegnum skjalamóttöku sveitarfélagsins, sjá [hér](/stjornsysla/skjalamottaka).
+Vinsamlegast sendið gögn í gegnum skjalamóttöku sveitarfélagsins, sjá [hér](https://www.reykjanesbaer.is/stjornsysla/skjalamottaka).
 
 Þessi tölvupóstur og viðhengi hans gætu innihaldið trúnaðarupplýsingar eingöngu ætlaðar þeim sem hann er stílaður á.
 

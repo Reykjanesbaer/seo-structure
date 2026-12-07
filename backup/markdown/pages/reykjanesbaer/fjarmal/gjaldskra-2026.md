@@ -5,9 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/fjarmal/gjaldskra-2026"
 template: "text"
 status: "published"
 noindex: false
-metaTitle: "Gjaldskrá Reykjanesbæjar | Yfirlit yfir gjöld og þjónustu"
-metaDescription: "Skoðaðu gildandi gjaldskrá Reykjanesbæjar. Gjaldskráin er endurskoðuð árlega og uppfærð um áramót samhliða fjárhagsáætlun."
-updatedAt: "2026-11-09T12:49:31.752Z"
+metaTitle: "Gjaldskrá 2026 | Gjöld fyrir þjónustu"
+metaDescription: "Gildandi gjaldskrá Reykjanesbæjar fyrir árið 2026 með gjöldum fyrir þjónustu sveitarfélagsins. Gjaldskráin er endurskoðuð árlega og tekur gildi um áramót."
+updatedAt: "2026-12-04T12:18:48.687Z"
 ---
 
 # Gjaldskrá 2026
@@ -36,7 +36,7 @@ Til að fá afslátt vegna örorku, aldurs eða náms þarf að framvísa stafr�
 
 ### Gjaldskrá leikskóla í Reykjanesbæ
 
-**Tímagjald, dæmi:** Ef barn er 8 klst. á dag í leikskóla er tímagjaldið fyrir mánuðinn 4.577 kr. x 8 = 36.616 kr. Ofan á tímagjald leggst síðan matargjald.  Sjá einnig [reiknivél leikskólagjalda](/reiknivel-leikskolagjalda).
+**Tímagjald, dæmi:** Ef barn er 8 klst. á dag í leikskóla er tímagjaldið fyrir mánuðinn 4.577 kr. x 8 = 36.616 kr. Ofan á tímagjald leggst síðan matargjald.  Sjá einnig [reiknivél leikskólagjalda](https://www.reykjanesbaer.is/reiknivel-leikskolagjalda).
 
 | **Þjónusta** | **Gjald** |
 | --- | --- |

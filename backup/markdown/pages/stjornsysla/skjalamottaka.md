@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/stjornsysla/skjalamottaka"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-07-29T14:31:26.263Z"
+metaTitle: "Skjalamóttaka | Senda skjöl örugglega"
+metaDescription: "Sendu skjöl á öruggan og rafrænan hátt til Reykjanesbæjar í gegnum Signet. Skjaladeild tekur við öllum skjölum og skráir þau formlega í skjalakerfi."
+updatedAt: "2026-12-04T12:39:18.046Z"
 ---
 
 # Skjalamóttaka

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/ungmenni-16-18-ara/studningsthjonusta-vid-ung
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-05-11T15:49:21.340Z"
+metaTitle: "Stuðningsþjónusta við ungmenni 16–18 ára"
+metaDescription: "Reykjanesbær veitir ungmennum 16–18 ára og fjölskyldum stuðning vegna félagslegra aðstæðna, álags, veikinda eða fötlunar. Bókaðu viðtal."
+updatedAt: "2026-12-04T12:43:49.959Z"
 ---
 
 # Stuðningsþjónusta við ungmenni og fjölskyldur

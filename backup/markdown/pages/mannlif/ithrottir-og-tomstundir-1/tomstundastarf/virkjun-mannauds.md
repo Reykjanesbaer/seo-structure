@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/ithrottir-og-tomstundir-1/tomstundast
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-06T11:06:29.508Z"
+metaTitle: "Virkjun mannauðs | Félagsstarf 18 ára+"
+metaDescription: "Virkjun mannauðs er tómstunda- og félagsmiðstöð í Reykjanesbæ fyrir 18 ára og eldri með fjölbreytta afþreyingu og félagsstarf fyrir alla."
+updatedAt: "2026-12-04T12:32:28.142Z"
 ---
 
 # Virkjun mannauðs

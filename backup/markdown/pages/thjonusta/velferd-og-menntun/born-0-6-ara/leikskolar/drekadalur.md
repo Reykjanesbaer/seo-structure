@@ -5,9 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/lei
 template: "text"
 status: "published"
 noindex: false
-metaTitle: "Leikskólinn Drekadalur"
-metaDescription: "Leikskólinn Drekadalur er nýlegur sex deilda leikskóli hjá Reykjanesbæ sem opnaði í ágúst 2024. Nafnið á leikskólanum okkar Drekadalur er til þess fallið að ýta undir ímyndunarafl og sköpunargleði barnanna og hjálpa starfsfólki."
-updatedAt: "2026-11-25T11:55:54.529Z"
+metaTitle: "Leikskólinn Drekadalur | Innri-Njarðvík"
+metaDescription: "Drekadalur er leikskóli í Dalshverfi í Innri-Njarðvík sem tók til starfa í ágúst 2024. Gildin eru gleði, leikur, virðing og hugrekki. Opið kl. 7:45–16:15."
+updatedAt: "2026-12-04T12:18:44.282Z"
 ---
 
 # Leikskólinn Drekadalur
@@ -78,6 +78,6 @@ Leikskólinn vinnur að þróunarverkefninu „Málþroski og hljóðkerfisvitun
 
 ### Menntastefna Reykjanesbæjar
 
-Starf Drekadals tekur mið af [menntastefnu Reykjanesbæjar](/menntastefna-reykjanesbaejar) 2021-2030, þar sem lögð er áhersla á að öll börn fái að njóta öryggis, vellíðanar og jöfn tækifæri til náms og þroska.
+Starf Drekadals tekur mið af [menntastefnu Reykjanesbæjar](https://www.reykjanesbaer.is/menntastefna-reykjanesbaejar) 2021-2030, þar sem lögð er áhersla á að öll börn fái að njóta öryggis, vellíðanar og jöfn tækifæri til náms og þroska.
 
 Við vinnum að því að skapa samfélag þar sem hver einstaklingur fær tækifæri til að rækta hæfileika sína, styrkleika og áhuga í umhverfi sem einkennist af trausti, gleði og virðingu.

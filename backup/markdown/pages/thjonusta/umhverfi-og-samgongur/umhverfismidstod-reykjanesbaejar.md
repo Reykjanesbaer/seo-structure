@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/umhverfi-og-samgongur/umhverfismids
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-23T15:58:02.450Z"
+metaTitle: "Umhverfismiðstöð Reykjanesbæjar"
+metaDescription: "Umhverfismiðstöð Reykjanesbæjar við Fitjabraut 1c sinnir viðhaldi opinna svæða og innviða. Opið mán.–fim. kl. 7–16 og fös. kl. 7–12:30. Sími 420 3200."
+updatedAt: "2026-12-04T12:41:19.519Z"
 ---
 
 # Umhverfismiðstöð Reykjanesbæjar

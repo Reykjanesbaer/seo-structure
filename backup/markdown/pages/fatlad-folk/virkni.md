@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/fatlad-folk/virkni"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-07-01T08:37:23.251Z"
+metaTitle: "Virkni og endurhæfing"
+metaDescription: "Úrræði í Reykjanesbæ fyrir fólk sem þarf endurhæfingu eða stuðning til að komast í virkni, nám eða vinnu, t.d. Björgin og Hæfingarstöðin."
+updatedAt: "2026-12-04T12:30:54.920Z"
 ---
 
 # Virkni og endurhæfing
@@ -14,7 +16,7 @@ Fólk getur á mismunandi tímum þurft endurhæfingu eða stuðning til að kom
 
 ## Virkniúrræði fyrir fatlað fólk
 
-- Hæfingarstöðin — [Hæfingarstöðin](/fatlad-folk/virkni/haefingarstodin): Dagþjónusta fyrir fatlað fólk þar sem áhersla er lögð á hæfingu, sjálfstæði og atvinnutengda færni. Hæfingarstöðin býður upp á einstaklingsmiðaða þjónustu og fjölbreytt verkefni.
+- Hæfingarstöðin — [Hæfingarstöðin](https://www.reykjanesbaer.is/fatlad-folk/virkni/haefingarstodin): Dagþjónusta fyrir fatlað fólk þar sem áhersla er lögð á hæfingu, sjálfstæði og atvinnutengda færni. Hæfingarstöðin býður upp á einstaklingsmiðaða þjónustu og fjölbreytt verkefni.
 - Björgin – geðræktarmiðstöð Suðurnesja — [Bjorgin.is](https://www.bjorgin.is/): Endurhæfing og athvarf fyrir fólk með geðheilsuvanda. Þar er boðið upp á ráðgjöf, endurhæfingu og félagslegt athvarf án tilvísunar.
 
 *Tenglar*

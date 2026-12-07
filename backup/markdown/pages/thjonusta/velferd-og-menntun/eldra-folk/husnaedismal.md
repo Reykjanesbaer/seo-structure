@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/eldra-folk/husna
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-10-15T13:20:48.646Z"
+metaTitle: "Húsnæðisúrræði | Félagslegt húsnæði"
+metaDescription: "Húsnæðisúrræði í Reykjanesbæ, m.a. félagslegt leiguhúsnæði. Sjáðu hvernig sótt er um á Mínum síðum og hvaða gögnum þarf að skila með umsókn."
+updatedAt: "2026-12-04T12:43:29.683Z"
 ---
 
 # Húsnæðisúrræði í Reykjanesbæ

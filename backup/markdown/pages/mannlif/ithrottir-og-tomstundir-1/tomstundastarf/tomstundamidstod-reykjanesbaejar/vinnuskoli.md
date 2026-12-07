@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/ithrottir-og-tomstundir-1/tomstundast
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-07-28T14:15:14.460Z"
+metaTitle: "Vinnuskóli | Sumarstarf fyrir ungmenni"
+metaDescription: "Vinnuskóli Reykjanesbæjar er sumarstarf fyrir ungmenni sem felst í fegrun umhverfisins og veitir ungmennum fyrstu reynslu á vinnumarkaði."
+updatedAt: "2026-12-04T12:32:25.567Z"
 ---
 
 # Vinnuskóli Reykjanesbæjar
@@ -69,6 +71,6 @@ Facebook: Vinnuskóli Reykjanesbæjar Instagram: vinnuskolireykjanesbaejar
 
 ## Tenglar
 
-- [/vinnuskoli/laun-og-launagreidslur](/vinnuskoli/laun-og-launagreidslur)
-- [/vinnuskoli/algengar-spurningar-um-vinnuskolann](/vinnuskoli/algengar-spurningar-um-vinnuskolann)
-- [/vinnuskoli/studningur-i-vinnuskolanum](/vinnuskoli/studningur-i-vinnuskolanum)
+- [https://www.reykjanesbaer.is/vinnuskoli/laun-og-launagreidslur](https://www.reykjanesbaer.is/vinnuskoli/laun-og-launagreidslur)
+- [https://www.reykjanesbaer.is/vinnuskoli/algengar-spurningar-um-vinnuskolann](https://www.reykjanesbaer.is/vinnuskoli/algengar-spurningar-um-vinnuskolann)
+- [https://www.reykjanesbaer.is/vinnuskoli/studningur-i-vinnuskolanum](https://www.reykjanesbaer.is/vinnuskoli/studningur-i-vinnuskolanum)

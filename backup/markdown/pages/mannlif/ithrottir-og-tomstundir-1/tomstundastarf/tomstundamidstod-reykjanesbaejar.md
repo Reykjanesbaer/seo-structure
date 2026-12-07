@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/ithrottir-og-tomstundir-1/tomstundast
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-11-23T11:04:10.692Z"
+metaTitle: "Tómstundamiðstöð Reykjanesbæjar"
+metaDescription: "Tómstundamiðstöð Reykjanesbæjar rekur félagsmiðstöðvarnar Fjörheima, Vinnuskólann og fleiri verkefni fyrir börn og ungmenni í bænum."
+updatedAt: "2026-12-04T12:31:21.323Z"
 ---
 
 # Tómstundamiðstöð Reykjanesbæjar

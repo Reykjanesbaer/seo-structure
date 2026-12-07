@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskol
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-12T10:33:50.621Z"
+metaTitle: "Stuðningsþjónusta við börn 6–16 ára"
+metaDescription: "Reykjanesbær veitir grunnskólabörnum og fjölskyldum þeirra stuðning vegna félagslegra aðstæðna, álags, veikinda eða fötlunar. Bókaðu viðtal."
+updatedAt: "2026-12-04T12:43:10.865Z"
 ---
 
 # Stuðningsþjónusta við börn 6-16 ára og fjölskyldur

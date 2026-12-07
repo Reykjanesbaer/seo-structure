@@ -3262,7 +3262,7 @@
   },
   {
     "createdAt": "2026-04-21T10:54:13.506Z",
-    "updatedAt": "2026-06-18T13:31:25.302Z",
+    "updatedAt": "2026-12-07T16:17:37.998Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Skipulagsmál",
     "updatedBy": "69df93faf0eee8e848fba213",
@@ -3282,8 +3282,9 @@
     },
     "folder": "69cd231bac4b57ad9679447d",
     "thumbnailURL": null,
-    "id": "69e75755b460dbcb097a09d9",
-    "decorative": false
+    "alt": "Teiknuð mynd af manni sem ber stórar skipulagsteikningar og líkan af fjölbýlishúsi",
+    "decorative": false,
+    "id": "69e75755b460dbcb097a09d9"
   },
   {
     "createdAt": "2026-04-21T10:56:28.385Z",
@@ -3842,7 +3843,7 @@
   },
   {
     "createdAt": "2026-04-21T13:22:51.474Z",
-    "updatedAt": "2026-06-18T13:30:48.471Z",
+    "updatedAt": "2026-12-07T16:17:40.058Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Lóðamál löguð mynd",
     "updatedBy": "69df93faf0eee8e848fba213",
@@ -3862,8 +3863,9 @@
     },
     "folder": "69cd231bac4b57ad9679447d",
     "thumbnailURL": null,
-    "id": "69e77a2b6082fb734ffd205f",
-    "decorative": false
+    "alt": "Teiknuð mynd af hendi sem teiknar hús í landslagi á spjaldtölvu",
+    "decorative": false,
+    "id": "69e77a2b6082fb734ffd205f"
   },
   {
     "createdAt": "2026-04-21T13:28:53.959Z",
@@ -29118,7 +29120,7 @@
   },
   {
     "createdAt": "2026-11-10T11:28:13.809Z",
-    "updatedAt": "2026-11-10T11:28:13.809Z",
+    "updatedAt": "2026-12-07T16:09:45.805Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Bær tækifæranna - skipulagsmal",
     "updatedBy": "69df93faf0eee8e848fba213",
@@ -29149,9 +29151,10 @@
         "filename": "baer-taekifaeranna-skipulagsmal-2000x1334.png"
       }
     },
-    "id": "6af2ffcd89ab3e6593637d89",
+    "alt": "Byggingarkrani og vörubíll á framkvæmdasvæði í nýbyggingarhverfi",
     "decorative": false,
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/baer-taekifaeranna-skipulagsmal-400x267.png"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/baer-taekifaeranna-skipulagsmal-400x267.png",
+    "id": "6af2ffcd89ab3e6593637d89"
   },
   {
     "createdAt": "2026-11-10T15:27:10.408Z",
@@ -31174,11 +31177,11 @@
   },
   {
     "createdAt": "2026-12-03T14:01:03.990Z",
-    "updatedAt": "2026-12-03T14:01:03.990Z",
+    "updatedAt": "2026-12-07T16:09:02.598Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Fischersreitur",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir fischersreit 1",
+    "alt": "Loftmynd af Fischersreit við Hafnargötu í Reykjanesbæ: opið svæði afmarkað steinhleðslum milli eldri húsa, smábátahöfn og sjór í baksýn",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1169139b88244b4d0a3a95",
     "url": "https://reykjanesbaer.payload.is/api/media/file/fischersreitur.jpg",
@@ -31207,16 +31210,16 @@
         "filename": "fischersreitur-2000x1500.jpg"
       }
     },
-    "id": "6b11761fb573d4708a188571",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fischersreitur-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fischersreitur-400x300.jpg",
+    "id": "6b11761fb573d4708a188571"
   },
   {
     "createdAt": "2026-12-03T14:02:42.490Z",
-    "updatedAt": "2026-12-03T14:02:42.490Z",
+    "updatedAt": "2026-12-07T16:09:04.102Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Fischersreitur loftmynd 2",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir fischersreit ",
+    "alt": "Fischersreitur séður beint ofan frá: opið svæði afmarkað steinhleðslum, umkringt eldri byggingum",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1169139b88244b4d0a3a95",
     "url": "https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-2.jpg",
@@ -31245,16 +31248,16 @@
         "filename": "fischersreitur-loftmynd-2-2000x1500.jpg"
       }
     },
-    "id": "6b117682b573d4708a1887c1",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-2-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-2-400x300.jpg",
+    "id": "6b117682b573d4708a1887c1"
   },
   {
     "createdAt": "2026-12-03T14:03:51.682Z",
-    "updatedAt": "2026-12-03T14:03:51.682Z",
+    "updatedAt": "2026-12-07T16:09:06.037Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "fischersreitur loftmynd 3",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir fischersreit",
+    "alt": "Loftmynd af Fischersreit við hringtorg á Hafnargötu, með íbúðabyggð Keflavíkur í bakgrunni",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1169139b88244b4d0a3a95",
     "url": "https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-3.jpg",
@@ -31283,16 +31286,16 @@
         "filename": "fischersreitur-loftmynd-3-2000x1500.jpg"
       }
     },
-    "id": "6b1176c7b573d4708a188895",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-3-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-3-400x300.jpg",
+    "id": "6b1176c7b573d4708a188895"
   },
   {
     "createdAt": "2026-12-03T14:30:22.981Z",
-    "updatedAt": "2026-12-03T14:30:22.982Z",
+    "updatedAt": "2026-12-07T16:09:07.389Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Fischersreitur loftmynd 4",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir fischersreit",
+    "alt": "Loftmynd þar sem afmörkun Fischersreits við Hafnargötu er merkt með bláum lit",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1169139b88244b4d0a3a95",
     "url": "https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-4.png",
@@ -31321,16 +31324,16 @@
         "filename": "fischersreitur-loftmynd-4-1448x1086.png"
       }
     },
-    "id": "6b117cfe6ac722c57d6f8b1d",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-4-400x300.png"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fischersreitur-loftmynd-4-400x300.png",
+    "id": "6b117cfe6ac722c57d6f8b1d"
   },
   {
     "createdAt": "2026-12-03T14:39:40.961Z",
-    "updatedAt": "2026-12-03T14:39:40.961Z",
+    "updatedAt": "2026-12-07T16:09:18.591Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Keilir loftmynd 1",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir keili",
+    "alt": "Loftmynd af Grænásbraut 910 á Ásbrú, húsnæði kenndu við Keili, við gatnamót Flugvallarbrautar og Grænásbrautar",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b117eec6ac722c57d6f8f7c",
     "url": "https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-1.jpg",
@@ -31359,16 +31362,16 @@
         "filename": "keilir-loftmynd-1-2000x1500.jpg"
       }
     },
-    "id": "6b117f2c6ac722c57d6f8fe2",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-1-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-1-400x300.jpg",
+    "id": "6b117f2c6ac722c57d6f8fe2"
   },
   {
     "createdAt": "2026-12-03T14:44:13.961Z",
-    "updatedAt": "2026-12-03T14:44:13.962Z",
+    "updatedAt": "2026-12-07T16:09:21.156Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "keilir loftmynd 2",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir keili",
+    "alt": "Loftmynd af húsnæðinu að Grænásbraut 910 á Ásbrú og nærliggjandi byggð í vetrarbirtu",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b117eec6ac722c57d6f8f7c",
     "url": "https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-2.jpg",
@@ -31397,8 +31400,8 @@
         "filename": "keilir-loftmynd-2-2000x1500.jpg"
       }
     },
-    "id": "6b11803d6ac722c57d6f9387",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-2-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-2-400x300.jpg",
+    "id": "6b11803d6ac722c57d6f9387"
   },
   {
     "createdAt": "2026-12-03T14:45:07.956Z",
@@ -31478,11 +31481,11 @@
   },
   {
     "createdAt": "2026-12-03T14:46:09.936Z",
-    "updatedAt": "2026-12-03T14:46:09.936Z",
+    "updatedAt": "2026-12-07T16:09:22.182Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "keilir loftmynd 4",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir keili",
+    "alt": "Loftmynd af Grænásbraut 910 á Ásbrú með Ásbrúarhverfi í bakgrunni",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b117eec6ac722c57d6f8f7c",
     "url": "https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-4.jpg",
@@ -31511,16 +31514,16 @@
         "filename": "keilir-loftmynd-4-2000x1500.jpg"
       }
     },
-    "id": "6b1180b16ac722c57d6f9546",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-4-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/keilir-loftmynd-4-400x300.jpg",
+    "id": "6b1180b16ac722c57d6f9546"
   },
   {
     "createdAt": "2026-12-03T15:17:40.684Z",
-    "updatedAt": "2026-12-03T15:17:40.685Z",
+    "updatedAt": "2026-12-07T16:08:58.798Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Vellir 14 og 18 mynd 1",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir vallarsvæði",
+    "alt": "Loftmynd af lóðunum að Flugvöllum 14 og 18 í Reykjanesbæ: snævi þakinn æfingavöllur umkringdur atvinnuhúsnæði og bílastæðum, sjór í baksýn",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1187e26ac722c57d6fa21f",
     "url": "https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18-mynd-1.jpg",
@@ -31549,16 +31552,16 @@
         "filename": "vellir-14-og-18-mynd-1-2000x1500.jpg"
       }
     },
-    "id": "6b1188146ac722c57d6fa283",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18-mynd-1-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18-mynd-1-400x300.jpg",
+    "id": "6b1188146ac722c57d6fa283"
   },
   {
     "createdAt": "2026-12-03T15:19:57.337Z",
-    "updatedAt": "2026-12-03T15:19:57.338Z",
+    "updatedAt": "2026-12-07T16:09:00.456Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Vellir 14 og 18 mynd 2",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir vallarsvæði",
+    "alt": "Loftmynd af lóðunum að Flugvöllum 14 og 18: afgirtur æfingavöllur milli atvinnuhúsa og bílastæða",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1187e26ac722c57d6fa21f",
     "url": "https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18-mynd-2.jpg",
@@ -31587,8 +31590,8 @@
         "filename": "vellir-14-og-18-mynd-2-2000x1500.jpg"
       }
     },
-    "id": "6b11889d6ac722c57d6fa481",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18-mynd-2-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18-mynd-2-400x300.jpg",
+    "id": "6b11889d6ac722c57d6fa481"
   },
   {
     "createdAt": "2026-12-03T15:22:34.550Z",
@@ -31630,11 +31633,11 @@
   },
   {
     "createdAt": "2026-12-03T15:23:33.761Z",
-    "updatedAt": "2026-12-03T15:23:33.761Z",
+    "updatedAt": "2026-12-07T16:09:01.567Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "vellir 14 og 18",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir vallarsvæði",
+    "alt": "Loftmynd af Flugvöllum 14 og 18 í sólarlagi: æfingavöllurinn fyrir aftan atvinnuhúsnæði og bílastæði",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1187e26ac722c57d6fa21f",
     "url": "https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18.jpg",
@@ -31663,16 +31666,16 @@
         "filename": "vellir-14-og-18-2000x1500.jpg"
       }
     },
-    "id": "6b1189756ac722c57d6fa770",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18-400x300.jpg",
+    "id": "6b1189756ac722c57d6fa770"
   },
   {
     "createdAt": "2026-12-03T15:31:11.891Z",
-    "updatedAt": "2026-12-03T15:31:11.891Z",
+    "updatedAt": "2026-12-07T16:09:23.563Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "fitjabraut 1c mynd 1",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir fitjabraut 1c",
+    "alt": "Loftmynd af Fitjabraut 1C í Reykjanesbæ: stálgrindarhús umhverfismiðstöðvar bæjarins á afgirtri athafnalóð",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b118b026ac722c57d6fad85",
     "url": "https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-1.jpg",
@@ -31701,16 +31704,16 @@
         "filename": "fitjabraut-1c-mynd-1-2000x1500.jpg"
       }
     },
-    "id": "6b118b3f6ac722c57d6fadf1",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-1-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-1-400x300.jpg",
+    "id": "6b118b3f6ac722c57d6fadf1"
   },
   {
     "createdAt": "2026-12-03T15:40:21.047Z",
-    "updatedAt": "2026-12-03T15:40:21.048Z",
+    "updatedAt": "2026-12-07T16:09:27.870Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "fitjabraut 1c merkt með bláu",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir fitjabraut 1c með blárri merkingu",
+    "alt": "Loftmynd þar sem lóð og hús að Fitjabraut 1C eru merkt með bláum lit",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b118b026ac722c57d6fad85",
     "url": "https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-merkt-med-blau.png",
@@ -31739,16 +31742,16 @@
         "filename": "fitjabraut-1c-merkt-med-blau-1448x1086.png"
       }
     },
-    "id": "6b118d656ac722c57d6fb2b0",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-merkt-med-blau-400x300.png"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-merkt-med-blau-400x300.png",
+    "id": "6b118d656ac722c57d6fb2b0"
   },
   {
     "createdAt": "2026-12-03T15:43:05.792Z",
-    "updatedAt": "2026-12-03T15:43:05.792Z",
+    "updatedAt": "2026-12-07T16:09:24.692Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "fitjabraut 1c mynd 2",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir fitjabraut 1c",
+    "alt": "Loftmynd af athafnasvæðinu við Fitjabraut 1C, umhverfismiðstöðin og nærliggjandi atvinnuhúsnæði",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b118b026ac722c57d6fad85",
     "url": "https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-2.jpg",
@@ -31777,16 +31780,16 @@
         "filename": "fitjabraut-1c-mynd-2-2000x1500.jpg"
       }
     },
-    "id": "6b118e096ac722c57d6fb4fe",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-2-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-2-400x300.jpg",
+    "id": "6b118e096ac722c57d6fb4fe"
   },
   {
     "createdAt": "2026-12-03T15:45:20.654Z",
-    "updatedAt": "2026-12-03T15:45:20.654Z",
+    "updatedAt": "2026-12-07T16:09:25.724Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "fitjabraut 1c mynd 3",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir fitjabraut 1c",
+    "alt": "Loftmynd yfir atvinnusvæðið við Fitjabraut 1C með höfn og sjó í baksýn",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b118b026ac722c57d6fad85",
     "url": "https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-3.jpg",
@@ -31815,16 +31818,16 @@
         "filename": "fitjabraut-1c-mynd-3-2000x1500.jpg"
       }
     },
-    "id": "6b118e906ac722c57d6fb6ad",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-3-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/fitjabraut-1c-mynd-3-400x300.jpg",
+    "id": "6b118e906ac722c57d6fb6ad"
   },
   {
     "createdAt": "2026-12-03T15:56:18.187Z",
-    "updatedAt": "2026-12-03T15:56:18.187Z",
+    "updatedAt": "2026-12-07T16:09:43.211Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Færanlegt skólahúsnæði á malarvellinum til sölu 2",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir færanlegt skólahúsnæði á malarvellinum",
+    "alt": "Færanlega skólahúsnæðið á malarvellinum séð beint ofan frá: samtengdar húseiningar",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1190d36ac722c57d6fbc8d",
     "url": "https://reykjanesbaer.payload.is/api/media/file/faeranlegt-skolahusnaedi-a-malarvellinum-til-solu-2.jpg",
@@ -31853,16 +31856,16 @@
         "filename": "faeranlegt-skolahusnaedi-a-malarvellinum-til-solu-2-2000x1500.jpg"
       }
     },
-    "id": "6b1191226ac722c57d6fbd04",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/faeranlegt-skolahusnaedi-a-malarvellinum-til-solu-2-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/faeranlegt-skolahusnaedi-a-malarvellinum-til-solu-2-400x300.jpg",
+    "id": "6b1191226ac722c57d6fbd04"
   },
   {
     "createdAt": "2026-12-03T15:57:37.988Z",
-    "updatedAt": "2026-12-03T15:57:37.988Z",
+    "updatedAt": "2026-12-07T16:09:41.266Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Færanlegt skólahúsnæði á malarvellinum til sölu mynd 1",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir færanlegt skólahúsnæði á malarvellinum",
+    "alt": "Loftmynd af færanlegu skólahúsnæði á malarvellinum í Keflavík, umkringt íbúðabyggð",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1190d36ac722c57d6fbc8d",
     "url": "https://reykjanesbaer.payload.is/api/media/file/faeranlegt-skolahusnaedi-a-malarvellinum-til-solu-mynd-1.jpg",
@@ -31891,16 +31894,16 @@
         "filename": "faeranlegt-skolahusnaedi-a-malarvellinum-til-solu-mynd-1-2000x1500.jpg"
       }
     },
-    "id": "6b1191716ac722c57d6fbed2",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/faeranlegt-skolahusnaedi-a-malarvellinum-til-solu-mynd-1-400x300.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/faeranlegt-skolahusnaedi-a-malarvellinum-til-solu-mynd-1-400x300.jpg",
+    "id": "6b1191716ac722c57d6fbed2"
   },
   {
     "createdAt": "2026-12-03T16:24:37.979Z",
-    "updatedAt": "2026-12-03T16:24:37.979Z",
+    "updatedAt": "2026-12-07T16:09:44.540Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Færanlegar kennslustofur við Akurskóla til sölu",
     "decorative": false,
-    "alt": "Akurskóli",
+    "alt": "Akurskóli í Reykjanesbæ með leiksvæði og girðingu í forgrunni",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1197966ac722c57d6fd32f",
     "url": "https://reykjanesbaer.payload.is/api/media/file/faeranlegar-kennslustofur-vid-akurskola-til-solu.png",
@@ -31929,16 +31932,16 @@
         "filename": "faeranlegar-kennslustofur-vid-akurskola-til-solu-2000x1334.png"
       }
     },
-    "id": "6b1197c56ac722c57d6fd365",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/faeranlegar-kennslustofur-vid-akurskola-til-solu-400x267.png"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/faeranlegar-kennslustofur-vid-akurskola-til-solu-400x267.png",
+    "id": "6b1197c56ac722c57d6fd365"
   },
   {
     "createdAt": "2026-12-03T16:28:32.583Z",
-    "updatedAt": "2026-12-03T16:28:32.584Z",
+    "updatedAt": "2026-12-07T16:09:39.777Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Iðavellir 7B búningsaðstaða til sölu",
     "decorative": false,
-    "alt": "Iðavellir 7B búningsaðstaða hús",
+    "alt": "Loftmynd af svæðinu við Iðavelli 7B þar sem húsið er merkt með bláum lit við hlið knattspyrnuvallar",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1198936ac722c57d6fd4f2",
     "url": "https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu.png",
@@ -31967,16 +31970,16 @@
         "filename": "idavellir-7b-buningsadstada-til-solu-1448x1086.png"
       }
     },
-    "id": "6b1198b06ac722c57d6fd57a",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu-400x300.png"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu-400x300.png",
+    "id": "6b1198b06ac722c57d6fd57a"
   },
   {
     "createdAt": "2026-12-03T16:30:23.282Z",
-    "updatedAt": "2026-12-03T16:30:23.282Z",
+    "updatedAt": "2026-12-07T16:09:37.637Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Iðavellir 7B búningsaðstaða til sölu",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir Iðavelli 7B",
+    "alt": "Loftmynd af Iðavöllum 7B: einnar hæðar hús með rauðu þaki, áður búningsaðstaða við knattspyrnuvöll, umkringt bílastæðum",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1198936ac722c57d6fd4f2",
     "url": "https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu.jpg",
@@ -32005,16 +32008,16 @@
         "filename": "idavellir-7b-buningsadstada-til-solu-1685x1124.jpg"
       }
     },
-    "id": "6b11991f6ac722c57d6fd67d",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu-400x267.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu-400x267.jpg",
+    "id": "6b11991f6ac722c57d6fd67d"
   },
   {
     "createdAt": "2026-12-03T16:34:49.802Z",
-    "updatedAt": "2026-12-03T16:34:49.802Z",
+    "updatedAt": "2026-12-07T16:09:38.705Z",
     "tenant": "69c408ff576900494461aa30",
     "title": "Iðavellir 7B – búningsaðstaða til sölu",
     "decorative": false,
-    "alt": "Loftmynd sem sýnir fischersreit Iðavelli 7B – búningsaðstaða",
+    "alt": "Iðavellir 7B séð úr lofti: lágreist hús með rauðu þaki við snævi þakinn völl og bílastæði",
     "updatedBy": "69df93faf0eee8e848fba213",
     "folder": "6b1198936ac722c57d6fd4f2",
     "url": "https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu-1.jpg",
@@ -32043,7 +32046,173 @@
         "filename": "idavellir-7b-buningsadstada-til-solu-1-1846x1294.jpg"
       }
     },
-    "id": "6b119a296ac722c57d6fdb77",
-    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu-1-400x280.jpg"
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/idavellir-7b-buningsadstada-til-solu-1-400x280.jpg",
+    "id": "6b119a296ac722c57d6fdb77"
+  },
+  {
+    "createdAt": "2026-12-04T12:52:48.666Z",
+    "updatedAt": "2026-12-04T12:52:48.667Z",
+    "tenant": "69c408ff576900494461aa30",
+    "title": "jólabingo bókasafn auglýsing",
+    "decorative": false,
+    "alt": "auglýsing fyrir jólalestrarbingo",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "folder": "69d4e0346fd60b23d5cecef1",
+    "url": "https://reykjanesbaer.payload.is/api/media/file/jolabingo-bokasafn-auglysing.png",
+    "filename": "jolabingo-bokasafn-auglysing.png",
+    "mimeType": "image/png",
+    "filesize": 2098273,
+    "width": 2000,
+    "height": 1200,
+    "focalX": 50,
+    "focalY": 50,
+    "sizes": {
+      "thumbnail": {
+        "url": "https://reykjanesbaer.payload.is/api/media/file/jolabingo-bokasafn-auglysing-400x240.png",
+        "width": 400,
+        "height": 240,
+        "mimeType": "image/png",
+        "filesize": 109400,
+        "filename": "jolabingo-bokasafn-auglysing-400x240.png"
+      },
+      "web": {
+        "url": "https://reykjanesbaer.payload.is/api/media/file/jolabingo-bokasafn-auglysing-2000x1200.png",
+        "width": 2000,
+        "height": 1200,
+        "mimeType": "image/png",
+        "filesize": 2098273,
+        "filename": "jolabingo-bokasafn-auglysing-2000x1200.png"
+      }
+    },
+    "id": "6b12b7a06ac722c57d710cfb",
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/jolabingo-bokasafn-auglysing-400x240.png"
+  },
+  {
+    "createdAt": "2026-12-04T13:01:15.109Z",
+    "updatedAt": "2026-12-04T13:01:15.109Z",
+    "tenant": "69c408ff576900494461aa30",
+    "title": "Visit",
+    "decorative": false,
+    "alt": "jólaþorp",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "folder": "69d4e0346fd60b23d5cecef1",
+    "url": "https://reykjanesbaer.payload.is/api/media/file/visit.png",
+    "filename": "visit.png",
+    "mimeType": "image/png",
+    "filesize": 6044217,
+    "width": 2000,
+    "height": 1200,
+    "focalX": 50,
+    "focalY": 50,
+    "sizes": {
+      "thumbnail": {
+        "url": "https://reykjanesbaer.payload.is/api/media/file/visit-400x240.png",
+        "width": 400,
+        "height": 240,
+        "mimeType": "image/png",
+        "filesize": 261884,
+        "filename": "visit-400x240.png"
+      },
+      "web": {
+        "url": "https://reykjanesbaer.payload.is/api/media/file/visit-2000x1200.png",
+        "width": 2000,
+        "height": 1200,
+        "mimeType": "image/png",
+        "filesize": 6044217,
+        "filename": "visit-2000x1200.png"
+      }
+    },
+    "id": "6b12b99b6ac722c57d7117e4",
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/visit-400x240.png"
+  },
+  {
+    "createdAt": "2026-12-04T13:04:44.027Z",
+    "updatedAt": "2026-12-04T13:04:44.027Z",
+    "tenant": "69c408ff576900494461aa30",
+    "title": "adventa_visit",
+    "decorative": false,
+    "alt": "lesið bókina aðventa á bókasafninu",
+    "updatedBy": "6a3a8e98c235c5dcf73a5d9b",
+    "folder": "69d4e0346fd60b23d5cecef1",
+    "url": "https://reykjanesbaer.payload.is/api/media/file/adventavisit.png",
+    "filename": "adventavisit.png",
+    "mimeType": "image/png",
+    "filesize": 4468065,
+    "width": 2000,
+    "height": 1200,
+    "focalX": 50,
+    "focalY": 50,
+    "sizes": {
+      "thumbnail": {
+        "url": "https://reykjanesbaer.payload.is/api/media/file/adventavisit-400x240.png",
+        "width": 400,
+        "height": 240,
+        "mimeType": "image/png",
+        "filesize": 215439,
+        "filename": "adventavisit-400x240.png"
+      },
+      "web": {
+        "url": "https://reykjanesbaer.payload.is/api/media/file/adventavisit-2000x1200.png",
+        "width": 2000,
+        "height": 1200,
+        "mimeType": "image/png",
+        "filesize": 4468065,
+        "filename": "adventavisit-2000x1200.png"
+      }
+    },
+    "id": "6b12ba6c6ac722c57d711ba1",
+    "thumbnailURL": "https://reykjanesbaer.payload.is/api/media/file/adventavisit-400x240.png"
+  },
+  {
+    "createdAt": "2026-12-04T13:05:59.719Z",
+    "updatedAt": "2026-12-04T13:05:59.719Z",
+    "tenant": "69c408ff576900494461aa30",
+    "title": "Atvinnulíf",
+    "decorative": false,
+    "alt": "mynd af vélmenni að vinna",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "folder": "69cd231bac4b57ad9679447d",
+    "url": "https://reykjanesbaer.payload.is/api/media/file/atvinnulif.svg",
+    "filename": "atvinnulif.svg",
+    "mimeType": "image/svg+xml",
+    "filesize": 516385,
+    "width": 1000,
+    "height": 1000,
+    "sizes": {
+      "thumbnail": {
+        "url": null
+      },
+      "web": {
+        "url": null
+      }
+    },
+    "id": "6b12bab76ac722c57d711ce3",
+    "thumbnailURL": null
+  },
+  {
+    "createdAt": "2026-12-04T13:12:33.395Z",
+    "updatedAt": "2026-12-04T13:12:33.395Z",
+    "tenant": "69c408ff576900494461aa30",
+    "title": "Fasteignir til sölu",
+    "decorative": false,
+    "alt": "teiknuð mynd af húsi með peningaseðli fyrir ofan",
+    "updatedBy": "69df93faf0eee8e848fba213",
+    "folder": "69cd231bac4b57ad9679447d",
+    "url": "https://reykjanesbaer.payload.is/api/media/file/fasteignir-til-solu.svg",
+    "filename": "fasteignir-til-solu.svg",
+    "mimeType": "image/svg+xml",
+    "filesize": 567340,
+    "width": 1000,
+    "height": 1000,
+    "sizes": {
+      "thumbnail": {
+        "url": null
+      },
+      "web": {
+        "url": null
+      }
+    },
+    "id": "6b12bc416ac722c57d71275a",
+    "thumbnailURL": null
   }
 ]

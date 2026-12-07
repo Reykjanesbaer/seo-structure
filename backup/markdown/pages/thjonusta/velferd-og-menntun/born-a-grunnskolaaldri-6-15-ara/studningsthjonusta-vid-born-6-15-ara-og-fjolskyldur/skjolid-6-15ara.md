@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-a-grunnskol
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-06-30T11:10:14.940Z"
+metaTitle: "Skjólið | Frístund 5.–10. bekkur"
+metaDescription: "Skjólið er frístundastarf eftir skóla fyrir börn í 5.–10. bekk og framhaldsskóla með langvarandi stuðningsþarfir, með áherslu á félagsfærni."
+updatedAt: "2026-12-04T12:43:12.658Z"
 ---
 
 # Skjólið

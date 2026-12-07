@@ -5,17 +5,19 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/lei
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-13T12:56:41.407Z"
+metaTitle: "Leikskólar | 12 leikskólar í bænum"
+metaDescription: "Í Reykjanesbæ eru 12 leikskólar með ólíkar áherslur, t.d. á læsi, náttúru og heilsueflingu. Kynntu þér leikskólana, umsóknir og leikskólagjöld."
+updatedAt: "2026-12-04T12:41:40.200Z"
 ---
 
 # Leikskólar
 
 Í Reykjanesbæ eru 12 leikskólar þar sem börn fá tækifæri til að læra, leika og þroskast í öruggu og hvetjandi umhverfi. Hver leikskóli hefur sínar áherslur, til dæmis á samskipti, samveru, læsi, stærðfræði, náttúru og heilsueflingu. Markmiðið er að styðja við þroska og vellíðan barna.
 
-- Allir leikskólar í Reykjanesbæ — [Allir leikskólar í Reykjanesbæ](/thjonusta/velferd-og-menntun/born-0-6-ara/leikskolar/leikskolar-reykjanesbaejar)
-- Reiknivél leikskólagjalda — [Reiknivél leikskólagjalda](/reiknivel-leikskolagjalda)
-- Menntastefna Reykjanesbæjar — [Menntastefna](/menntastefna-reykjanesbaejar)
-- Gjaldskrá — [Gjaldskrá](/reykjanesbaer/fjarmal/gjaldskra-2026)
+- Allir leikskólar í Reykjanesbæ — [Allir leikskólar í Reykjanesbæ](https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/leikskolar/leikskolar-reykjanesbaejar)
+- Reiknivél leikskólagjalda — [Reiknivél leikskólagjalda](https://www.reykjanesbaer.is/reiknivel-leikskolagjalda)
+- Menntastefna Reykjanesbæjar — [Menntastefna](https://www.reykjanesbaer.is/menntastefna-reykjanesbaejar)
+- Gjaldskrá — [Gjaldskrá](https://www.reykjanesbaer.is/reykjanesbaer/fjarmal/gjaldskra-2026)
 
 *Umsóknir*
 
@@ -57,6 +59,6 @@ Skilyrði fyrir leikskóladvöl er að lögheimili barnsins og föst búseta sé
 - [Umsókn um leikskóladvöl utan lögheimilissveitarfélags](http://www.mittreykjanes.is/web/login.html)
 - [Aðalnámskrá leikskóla](https://www.stjornarradid.is/media/menntamalaraduneyti-media/media/forsidumyndir/lokadrog-leiksk_vefur.pdf)
 - [Læsisstefna Reykjanesbæjar](https://reykjanesbaer.payload.is/api/media/file/laesisstefna-reykjanesbaejar.pdf)
-- [Reglur um leikskólavist](/reglur-um-leikskolavist)
+- [Reglur um leikskólavist](https://www.reykjanesbaer.is/reglur-um-leikskolavist)
 
 <!-- NewsListBlock: Fréttir af leikskólum -->

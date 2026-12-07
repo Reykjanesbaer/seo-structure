@@ -5,9 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/sundlaugar/stapalaug"
 template: "overview"
 status: "published"
 noindex: false
-metaTitle: "Stapalaug | Sundlaug og heitir pottar í Reykjanesbæ"
+metaTitle: "Stapalaug | Sundlaug í Innri-Njarðvík"
 metaDescription: "Skoðaðu aðstöðu og opnunartíma Stapalaugar í Stapaskóla. Þar er 25 metra sundlaug, vaðlón, heitir pottar, gufubað og innrauður klefi."
-updatedAt: "2026-11-06T15:07:06.725Z"
+updatedAt: "2026-12-04T12:19:48.468Z"
 ---
 
 # Stapalaug

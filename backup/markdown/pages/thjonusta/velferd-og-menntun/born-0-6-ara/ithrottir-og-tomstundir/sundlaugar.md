@@ -5,13 +5,15 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/ith
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-09-17T10:55:55.909Z"
+metaTitle: "Sundlaugar Reykjanesbæjar"
+metaDescription: "Reykjanesbær rekur þrjár sundlaugar: Vatnaveröld, Sundlaug Njarðvíkur og Stapalaug. Sjáðu opnunartíma, aðstöðu og þjónustu hverrar laugar."
+updatedAt: "2026-12-04T12:41:38.312Z"
 ---
 
 # Sundlaugar
 
 Reykjanesbær rekur þrjár sundlaugar: Sundmiðstöðina/Vatnaveröld, Sundlaug Njarðvíkur og Stapalaug. Á undirsíðum má finna nánari upplýsingar um hverja laug fyrir sig, þar á meðal opnunartíma, aðstöðu og þjónustu.
 
-- Vatnaveröld — [Vatnaveröld](/mannlif/sundlaugar/vatnaverold): 
-- Stapalaug — [Stapalaug](/mannlif/sundlaugar/stapalaug)
-- Sundlaug Njarðvíkur — [Sundlaug Njarðvíkur](/mannlif/sundlaugar/sundlaug-njardvikur)
+- Vatnaveröld — [Vatnaveröld](https://www.reykjanesbaer.is/mannlif/sundlaugar/vatnaverold): 
+- Stapalaug — [Stapalaug](https://www.reykjanesbaer.is/mannlif/sundlaugar/stapalaug)
+- Sundlaug Njarðvíkur — [Sundlaug Njarðvíkur](https://www.reykjanesbaer.is/mannlif/sundlaugar/sundlaug-njardvikur)

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-styrki-til-greidslu-fasteignaskatts
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-19T10:01:20.038Z"
+metaTitle: "Styrkir til greiðslu fasteignaskatts"
+metaDescription: "Reglur Reykjanesbæjar um styrki til greiðslu fasteignaskatts fyrir æskulýðs- og mannúðarsamtök sem ekki eru rekin í ágóðaskyni. Skilyrði og umsókn."
+updatedAt: "2026-12-04T12:36:17.329Z"
 ---
 
 # Reglur um styrki til greiðslu fasteignaskatts

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/fatlad-folk/akstursthjonusta"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-06-02T14:44:15.069Z"
+metaTitle: "Akstursþjónusta fatlaðs fólks"
+metaDescription: "Akstursþjónusta í Reykjanesbæ fyrir fatlað fólk sem getur ekki nýtt strætó, til ferða í vinnu, skóla og sérhæfða þjónustu. Kynntu þér hvernig sótt er um."
+updatedAt: "2026-12-04T12:30:46.594Z"
 ---
 
 # Akstursþjónusta
@@ -37,4 +39,4 @@ Akstursþjónusta Reykjanesbæjar er ekki ætluð fólki sem hefur farið í li�
 
 - [Umsókn um akstursþjónustu fatlaðs fólks](http://www.mittreykjanes.is/web/login.html)
 - [Umsókn um skólaakstur fatlaðra barna](http://www.mittreykjanes.is/web/login.html)
-- [Reglur um akstursþjónustu fatlaðs fólks í Reykjanesbæ](/reglur-um-akstursthjonustu-fatlads-folks-i-reykjanesbae)
+- [Reglur um akstursþjónustu fatlaðs fólks í Reykjanesbæ](https://www.reykjanesbaer.is/reglur-um-akstursthjonustu-fatlads-folks-i-reykjanesbae)

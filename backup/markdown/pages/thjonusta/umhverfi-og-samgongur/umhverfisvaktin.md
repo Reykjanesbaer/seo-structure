@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/umhverfi-og-samgongur/umhverfisvakt
 template: "collection"
 status: "published"
 noindex: false
-updatedAt: "2026-04-17T14:09:45.213Z"
+metaTitle: "Umhverfisvaktin | Framkvæmdir í bænum"
+metaDescription: "Fylgstu með framkvæmdum og umhverfisverkefnum í Reykjanesbæ á Umhverfisvaktinni: gatnagerð, viðhaldi, endurbótum og öðrum verkefnum hverju sinni."
+updatedAt: "2026-12-04T12:41:21.894Z"
 ---
 
 # Umhverfisvaktin

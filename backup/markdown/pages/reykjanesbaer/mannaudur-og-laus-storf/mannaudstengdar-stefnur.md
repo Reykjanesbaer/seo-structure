@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/mannaudur-og-laus-storf/mannaud
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-04-17T12:34:28.944Z"
+metaTitle: "Mannauðstengdar stefnur"
+metaDescription: "Mannauðsstefna, jafnlaunastefna, jafnréttisáætlun og aðrar mannauðstengdar stefnur Reykjanesbæjar sem tryggja gott og öruggt starfsumhverfi."
+updatedAt: "2026-12-04T12:38:22.188Z"
 ---
 
 # Mannauðstengdar stefnur

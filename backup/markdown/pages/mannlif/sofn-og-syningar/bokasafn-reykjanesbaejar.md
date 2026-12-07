@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/sofn-og-syningar/bokasafn-reykjanesba
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-30T13:05:04.934Z"
+metaTitle: "Bókasöfn Reykjanesbæjar"
+metaDescription: "Bókasafn Reykjanesbæjar rekur tvö söfn, aðalsafnið í Hljómahöll og Stapasafn í Innri-Njarðvík. Kynntu þér þjónustu, viðburði og opnunartíma."
+updatedAt: "2026-12-04T12:33:11.857Z"
 ---
 
 # Bókasöfn Reykjanesbæjar

@@ -4,8 +4,10 @@ title: "Færanlegar kennslustofur við Akurskóla til sölu"
 url: "https://www.reykjanesbaer.is/reykjanesbaer/baer-taekifaeranna/fasteignir-til-solu/faeranlegar-kennslustofur-vid-akurskola-til-solu"
 template: "overview"
 status: "published"
-noindex: true
-updatedAt: "2026-12-04T11:39:15.180Z"
+noindex: false
+metaTitle: "Færanlegar kennslustofur við Akurskóla til sölu"
+metaDescription: "Reykjanesbær óskar eftir kauptilboðum í þrjár færanlegar kennslustofur og tengibyggingu við Akurskóla, alls 231,4 m², til brottflutnings."
+updatedAt: "2026-12-07T16:10:13.620Z"
 ---
 
 # Færanlegar kennslustofur við Akurskóla til sölu

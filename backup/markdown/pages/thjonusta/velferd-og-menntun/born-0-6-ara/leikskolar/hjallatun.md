@@ -5,9 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/born-0-6-ara/lei
 template: "text"
 status: "published"
 noindex: false
-metaTitle: "Leikskólinn Hjallatún | Opinn leikskóli í Reykjanesbæ"
-metaDescription: "Hjallatún er opinn leikskóli í Reykjanesbæ fyrir börn á aldrinum 2–6 ára. Kynntu þér sveigjanlegan vistunartíma og starf leikskólans."
-updatedAt: "2026-11-06T15:04:25.549Z"
+metaTitle: "Leikskólinn Hjallatún | Opinn leikskóli"
+metaDescription: "Hjallatún er sex deilda opinn leikskóli í Njarðvík fyrir börn á aldrinum 2–6 ára, með sveigjanlegan vistunartíma frá 4 upp í 8,5 klst. á dag."
+updatedAt: "2026-12-04T12:18:39.373Z"
 ---
 
 # Leikskólinn Hjallatún

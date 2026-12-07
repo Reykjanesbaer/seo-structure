@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/fjarmal/reikningagatt"
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-16T09:15:12.261Z"
+metaTitle: "Reikningagátt | Rafrænir reikningar"
+metaDescription: "Reykjanesbær tekur eingöngu á móti rafrænum reikningum gegnum skeytamiðlun eða reikningagátt. Hér finnur þú upplýsingar fyrir birgja."
+updatedAt: "2026-12-04T12:36:27.041Z"
 ---
 
 # Reikningagátt

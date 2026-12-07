@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reykjanesbaer/mannaudur-og-laus-storf/fraedsl
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-04-17T12:35:01.865Z"
+metaTitle: "Fræðsla og símenntun starfsfólks"
+metaDescription: "Reykjanesbær leggur áherslu á fræðslu og starfsþróun. Í fræðslukerfinu Fróða finnur starfsfólk nýliðafræðslu og fjölbreytt fræðsluefni."
+updatedAt: "2026-12-04T12:36:35.562Z"
 ---
 
 # Fræðsla og símenntun

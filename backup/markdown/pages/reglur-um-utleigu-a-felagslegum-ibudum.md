@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglur-um-utleigu-a-felagslegum-ibudum"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-08T13:14:08.444Z"
+metaTitle: "Reglur um útleigu á félagslegum íbúðum"
+metaDescription: "Reglur Reykjanesbæjar um útleigu á félagslegum íbúðum í eigu bæjarsjóðs, fyrir aldraða og yngri: úthlutun, úthlutunarhópur og leiguskilmálar."
+updatedAt: "2026-12-04T12:36:19.826Z"
 ---
 
 # Reglur um útleigu á félagslegum íbúðum

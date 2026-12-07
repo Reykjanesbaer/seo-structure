@@ -4,17 +4,19 @@ title: "Flugvellir 14 og 18 – þróun"
 url: "https://www.reykjanesbaer.is/reykjanesbaer/baer-taekifaeranna/throunarreitir/flugvellir-14-og-18-throun"
 template: "overview"
 status: "published"
-noindex: true
-updatedAt: "2026-12-03T15:24:31.352Z"
+noindex: false
+metaTitle: "Flugvellir 14 og 18 – þróunarreitur"
+metaDescription: "Reykjanesbær óskar eftir tilboðum í lóðarréttindi að Flugvöllum 14 og 18: tvær lóðir, alls um 11.900 m², með um 2.800 m² byggingarmagni."
+updatedAt: "2026-12-07T16:10:21.005Z"
 ---
 
 # Flugvellir 14 og 18 – þróun
 
-![Loftmynd sem sýnir vallarsvæði](https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18-mynd-1.jpg)
+![Loftmynd af lóðunum að Flugvöllum 14 og 18 í Reykjanesbæ: snævi þakinn æfingavöllur umkringdur atvinnuhúsnæði og bílastæðum, sjór í baksýn](https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18-mynd-1.jpg)
 
-![Loftmynd sem sýnir vallarsvæði](https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18-mynd-2.jpg)
+![Loftmynd af lóðunum að Flugvöllum 14 og 18: afgirtur æfingavöllur milli atvinnuhúsa og bílastæða](https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18-mynd-2.jpg)
 
-![Loftmynd sem sýnir vallarsvæði](https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18.jpg)
+![Loftmynd af Flugvöllum 14 og 18 í sólarlagi: æfingavöllurinn fyrir aftan atvinnuhúsnæði og bílastæði](https://reykjanesbaer.payload.is/api/media/file/vellir-14-og-18.jpg)
 
 Reykjanesbær óskar eftir tilboðum í lóðarréttindi vegna þróunar lóða að Flugvöllum 14 og 18, 230 Reykjanesbæ. Óskað er eftir tillögum að starfsemi og uppbyggingu sem samræmist gildandi skipulagi og skilmálum auglýsingarinnar.
 

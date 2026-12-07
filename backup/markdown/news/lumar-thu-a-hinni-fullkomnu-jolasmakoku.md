@@ -4,7 +4,7 @@ title: "Lumar þú á hinni fullkomnu jólasmáköku?"
 url: "https://www.reykjanesbaer.is/reykjanesbaer/frettir/lumar-thu-a-hinni-fullkomnu-jolasmakoku"
 publishedDate: "2026-12-01T00:00:00.000Z"
 status: "published"
-updatedAt: "2026-12-01T15:17:00.841Z"
+updatedAt: "2026-12-07T11:05:03.439Z"
 ---
 
 # Lumar þú á hinni fullkomnu jólasmáköku?
@@ -15,7 +15,7 @@ updatedAt: "2026-12-01T15:17:00.841Z"
 
 Hvort sem þú bakar ein eða einn, með fjölskyldunni eða vinum, þá er þetta kjörið tækifæri til að eiga skemmtilega stund í aðdraganda jóla. 
 
-Skráðu smákökuna þína til leiks og segðu okkur hvað gerir hana sérstaka. Þér er velkomið að deila uppskriftinni með okkur en leyniuppskrift fjölskyldunnar má að sjálfsögðu vera áfram leyndarmál! Hver veit nema þín smákaka verði krýnd Aðventusmákaka ársins 2026? 
+[Skráðu smákökuna þína til leiks](https://zfrmz.eu/Y46PcL06y50pbV750Nqb) og segðu okkur hvað gerir hana sérstaka. Þér er velkomið að deila uppskriftinni með okkur en leyniuppskrift fjölskyldunnar má að sjálfsögðu vera áfram leyndarmál! Hver veit nema þín smákaka verði krýnd Aðventusmákaka ársins 2026? 
 
 Sigurvegari keppninnar hlýtur viðurkenningu og verðlaun. Aðventusmákaka ársins 2026 verður kynnt á miðlum Reykjanesbæjar ásamt mynd af kökunni. Ef sigurvegari kýs að deila sögu hennar eða uppskrift verður það einnig birt. 
 
@@ -42,8 +42,6 @@ Dómnefndin er skipuð bæjarstjóra Reykjanesbæjar, bakara frá Týnda bakarí
 - Útlit
 - Heildarupplifun
 
-Smákökurnar eru metnar á eigin verðleikum, hvort sem um er að ræða sígildar jólasmákökur eða nýstárlegar uppskriftir. 
+Smákökurnar eru metnar á eigin verðleikum, hvort sem um er að ræða sígildar jólasmákökur eða nýstárlegar uppskriftir.
 
-#### Skráning fer fram hér að neðan
-
-<!-- EmbedBlock (ívafinn kóði, sjá JSON) -->
+- [Taka þátt](https://zfrmz.eu/Y46PcL06y50pbV750Nqb)

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/ungmennarad-reykjanesbaejar/erindisbref-ungme
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-06T12:06:47.951Z"
+metaTitle: "Erindisbréf Ungmennaráðs"
+metaDescription: "Erindisbréf Ungmennaráðs Reykjanesbæjar (UNGÍR) sem er bæjarstjórn til ráðgjafar um málefni ungs fólks og þjálfar ungmenni í lýðræði."
+updatedAt: "2026-12-04T12:43:48.323Z"
 ---
 
 # Erindisbréf Ungmennaráðs í Reykjanesbæ

@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/utivist-og-ahugaverdir-stadir/leiksva
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-09-30T16:56:27.839Z"
+metaTitle: "Leiksvæði | Leikvellir og boltavellir"
+metaDescription: "Leiksvæði í Reykjanesbæ fyrir börn og ungmenni: leikvellir, ærslabelgir, boltavellir, hjólabrettavellir, frísbígolf og fjallahjólabrautir."
+updatedAt: "2026-12-04T12:33:42.805Z"
 ---
 
 # Leiksvæði

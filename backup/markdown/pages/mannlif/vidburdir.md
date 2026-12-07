@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/mannlif/vidburdir"
 template: "collection"
 status: "published"
 noindex: false
-updatedAt: "2026-06-15T09:29:35.365Z"
+metaTitle: "Viðburðir | Hvað er á döfinni"
+metaDescription: "Yfirlit yfir alla viðburði á vegum Reykjanesbæjar á einum stað: tónleikar, hátíðir, sýningar og viðburðir fyrir fjölskyldur. Sjáðu hvað er á döfinni."
+updatedAt: "2026-12-04T12:34:19.655Z"
 ---
 
 # Viðburðir

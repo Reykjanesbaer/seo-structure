@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/skipulagsm
 template: "overview"
 status: "published"
 noindex: false
-updatedAt: "2026-10-09T13:54:37.379Z"
+metaTitle: "Skipulagsmál | Aðal- og deiliskipulag"
+metaDescription: "Skipulagsmál í Reykjanesbæ: aðalskipulag, deiliskipulag, skipulagsauglýsingar og grenndarkynningar. Erindi til skipulagsfulltrúa fara í gegnum Mínar síður."
+updatedAt: "2026-12-04T12:41:11.560Z"
 ---
 
 # Skipulagsmál
@@ -34,7 +36,7 @@ Skipulagsmál í vinnslu eru auglýst opinberlega. Hagsmunaaðilar eru hvattir t
 Athugasemdir má senda: [skipulag@reykjanesbaer.is](mailto:skipulag@reykjanesbaer.is)
 
 Athugasemdir teljast opinber gögn samkvæmt skipulagslögum og birtast meðal annars í fundargerðum ráða.   
-Skipulagsauglýsingar eru birtar á vef Reykjanesbæjar undir [Skipulagsauglýsingar](/thjonusta/skipulags-og-byggingamal/skipulags).
+Skipulagsauglýsingar eru birtar á vef Reykjanesbæjar undir [Skipulagsauglýsingar](https://www.reykjanesbaer.is/thjonusta/skipulags-og-byggingamal/skipulags).
 
 ####
 

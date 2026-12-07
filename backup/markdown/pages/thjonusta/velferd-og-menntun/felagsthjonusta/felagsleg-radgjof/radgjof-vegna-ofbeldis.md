@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/thjonusta/velferd-og-menntun/felagsthjonusta/
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-11T15:03:06.985Z"
+metaTitle: "Ráðgjöf vegna ofbeldis"
+metaDescription: "Ef þú verður fyrir ofbeldi í nánu sambandi skaltu leita hjálpar strax. Hringdu í 112 eða í velferðarsvið Reykjanesbæjar í síma 421 6700."
+updatedAt: "2026-12-04T12:43:38.883Z"
 ---
 
 # Ráðgjöf vegna ofbeldis

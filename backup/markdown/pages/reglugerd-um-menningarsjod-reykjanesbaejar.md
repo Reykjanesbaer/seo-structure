@@ -5,7 +5,9 @@ url: "https://www.reykjanesbaer.is/reglugerd-um-menningarsjod-reykjanesbaejar"
 template: "text"
 status: "published"
 noindex: false
-updatedAt: "2026-05-18T11:25:15.495Z"
+metaTitle: "Reglugerð um Menningarsjóð"
+metaDescription: "Reglugerð um Menningarsjóð Reykjanesbæjar: markmið sjóðsins, hverjir geta sótt um styrki til menningarstarfs og hvernig úthlutun fer fram."
+updatedAt: "2026-12-04T12:35:08.104Z"
 ---
 
 # Reglugerð um Menningarsjóð Reykjanesbæjar
